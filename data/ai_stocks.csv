@@ -1,36 +1,13 @@
 Date,ticker,name,group,close
-2025-11-28,AAPL,Apple,Big Tech,277.8819
-2025-11-28,AMD,AMD,AI semis,217.53
-2025-11-28,AMZN,Amazon,Big Tech,233.22
-2025-11-28,APLD,Applied Digital,AI cloud & data-center,27.1
-2025-11-28,AVGO,Broadcom,AI semis,399.2495
-2025-11-28,CEG,Constellation,AI power,362.1975
-2025-11-28,CORZ,Core Scientific,AI cloud & data-center,16.89
-2025-11-28,CRWV,CoreWeave,AI cloud & data-center,73.12
-2025-11-28,ETN,Eaton,AI power,341.9704
-2025-11-28,GEV,GE Vernova,AI power,598.3106
-2025-11-28,GOOGL,Alphabet,Big Tech,319.1033
-2025-11-28,IREN,IREN,AI cloud & data-center,47.81
-2025-11-28,META,Meta,Big Tech,645.2664
-2025-11-28,MRVL,Marvell,AI semis,89.2495
-2025-11-28,MSFT,Microsoft,Big Tech,487.9657
-2025-11-28,MU,Micron,AI semis,236.1651
-2025-11-28,NBIS,Nebius,AI cloud & data-center,94.87
-2025-11-28,NVDA,Nvidia,AI semis,176.2952
-2025-11-28,SPY,S&P 500 (SPY),S&P 500,673.8986
-2025-11-28,TSM,TSMC,AI semis,287.5616
-2025-11-28,VRT,Vertiv,AI power,179.5094
-2025-11-28,VST,Vistra,AI power,177.5511
 2025-12-01,AAPL,Apple,Big Tech,282.1172
 2025-12-01,AMD,AMD,AI semis,219.76
 2025-12-01,AMZN,Amazon,Big Tech,233.88
 2025-12-01,APLD,Applied Digital,AI cloud & data-center,28.21
-2025-12-01,AVGO,Broadcom,AI semis,382.5249
 2025-12-01,CEG,Constellation,AI power,356.919
 2025-12-01,CORZ,Core Scientific,AI cloud & data-center,16.59
 2025-12-01,CRWV,CoreWeave,AI cloud & data-center,77.06
 2025-12-01,ETN,Eaton,AI power,335.8604
-2025-12-01,GEV,GE Vernova,AI power,575.4963
+2025-12-01,GEV,GE Vernova,AI power,575.4962
 2025-12-01,GOOGL,Alphabet,Big Tech,313.8311
 2025-12-01,IREN,IREN,AI cloud & data-center,48.49
 2025-12-01,META,Meta,Big Tech,638.2156
@@ -39,7 +16,7 @@ Date,ticker,name,group,close
 2025-12-01,MU,Micron,AI semis,240.1398
 2025-12-01,NBIS,Nebius,AI cloud & data-center,100.15
 2025-12-01,NVDA,Nvidia,AI semis,179.2036
-2025-12-01,SPY,S&P 500 (SPY),S&P 500,670.8221
+2025-12-01,SPY,S&P 500 (SPY),S&P 500,670.822
 2025-12-01,TSM,TSMC,AI semis,283.7834
 2025-12-01,VRT,Vertiv,AI power,179.0001
 2025-12-01,VST,Vistra,AI power,172.3693
@@ -47,7 +24,6 @@ Date,ticker,name,group,close
 2025-12-02,AMD,AMD,AI semis,215.24
 2025-12-02,AMZN,Amazon,Big Tech,234.42
 2025-12-02,APLD,Applied Digital,AI cloud & data-center,28.05
-2025-12-02,AVGO,Broadcom,AI semis,378.0565
 2025-12-02,CEG,Constellation,AI power,361.5116
 2025-12-02,CORZ,Core Scientific,AI cloud & data-center,15.82
 2025-12-02,CRWV,CoreWeave,AI cloud & data-center,76.03
@@ -69,21 +45,20 @@ Date,ticker,name,group,close
 2025-12-03,AMD,AMD,AI semis,217.6
 2025-12-03,AMZN,Amazon,Big Tech,232.38
 2025-12-03,APLD,Applied Digital,AI cloud & data-center,29.36
-2025-12-03,AVGO,Broadcom,AI semis,377.1053
 2025-12-03,CEG,Constellation,AI power,359.1159
 2025-12-03,CORZ,Core Scientific,AI cloud & data-center,16.55
 2025-12-03,CRWV,CoreWeave,AI cloud & data-center,79.36
-2025-12-03,ETN,Eaton,AI power,331.7673
+2025-12-03,ETN,Eaton,AI power,331.7674
 2025-12-03,GEV,GE Vernova,AI power,600.5052
-2025-12-03,GOOGL,Alphabet,Big Tech,318.5551
+2025-12-03,GOOGL,Alphabet,Big Tech,318.5552
 2025-12-03,IREN,IREN,AI cloud & data-center,43.96
 2025-12-03,META,Meta,Big Tech,636.9509
 2025-12-03,MRVL,Marvell,AI semis,100.0313
-2025-12-03,MSFT,Microsoft,Big Tech,473.803
+2025-12-03,MSFT,Microsoft,Big Tech,473.8031
 2025-12-03,MU,Micron,AI semis,233.8482
 2025-12-03,NBIS,Nebius,AI cloud & data-center,98.92
 2025-12-03,NVDA,Nvidia,AI semis,178.8749
-2025-12-03,SPY,S&P 500 (SPY),S&P 500,674.3917
+2025-12-03,SPY,S&P 500 (SPY),S&P 500,674.3918
 2025-12-03,TSM,TSMC,AI semis,291.4482
 2025-12-03,VRT,Vertiv,AI power,178.6605
 2025-12-03,VST,Vistra,AI power,170.3939
@@ -91,7 +66,6 @@ Date,ticker,name,group,close
 2025-12-04,AMD,AMD,AI semis,215.98
 2025-12-04,AMZN,Amazon,Big Tech,229.11
 2025-12-04,APLD,Applied Digital,AI cloud & data-center,31.14
-2025-12-04,AVGO,Broadcom,AI semis,377.5215
 2025-12-04,CEG,Constellation,AI power,366.4322
 2025-12-04,CORZ,Core Scientific,AI cloud & data-center,17.08
 2025-12-04,CRWV,CoreWeave,AI cloud & data-center,85.75
@@ -99,13 +73,13 @@ Date,ticker,name,group,close
 2025-12-04,GEV,GE Vernova,AI power,627.5792
 2025-12-04,GOOGL,Alphabet,Big Tech,316.5519
 2025-12-04,IREN,IREN,AI cloud & data-center,46.45
-2025-12-04,META,Meta,Big Tech,658.7901
+2025-12-04,META,Meta,Big Tech,658.79
 2025-12-04,MRVL,Marvell,AI semis,98.0247
 2025-12-04,MSFT,Microsoft,Big Tech,476.8875
 2025-12-04,MU,Micron,AI semis,226.3482
 2025-12-04,NBIS,Nebius,AI cloud & data-center,102.8
 2025-12-04,NVDA,Nvidia,AI semis,182.6599
-2025-12-04,SPY,S&P 500 (SPY),S&P 500,674.8848
+2025-12-04,SPY,S&P 500 (SPY),S&P 500,674.8849
 2025-12-04,TSM,TSMC,AI semis,288.9623
 2025-12-04,VRT,Vertiv,AI power,182.316
 2025-12-04,VST,Vistra,AI power,174.7815
@@ -113,15 +87,14 @@ Date,ticker,name,group,close
 2025-12-05,AMD,AMD,AI semis,217.97
 2025-12-05,AMZN,Amazon,Big Tech,229.53
 2025-12-05,APLD,Applied Digital,AI cloud & data-center,31.22
-2025-12-05,AVGO,Broadcom,AI semis,386.6467
 2025-12-05,CEG,Constellation,AI power,357.6844
 2025-12-05,CORZ,Core Scientific,AI cloud & data-center,17.11
 2025-12-05,CRWV,CoreWeave,AI cloud & data-center,88.3
 2025-12-05,ETN,Eaton,AI power,333.8337
-2025-12-05,GEV,GE Vernova,AI power,629.7839
+2025-12-05,GEV,GE Vernova,AI power,629.7838
 2025-12-05,GOOGL,Alphabet,Big Tech,320.1896
 2025-12-05,IREN,IREN,AI cloud & data-center,44.71
-2025-12-05,META,Meta,Big Tech,670.6308
+2025-12-05,META,Meta,Big Tech,670.6307
 2025-12-05,MRVL,Marvell,AI semis,98.7435
 2025-12-05,MSFT,Microsoft,Big Tech,479.1884
 2025-12-05,MU,Micron,AI semis,236.9041
@@ -129,21 +102,20 @@ Date,ticker,name,group,close
 2025-12-05,NVDA,Nvidia,AI semis,181.6938
 2025-12-05,SPY,S&P 500 (SPY),S&P 500,676.1667
 2025-12-05,TSM,TSMC,AI semis,290.7281
-2025-12-05,VRT,Vertiv,AI power,188.788
-2025-12-05,VST,Vistra,AI power,165.9467
+2025-12-05,VRT,Vertiv,AI power,188.7881
+2025-12-05,VST,Vistra,AI power,165.9466
 2025-12-08,AAPL,Apple,Big Tech,276.9252
 2025-12-08,AMD,AMD,AI semis,221.11
 2025-12-08,AMZN,Amazon,Big Tech,226.89
 2025-12-08,APLD,Applied Digital,AI cloud & data-center,32.11
-2025-12-08,AVGO,Broadcom,AI semis,397.4067
 2025-12-08,CEG,Constellation,AI power,355.5472
 2025-12-08,CORZ,Core Scientific,AI cloud & data-center,17.69
 2025-12-08,CRWV,CoreWeave,AI cloud & data-center,86.24
-2025-12-08,ETN,Eaton,AI power,339.4987
-2025-12-08,GEV,GE Vernova,AI power,620.3868
-2025-12-08,GOOGL,Alphabet,Big Tech,312.8696
+2025-12-08,ETN,Eaton,AI power,339.4988
+2025-12-08,GEV,GE Vernova,AI power,620.3867
+2025-12-08,GOOGL,Alphabet,Big Tech,312.8695
 2025-12-08,IREN,IREN,AI cloud & data-center,46.34
-2025-12-08,META,Meta,Big Tech,664.0381
+2025-12-08,META,Meta,Big Tech,664.0382
 2025-12-08,MRVL,Marvell,AI semis,91.8451
 2025-12-08,MSFT,Microsoft,Big Tech,486.9838
 2025-12-08,MU,Micron,AI semis,246.5912
@@ -157,13 +129,12 @@ Date,ticker,name,group,close
 2025-12-09,AMD,AMD,AI semis,221.62
 2025-12-09,AMZN,Amazon,Big Tech,227.92
 2025-12-09,APLD,Applied Digital,AI cloud & data-center,32.77
-2025-12-09,AVGO,Broadcom,AI semis,402.5489
 2025-12-09,CEG,Constellation,AI power,357.0184
 2025-12-09,CORZ,Core Scientific,AI cloud & data-center,17.49
 2025-12-09,CRWV,CoreWeave,AI cloud & data-center,90.66
 2025-12-09,ETN,Eaton,AI power,337.8872
-2025-12-09,GEV,GE Vernova,AI power,623.7784
-2025-12-09,GOOGL,Alphabet,Big Tech,316.2204
+2025-12-09,GEV,GE Vernova,AI power,623.7785
+2025-12-09,GOOGL,Alphabet,Big Tech,316.2205
 2025-12-09,IREN,IREN,AI cloud & data-center,46.84
 2025-12-09,META,Meta,Big Tech,654.239
 2025-12-09,MRVL,Marvell,AI semis,88.7503
@@ -179,13 +150,12 @@ Date,ticker,name,group,close
 2025-12-10,AMD,AMD,AI semis,221.42
 2025-12-10,AMZN,Amazon,Big Tech,231.78
 2025-12-10,APLD,Applied Digital,AI cloud & data-center,30.99
-2025-12-10,AVGO,Broadcom,AI semis,409.1674
 2025-12-10,CEG,Constellation,AI power,359.9211
 2025-12-10,CORZ,Core Scientific,AI cloud & data-center,17.33
 2025-12-10,CRWV,CoreWeave,AI cloud & data-center,88.16
-2025-12-10,ETN,Eaton,AI power,349.4448
-2025-12-10,GEV,GE Vernova,AI power,721.2407
-2025-12-10,GOOGL,Alphabet,Big Tech,319.3419
+2025-12-10,ETN,Eaton,AI power,349.4447
+2025-12-10,GEV,GE Vernova,AI power,721.2408
+2025-12-10,GOOGL,Alphabet,Big Tech,319.342
 2025-12-10,IREN,IREN,AI cloud & data-center,43.92
 2025-12-10,META,Meta,Big Tech,647.4372
 2025-12-10,MRVL,Marvell,AI semis,92.3143
@@ -193,26 +163,25 @@ Date,ticker,name,group,close
 2025-12-10,MU,Micron,AI semis,263.3589
 2025-12-10,NBIS,Nebius,AI cloud & data-center,93.59
 2025-12-10,NVDA,Nvidia,AI semis,183.0584
-2025-12-10,SPY,S&P 500 (SPY),S&P 500,678.0206
+2025-12-10,SPY,S&P 500 (SPY),S&P 500,678.0207
 2025-12-10,TSM,TSMC,AI semis,305.9392
 2025-12-10,VRT,Vertiv,AI power,181.5969
 2025-12-10,VST,Vistra,AI power,163.9613
-2025-12-11,AAPL,Apple,Big Tech,277.0648
+2025-12-11,AAPL,Apple,Big Tech,277.0647
 2025-12-11,AMD,AMD,AI semis,221.43
 2025-12-11,AMZN,Amazon,Big Tech,230.28
 2025-12-11,APLD,Applied Digital,AI cloud & data-center,30.76
-2025-12-11,AVGO,Broadcom,AI semis,402.6281
 2025-12-11,CEG,Constellation,AI power,376.353
 2025-12-11,CORZ,Core Scientific,AI cloud & data-center,17.4
 2025-12-11,CRWV,CoreWeave,AI cloud & data-center,87.38
 2025-12-11,ETN,Eaton,AI power,346.3897
 2025-12-11,GEV,GE Vernova,AI power,702.4865
-2025-12-11,GOOGL,Alphabet,Big Tech,311.583
+2025-12-11,GOOGL,Alphabet,Big Tech,311.5831
 2025-12-11,IREN,IREN,AI cloud & data-center,43.94
-2025-12-11,META,Meta,Big Tech,650.0065
+2025-12-11,META,Meta,Big Tech,650.0066
 2025-12-11,MRVL,Marvell,AI semis,89.2794
-2025-12-11,MSFT,Microsoft,Big Tech,479.4958
-2025-12-11,MU,Micron,AI semis,258.1159
+2025-12-11,MSFT,Microsoft,Big Tech,479.4959
+2025-12-11,MU,Micron,AI semis,258.1158
 2025-12-11,NBIS,Nebius,AI cloud & data-center,94.28
 2025-12-11,NVDA,Nvidia,AI semis,180.2196
 2025-12-11,SPY,S&P 500 (SPY),S&P 500,679.5984
@@ -223,12 +192,11 @@ Date,ticker,name,group,close
 2025-12-12,AMD,AMD,AI semis,210.78
 2025-12-12,AMZN,Amazon,Big Tech,226.19
 2025-12-12,APLD,Applied Digital,AI cloud & data-center,27.86
-2025-12-12,AVGO,Broadcom,AI semis,356.6157
-2025-12-12,CEG,Constellation,AI power,349.891
+2025-12-12,CEG,Constellation,AI power,349.8909
 2025-12-12,CORZ,Core Scientific,AI cloud & data-center,16.53
 2025-12-12,CRWV,CoreWeave,AI cloud & data-center,78.59
-2025-12-12,ETN,Eaton,AI power,328.218
-2025-12-12,GEV,GE Vernova,AI power,670.0756
+2025-12-12,ETN,Eaton,AI power,328.2181
+2025-12-12,GEV,GE Vernova,AI power,670.0755
 2025-12-12,GOOGL,Alphabet,Big Tech,308.4516
 2025-12-12,IREN,IREN,AI cloud & data-center,40.13
 2025-12-12,META,Meta,Big Tech,641.5616
@@ -237,15 +205,14 @@ Date,ticker,name,group,close
 2025-12-12,MU,Micron,AI semis,240.8189
 2025-12-12,NBIS,Nebius,AI cloud & data-center,87.69
 2025-12-12,NVDA,Nvidia,AI semis,174.3328
-2025-12-12,SPY,S&P 500 (SPY),S&P 500,672.2913
+2025-12-12,SPY,S&P 500 (SPY),S&P 500,672.2914
 2025-12-12,TSM,TSMC,AI semis,288.8621
 2025-12-12,VRT,Vertiv,AI power,161.0721
 2025-12-12,VST,Vistra,AI power,168.8552
-2025-12-15,AAPL,Apple,Big Tech,273.1584
+2025-12-15,AAPL,Apple,Big Tech,273.1583
 2025-12-15,AMD,AMD,AI semis,207.58
 2025-12-15,AMZN,Amazon,Big Tech,222.54
 2025-12-15,APLD,Applied Digital,AI cloud & data-center,22.98
-2025-12-15,AVGO,Broadcom,AI semis,336.681
 2025-12-15,CEG,Constellation,AI power,355.0204
 2025-12-15,CORZ,Core Scientific,AI cloud & data-center,15.28
 2025-12-15,CRWV,CoreWeave,AI cloud & data-center,72.35
@@ -255,55 +222,53 @@ Date,ticker,name,group,close
 2025-12-15,IREN,IREN,AI cloud & data-center,35.48
 2025-12-15,META,Meta,Big Tech,645.354
 2025-12-15,MRVL,Marvell,AI semis,84.1182
-2025-12-15,MSFT,Microsoft,Big Tech,470.917
-2025-12-15,MU,Micron,AI semis,237.1837
+2025-12-15,MSFT,Microsoft,Big Tech,470.9169
+2025-12-15,MU,Micron,AI semis,237.1838
 2025-12-15,NBIS,Nebius,AI cloud & data-center,81.14
 2025-12-15,NVDA,Nvidia,AI semis,175.5978
-2025-12-15,SPY,S&P 500 (SPY),S&P 500,671.2757
-2025-12-15,TSM,TSMC,AI semis,284.6088
+2025-12-15,SPY,S&P 500 (SPY),S&P 500,671.2756
+2025-12-15,TSM,TSMC,AI semis,284.6089
 2025-12-15,VRT,Vertiv,AI power,161.5415
 2025-12-15,VST,Vistra,AI power,167.0188
 2025-12-16,AAPL,Apple,Big Tech,273.6566
 2025-12-16,AMD,AMD,AI semis,209.17
 2025-12-16,AMZN,Amazon,Big Tech,222.56
 2025-12-16,APLD,Applied Digital,AI cloud & data-center,24.24
-2025-12-16,AVGO,Broadcom,AI semis,338.1573
 2025-12-16,CEG,Constellation,AI power,363.455
 2025-12-16,CORZ,Core Scientific,AI cloud & data-center,14.73
 2025-12-16,CRWV,CoreWeave,AI cloud & data-center,69.5
 2025-12-16,ETN,Eaton,AI power,326.1913
 2025-12-16,GEV,GE Vernova,AI power,684.5502
-2025-12-16,GOOGL,Alphabet,Big Tech,305.7389
+2025-12-16,GOOGL,Alphabet,Big Tech,305.739
 2025-12-16,IREN,IREN,AI cloud & data-center,36.59
-2025-12-16,META,Meta,Big Tech,654.962
+2025-12-16,META,Meta,Big Tech,654.9619
 2025-12-16,MRVL,Marvell,AI semis,83.9285
-2025-12-16,MSFT,Microsoft,Big Tech,472.474
+2025-12-16,MSFT,Microsoft,Big Tech,472.4741
 2025-12-16,MU,Micron,AI semis,232.2004
 2025-12-16,NBIS,Nebius,AI cloud & data-center,80.95
 2025-12-16,NVDA,Nvidia,AI semis,177.0222
-2025-12-16,SPY,S&P 500 (SPY),S&P 500,669.4415
-2025-12-16,TSM,TSMC,AI semis,283.7483
-2025-12-16,VRT,Vertiv,AI power,160.4629
+2025-12-16,SPY,S&P 500 (SPY),S&P 500,669.4416
+2025-12-16,TSM,TSMC,AI semis,283.7484
+2025-12-16,VRT,Vertiv,AI power,160.4628
 2025-12-16,VST,Vistra,AI power,172.1807
 2025-12-17,AAPL,Apple,Big Tech,270.8962
 2025-12-17,AMD,AMD,AI semis,198.11
 2025-12-17,AMZN,Amazon,Big Tech,221.27
 2025-12-17,APLD,Applied Digital,AI cloud & data-center,22.0
-2025-12-17,AVGO,Broadcom,AI semis,323.018
 2025-12-17,CEG,Constellation,AI power,338.9463
 2025-12-17,CORZ,Core Scientific,AI cloud & data-center,13.57
 2025-12-17,CRWV,CoreWeave,AI cloud & data-center,64.55
 2025-12-17,ETN,Eaton,AI power,312.2412
-2025-12-17,GEV,GE Vernova,AI power,612.6956
+2025-12-17,GEV,GE Vernova,AI power,612.6955
 2025-12-17,GOOGL,Alphabet,Big Tech,295.9156
 2025-12-17,IREN,IREN,AI cloud & data-center,33.78
-2025-12-17,META,Meta,Big Tech,647.3375
+2025-12-17,META,Meta,Big Tech,647.3374
 2025-12-17,MRVL,Marvell,AI semis,81.5625
 2025-12-17,MSFT,Microsoft,Big Tech,472.2062
 2025-12-17,MU,Micron,AI semis,225.2197
 2025-12-17,NBIS,Nebius,AI cloud & data-center,75.45
 2025-12-17,NVDA,Nvidia,AI semis,170.2688
-2025-12-17,SPY,S&P 500 (SPY),S&P 500,662.0753
+2025-12-17,SPY,S&P 500 (SPY),S&P 500,662.0752
 2025-12-17,TSM,TSMC,AI semis,273.9462
 2025-12-17,VRT,Vertiv,AI power,149.6461
 2025-12-17,VST,Vistra,AI power,158.7993
@@ -311,12 +276,11 @@ Date,ticker,name,group,close
 2025-12-18,AMD,AMD,AI semis,201.06
 2025-12-18,AMZN,Amazon,Big Tech,226.76
 2025-12-18,APLD,Applied Digital,AI cloud & data-center,23.9
-2025-12-18,AVGO,Broadcom,AI semis,326.8425
 2025-12-18,CEG,Constellation,AI power,358.9071
 2025-12-18,CORZ,Core Scientific,AI cloud & data-center,14.56
 2025-12-18,CRWV,CoreWeave,AI cloud & data-center,67.68
 2025-12-18,ETN,Eaton,AI power,312.3697
-2025-12-18,GEV,GE Vernova,AI power,637.8741
+2025-12-18,GEV,GE Vernova,AI power,637.874
 2025-12-18,GOOGL,Alphabet,Big Tech,301.6401
 2025-12-18,IREN,IREN,AI cloud & data-center,35.8
 2025-12-18,META,Meta,Big Tech,662.2376
@@ -333,17 +297,16 @@ Date,ticker,name,group,close
 2025-12-19,AMD,AMD,AI semis,213.43
 2025-12-19,AMZN,Amazon,Big Tech,227.35
 2025-12-19,APLD,Applied Digital,AI cloud & data-center,27.85
-2025-12-19,AVGO,Broadcom,AI semis,337.2259
 2025-12-19,CEG,Constellation,AI power,353.2906
 2025-12-19,CORZ,Core Scientific,AI cloud & data-center,15.6
 2025-12-19,CRWV,CoreWeave,AI cloud & data-center,83.0
 2025-12-19,ETN,Eaton,AI power,314.1987
-2025-12-19,GEV,GE Vernova,AI power,656.6782
-2025-12-19,GOOGL,Alphabet,Big Tech,306.3273
+2025-12-19,GEV,GE Vernova,AI power,656.6783
+2025-12-19,GOOGL,Alphabet,Big Tech,306.3274
 2025-12-19,IREN,IREN,AI cloud & data-center,39.92
-2025-12-19,META,Meta,Big Tech,656.5765
+2025-12-19,META,Meta,Big Tech,656.5766
 2025-12-19,MRVL,Marvell,AI semis,83.9484
-2025-12-19,MSFT,Microsoft,Big Tech,481.9257
+2025-12-19,MSFT,Microsoft,Big Tech,481.9258
 2025-12-19,MU,Micron,AI semis,265.5659
 2025-12-19,NBIS,Nebius,AI cloud & data-center,89.46
 2025-12-19,NVDA,Nvidia,AI semis,180.2793
@@ -355,7 +318,6 @@ Date,ticker,name,group,close
 2025-12-22,AMD,AMD,AI semis,214.95
 2025-12-22,AMZN,Amazon,Big Tech,228.43
 2025-12-22,APLD,Applied Digital,AI cloud & data-center,27.78
-2025-12-22,AVGO,Broadcom,AI semis,338.9532
 2025-12-22,CEG,Constellation,AI power,355.6863
 2025-12-22,CORZ,Core Scientific,AI cloud & data-center,15.79
 2025-12-22,CRWV,CoreWeave,AI cloud & data-center,84.83
@@ -369,29 +331,28 @@ Date,ticker,name,group,close
 2025-12-22,MU,Micron,AI semis,276.2217
 2025-12-22,NBIS,Nebius,AI cloud & data-center,93.23
 2025-12-22,NVDA,Nvidia,AI semis,182.9687
-2025-12-22,SPY,S&P 500 (SPY),S&P 500,677.3142
-2025-12-22,TSM,TSMC,AI semis,290.0886
+2025-12-22,SPY,S&P 500 (SPY),S&P 500,677.3143
+2025-12-22,TSM,TSMC,AI semis,290.0885
 2025-12-22,VRT,Vertiv,AI power,166.046
 2025-12-22,VST,Vistra,AI power,160.6113
 2025-12-23,AAPL,Apple,Big Tech,271.4144
 2025-12-23,AMD,AMD,AI semis,214.9
 2025-12-23,AMZN,Amazon,Big Tech,232.14
 2025-12-23,APLD,Applied Digital,AI cloud & data-center,26.08
-2025-12-23,AVGO,Broadcom,AI semis,346.7657
-2025-12-23,CEG,Constellation,AI power,359.1855
+2025-12-23,CEG,Constellation,AI power,359.1854
 2025-12-23,CORZ,Core Scientific,AI cloud & data-center,15.48
 2025-12-23,CRWV,CoreWeave,AI cloud & data-center,80.26
 2025-12-23,ETN,Eaton,AI power,319.1519
 2025-12-23,GEV,GE Vernova,AI power,659.8405
 2025-12-23,GOOGL,Alphabet,Big Tech,313.4978
 2025-12-23,IREN,IREN,AI cloud & data-center,42.07
-2025-12-23,META,Meta,Big Tech,662.726
+2025-12-23,META,Meta,Big Tech,662.7261
 2025-12-23,MRVL,Marvell,AI semis,87.5324
 2025-12-23,MSFT,Microsoft,Big Tech,482.8481
-2025-12-23,MU,Micron,AI semis,275.9022
+2025-12-23,MU,Micron,AI semis,275.9021
 2025-12-23,NBIS,Nebius,AI cloud & data-center,90.03
 2025-12-23,NVDA,Nvidia,AI semis,188.4671
-2025-12-23,SPY,S&P 500 (SPY),S&P 500,680.4099
+2025-12-23,SPY,S&P 500 (SPY),S&P 500,680.41
 2025-12-23,TSM,TSMC,AI semis,293.7187
 2025-12-23,VRT,Vertiv,AI power,166.056
 2025-12-23,VST,Vistra,AI power,160.7107
@@ -399,18 +360,17 @@ Date,ticker,name,group,close
 2025-12-24,AMD,AMD,AI semis,215.04
 2025-12-24,AMZN,Amazon,Big Tech,232.38
 2025-12-24,APLD,Applied Digital,AI cloud & data-center,25.72
-2025-12-24,AVGO,Broadcom,AI semis,347.6591
 2025-12-24,CEG,Constellation,AI power,361.7899
 2025-12-24,CORZ,Core Scientific,AI cloud & data-center,15.57
 2025-12-24,CRWV,CoreWeave,AI cloud & data-center,78.87
 2025-12-24,ETN,Eaton,AI power,320.0022
 2025-12-24,GEV,GE Vernova,AI power,665.6962
-2025-12-24,GOOGL,Alphabet,Big Tech,313.2385
+2025-12-24,GOOGL,Alphabet,Big Tech,313.2386
 2025-12-24,IREN,IREN,AI cloud & data-center,41.98
 2025-12-24,META,Meta,Big Tech,665.3273
 2025-12-24,MRVL,Marvell,AI semis,86.3444
 2025-12-24,MSFT,Microsoft,Big Tech,484.0084
-2025-12-24,MU,Micron,AI semis,286.2982
+2025-12-24,MU,Micron,AI semis,286.2983
 2025-12-24,NBIS,Nebius,AI cloud & data-center,91.13
 2025-12-24,NVDA,Nvidia,AI semis,187.8694
 2025-12-24,SPY,S&P 500 (SPY),S&P 500,682.8033
@@ -421,13 +381,12 @@ Date,ticker,name,group,close
 2025-12-26,AMD,AMD,AI semis,214.99
 2025-12-26,AMZN,Amazon,Big Tech,232.52
 2025-12-26,APLD,Applied Digital,AI cloud & data-center,24.05
-2025-12-26,AVGO,Broadcom,AI semis,349.5551
 2025-12-26,CEG,Constellation,AI power,358.3206
 2025-12-26,CORZ,Core Scientific,AI cloud & data-center,15.29
 2025-12-26,CRWV,CoreWeave,AI cloud & data-center,76.42
 2025-12-26,ETN,Eaton,AI power,318.5192
 2025-12-26,GEV,GE Vernova,AI power,661.8456
-2025-12-26,GOOGL,Alphabet,Big Tech,312.6601
+2025-12-26,GOOGL,Alphabet,Big Tech,312.6602
 2025-12-26,IREN,IREN,AI cloud & data-center,40.3
 2025-12-26,META,Meta,Big Tech,661.0815
 2025-12-26,MRVL,Marvell,AI semis,86.1946
@@ -435,19 +394,18 @@ Date,ticker,name,group,close
 2025-12-26,MU,Micron,AI semis,284.4108
 2025-12-26,NBIS,Nebius,AI cloud & data-center,87.59
 2025-12-26,NVDA,Nvidia,AI semis,189.7819
-2025-12-26,SPY,S&P 500 (SPY),S&P 500,682.7341
-2025-12-26,TSM,TSMC,AI semis,299.5445
-2025-12-26,VRT,Vertiv,AI power,167.3744
+2025-12-26,SPY,S&P 500 (SPY),S&P 500,682.734
+2025-12-26,TSM,TSMC,AI semis,299.5446
+2025-12-26,VRT,Vertiv,AI power,167.3743
 2025-12-26,VST,Vistra,AI power,160.7107
 2025-12-29,AAPL,Apple,Big Tech,272.8096
 2025-12-29,AMD,AMD,AI semis,215.61
 2025-12-29,AMZN,Amazon,Big Tech,232.07
 2025-12-29,APLD,Applied Digital,AI cloud & data-center,24.81
-2025-12-29,AVGO,Broadcom,AI semis,346.8352
-2025-12-29,CEG,Constellation,AI power,356.2032
+2025-12-29,CEG,Constellation,AI power,356.2033
 2025-12-29,CORZ,Core Scientific,AI cloud & data-center,15.08
 2025-12-29,CRWV,CoreWeave,AI cloud & data-center,74.92
-2025-12-29,ETN,Eaton,AI power,317.8073
+2025-12-29,ETN,Eaton,AI power,317.8074
 2025-12-29,GEV,GE Vernova,AI power,661.8456
 2025-12-29,GOOGL,Alphabet,Big Tech,312.71
 2025-12-29,IREN,IREN,AI cloud & data-center,39.41
@@ -457,15 +415,14 @@ Date,ticker,name,group,close
 2025-12-29,MU,Micron,AI semis,294.0968
 2025-12-29,NBIS,Nebius,AI cloud & data-center,86.04
 2025-12-29,NVDA,Nvidia,AI semis,187.4809
-2025-12-29,SPY,S&P 500 (SPY),S&P 500,680.3011
+2025-12-29,SPY,S&P 500 (SPY),S&P 500,680.301
 2025-12-29,TSM,TSMC,AI semis,297.6454
 2025-12-29,VRT,Vertiv,AI power,165.4167
-2025-12-29,VST,Vistra,AI power,160.8797
+2025-12-29,VST,Vistra,AI power,160.8796
 2025-12-30,AAPL,Apple,Big Tech,272.1319
 2025-12-30,AMD,AMD,AI semis,215.34
 2025-12-30,AMZN,Amazon,Big Tech,232.53
 2025-12-30,APLD,Applied Digital,AI cloud & data-center,24.08
-2025-12-30,AVGO,Broadcom,AI semis,347.2918
 2025-12-30,CEG,Constellation,AI power,355.0005
 2025-12-30,CORZ,Core Scientific,AI cloud & data-center,14.61
 2025-12-30,CRWV,CoreWeave,AI cloud & data-center,73.9
@@ -473,8 +430,8 @@ Date,ticker,name,group,close
 2025-12-30,GEV,GE Vernova,AI power,658.0349
 2025-12-30,GOOGL,Alphabet,Big Tech,312.9992
 2025-12-30,IREN,IREN,AI cloud & data-center,38.3
-2025-12-30,META,Meta,Big Tech,663.7326
-2025-12-30,MRVL,Marvell,AI semis,86.614
+2025-12-30,META,Meta,Big Tech,663.7327
+2025-12-30,MRVL,Marvell,AI semis,86.6139
 2025-12-30,MSFT,Microsoft,Big Tech,483.4729
 2025-12-30,MU,Micron,AI semis,292.3584
 2025-12-30,NBIS,Nebius,AI cloud & data-center,85.17
@@ -483,15 +440,14 @@ Date,ticker,name,group,close
 2025-12-30,TSM,TSMC,AI semis,296.32
 2025-12-30,VRT,Vertiv,AI power,164.1383
 2025-12-30,VST,Vistra,AI power,161.655
-2025-12-31,AAPL,Apple,Big Tech,270.9161
+2025-12-31,AAPL,Apple,Big Tech,270.9162
 2025-12-31,AMD,AMD,AI semis,214.16
 2025-12-31,AMZN,Amazon,Big Tech,230.82
 2025-12-31,APLD,Applied Digital,AI cloud & data-center,24.52
-2025-12-31,AVGO,Broadcom,AI semis,343.5692
 2025-12-31,CEG,Constellation,AI power,351.1733
 2025-12-31,CORZ,Core Scientific,AI cloud & data-center,14.56
 2025-12-31,CRWV,CoreWeave,AI cloud & data-center,71.61
-2025-12-31,ETN,Eaton,AI power,314.9006
+2025-12-31,ETN,Eaton,AI power,314.9007
 2025-12-31,GEV,GE Vernova,AI power,651.9797
 2025-12-31,GOOGL,Alphabet,Big Tech,312.1515
 2025-12-31,IREN,IREN,AI cloud & data-center,37.77
@@ -501,21 +457,20 @@ Date,ticker,name,group,close
 2025-12-31,MU,Micron,AI semis,285.1451
 2025-12-31,NBIS,Nebius,AI cloud & data-center,83.705
 2025-12-31,NVDA,Nvidia,AI semis,185.7677
-2025-12-31,SPY,S&P 500 (SPY),S&P 500,674.4361
-2025-12-31,TSM,TSMC,AI semis,300.5831
+2025-12-31,SPY,S&P 500 (SPY),S&P 500,674.4362
+2025-12-31,TSM,TSMC,AI semis,300.5832
 2025-12-31,VRT,Vertiv,AI power,161.8112
 2025-12-31,VST,Vistra,AI power,160.3727
-2026-01-02,AAPL,Apple,Big Tech,270.0691
+2026-01-02,AAPL,Apple,Big Tech,270.0692
 2026-01-02,AMD,AMD,AI semis,223.47
 2026-01-02,AMZN,Amazon,Big Tech,226.5
 2026-01-02,APLD,Applied Digital,AI cloud & data-center,28.11
-2026-01-02,AVGO,Broadcom,AI semis,345.0781
-2026-01-02,CEG,Constellation,AI power,364.0762
+2026-01-02,CEG,Constellation,AI power,364.0763
 2026-01-02,CORZ,Core Scientific,AI cloud & data-center,15.99
 2026-01-02,CRWV,CoreWeave,AI cloud & data-center,79.32
 2026-01-02,ETN,Eaton,AI power,323.6009
-2026-01-02,GEV,GE Vernova,AI power,677.8965
-2026-01-02,GOOGL,Alphabet,Big Tech,314.2957
+2026-01-02,GEV,GE Vernova,AI power,677.8964
+2026-01-02,GOOGL,Alphabet,Big Tech,314.2956
 2026-01-02,IREN,IREN,AI cloud & data-center,42.7
 2026-01-02,META,Meta,Big Tech,648.2443
 2026-01-02,MRVL,Marvell,AI semis,89.2395
@@ -531,17 +486,16 @@ Date,ticker,name,group,close
 2026-01-05,AMD,AMD,AI semis,221.08
 2026-01-05,AMZN,Amazon,Big Tech,233.06
 2026-01-05,APLD,Applied Digital,AI cloud & data-center,30.2
-2026-01-05,AVGO,Broadcom,AI semis,340.9088
 2026-01-05,CEG,Constellation,AI power,352.8334
 2026-01-05,CORZ,Core Scientific,AI cloud & data-center,16.73
 2026-01-05,CRWV,CoreWeave,AI cloud & data-center,76.86
 2026-01-05,ETN,Eaton,AI power,318.6082
-2026-01-05,GEV,GE Vernova,AI power,679.7034
+2026-01-05,GEV,GE Vernova,AI power,679.7033
 2026-01-05,GOOGL,Alphabet,Big Tech,315.6819
 2026-01-05,IREN,IREN,AI cloud & data-center,48.24
-2026-01-05,META,Meta,Big Tech,656.5965
+2026-01-05,META,Meta,Big Tech,656.5964
 2026-01-05,MRVL,Marvell,AI semis,90.0781
-2026-01-05,MSFT,Microsoft,Big Tech,468.9632
+2026-01-05,MSFT,Microsoft,Big Tech,468.9631
 2026-01-05,MU,Micron,AI semis,311.8603
 2026-01-05,NBIS,Nebius,AI cloud & data-center,92.83
 2026-01-05,NVDA,Nvidia,AI semis,187.3813
@@ -553,7 +507,6 @@ Date,ticker,name,group,close
 2026-01-06,AMD,AMD,AI semis,214.35
 2026-01-06,AMZN,Amazon,Big Tech,240.93
 2026-01-06,APLD,Applied Digital,AI cloud & data-center,30.26
-2026-01-06,AVGO,Broadcom,AI semis,341.2563
 2026-01-06,CEG,Constellation,AI power,352.4755
 2026-01-06,CORZ,Core Scientific,AI cloud & data-center,16.79
 2026-01-06,CRWV,CoreWeave,AI cloud & data-center,77.94
@@ -568,24 +521,23 @@ Date,ticker,name,group,close
 2026-01-06,NBIS,Nebius,AI cloud & data-center,100.24
 2026-01-06,NVDA,Nvidia,AI semis,186.5048
 2026-01-06,SPY,S&P 500 (SPY),S&P 500,684.2177
-2026-01-06,TSM,TSMC,AI semis,323.867
+2026-01-06,TSM,TSMC,AI semis,323.8669
 2026-01-06,VRT,Vertiv,AI power,174.7353
 2026-01-06,VST,Vistra,AI power,168.524
 2026-01-07,AAPL,Apple,Big Tech,259.4262
 2026-01-07,AMD,AMD,AI semis,210.02
 2026-01-07,AMZN,Amazon,Big Tech,241.56
 2026-01-07,APLD,Applied Digital,AI cloud & data-center,29.56
-2026-01-07,AVGO,Broadcom,AI semis,340.9882
 2026-01-07,CEG,Constellation,AI power,336.6202
 2026-01-07,CORZ,Core Scientific,AI cloud & data-center,16.24
 2026-01-07,CRWV,CoreWeave,AI cloud & data-center,77.18
 2026-01-07,ETN,Eaton,AI power,319.0135
 2026-01-07,GEV,GE Vernova,AI power,661.1949
-2026-01-07,GOOGL,Alphabet,Big Tech,321.1071
+2026-01-07,GOOGL,Alphabet,Big Tech,321.1072
 2026-01-07,IREN,IREN,AI cloud & data-center,43.625
 2026-01-07,META,Meta,Big Tech,646.5301
 2026-01-07,MRVL,Marvell,AI semis,84.4975
-2026-01-07,MSFT,Microsoft,Big Tech,479.4958
+2026-01-07,MSFT,Microsoft,Big Tech,479.4959
 2026-01-07,MU,Micron,AI semis,339.2349
 2026-01-07,NBIS,Nebius,AI cloud & data-center,96.21
 2026-01-07,NVDA,Nvidia,AI semis,188.3674
@@ -597,7 +549,6 @@ Date,ticker,name,group,close
 2026-01-08,AMD,AMD,AI semis,204.68
 2026-01-08,AMZN,Amazon,Big Tech,246.29
 2026-01-08,APLD,Applied Digital,AI cloud & data-center,31.94
-2026-01-08,AVGO,Broadcom,AI semis,330.0488
 2026-01-08,CEG,Constellation,AI power,320.6257
 2026-01-08,CORZ,Core Scientific,AI cloud & data-center,16.68
 2026-01-08,CRWV,CoreWeave,AI cloud & data-center,77.09
@@ -605,21 +556,20 @@ Date,ticker,name,group,close
 2026-01-08,GEV,GE Vernova,AI power,627.3325
 2026-01-08,GOOGL,Alphabet,Big Tech,324.5578
 2026-01-08,IREN,IREN,AI cloud & data-center,45.68
-2026-01-08,META,Meta,Big Tech,643.9089
+2026-01-08,META,Meta,Big Tech,643.9088
 2026-01-08,MRVL,Marvell,AI semis,83.3095
 2026-01-08,MSFT,Microsoft,Big Tech,474.1799
 2026-01-08,MU,Micron,AI semis,326.7165
 2026-01-08,NBIS,Nebius,AI cloud & data-center,97.3
 2026-01-08,NVDA,Nvidia,AI semis,184.3134
 2026-01-08,SPY,S&P 500 (SPY),S&P 500,681.9429
-2026-01-08,TSM,TSMC,AI semis,314.5494
+2026-01-08,TSM,TSMC,AI semis,314.5495
 2026-01-08,VRT,Vertiv,AI power,160.5827
 2026-01-08,VST,Vistra,AI power,149.7064
 2026-01-09,AAPL,Apple,Big Tech,258.4695
 2026-01-09,AMD,AMD,AI semis,203.17
 2026-01-09,AMZN,Amazon,Big Tech,247.38
 2026-01-09,APLD,Applied Digital,AI cloud & data-center,37.68
-2026-01-09,AVGO,Broadcom,AI semis,342.4475
 2026-01-09,CEG,Constellation,AI power,340.4871
 2026-01-09,CORZ,Core Scientific,AI cloud & data-center,17.14
 2026-01-09,CRWV,CoreWeave,AI cloud & data-center,80.14
@@ -641,7 +591,6 @@ Date,ticker,name,group,close
 2026-01-12,AMD,AMD,AI semis,207.69
 2026-01-12,AMZN,Amazon,Big Tech,246.47
 2026-01-12,APLD,Applied Digital,AI cloud & data-center,38.21
-2026-01-12,AVGO,Broadcom,AI semis,349.6346
 2026-01-12,CEG,Constellation,AI power,333.8666
 2026-01-12,CORZ,Core Scientific,AI cloud & data-center,17.48
 2026-01-12,CRWV,CoreWeave,AI cloud & data-center,89.93
@@ -657,13 +606,12 @@ Date,ticker,name,group,close
 2026-01-12,NVDA,Nvidia,AI semis,184.2138
 2026-01-12,SPY,S&P 500 (SPY),S&P 500,687.5308
 2026-01-12,TSM,TSMC,AI semis,328.1597
-2026-01-12,VRT,Vertiv,AI power,169.8214
+2026-01-12,VRT,Vertiv,AI power,169.8213
 2026-01-12,VST,Vistra,AI power,171.5559
 2026-01-13,AAPL,Apple,Big Tech,260.1437
 2026-01-13,AMD,AMD,AI semis,220.97
 2026-01-13,AMZN,Amazon,Big Tech,242.6
 2026-01-13,APLD,Applied Digital,AI cloud & data-center,36.71
-2026-01-13,AVGO,Broadcom,AI semis,352.017
 2026-01-13,CEG,Constellation,AI power,331.5505
 2026-01-13,CORZ,Core Scientific,AI cloud & data-center,18.03
 2026-01-13,CRWV,CoreWeave,AI cloud & data-center,87.48
@@ -679,13 +627,12 @@ Date,ticker,name,group,close
 2026-01-13,NVDA,Nvidia,AI semis,185.0804
 2026-01-13,SPY,S&P 500 (SPY),S&P 500,686.1561
 2026-01-13,TSM,TSMC,AI semis,327.6058
-2026-01-13,VRT,Vertiv,AI power,172.508
+2026-01-13,VRT,Vertiv,AI power,172.5081
 2026-01-13,VST,Vistra,AI power,170.4028
 2026-01-14,AAPL,Apple,Big Tech,259.0575
 2026-01-14,AMD,AMD,AI semis,223.6
 2026-01-14,AMZN,Amazon,Big Tech,236.65
 2026-01-14,APLD,Applied Digital,AI cloud & data-center,36.1
-2026-01-14,AVGO,Broadcom,AI semis,337.4047
 2026-01-14,CEG,Constellation,AI power,328.4192
 2026-01-14,CORZ,Core Scientific,AI cloud & data-center,17.92
 2026-01-14,CRWV,CoreWeave,AI cloud & data-center,89.8
@@ -699,23 +646,22 @@ Date,ticker,name,group,close
 2026-01-14,MU,Micron,AI semis,333.0406
 2026-01-14,NBIS,Nebius,AI cloud & data-center,101.98
 2026-01-14,NVDA,Nvidia,AI semis,182.4209
-2026-01-14,SPY,S&P 500 (SPY),S&P 500,682.7835
+2026-01-14,SPY,S&P 500 (SPY),S&P 500,682.7834
 2026-01-14,TSM,TSMC,AI semis,323.5504
 2026-01-14,VRT,Vertiv,AI power,170.6503
-2026-01-14,VST,Vistra,AI power,167.9674
-2026-01-15,AAPL,Apple,Big Tech,257.3135
+2026-01-14,VST,Vistra,AI power,167.9673
+2026-01-15,AAPL,Apple,Big Tech,257.3136
 2026-01-15,AMD,AMD,AI semis,227.92
 2026-01-15,AMZN,Amazon,Big Tech,238.18
 2026-01-15,APLD,Applied Digital,AI cloud & data-center,35.22
-2026-01-15,AVGO,Broadcom,AI semis,340.5117
 2026-01-15,CEG,Constellation,AI power,339.1749
 2026-01-15,CORZ,Core Scientific,AI cloud & data-center,18.08
 2026-01-15,CRWV,CoreWeave,AI cloud & data-center,95.01
-2026-01-15,ETN,Eaton,AI power,329.6812
+2026-01-15,ETN,Eaton,AI power,329.6813
 2026-01-15,GEV,GE Vernova,AI power,641.139
-2026-01-15,GOOGL,Alphabet,Big Tech,331.8778
+2026-01-15,GOOGL,Alphabet,Big Tech,331.8779
 2026-01-15,IREN,IREN,AI cloud & data-center,51.89
-2026-01-15,META,Meta,Big Tech,618.7329
+2026-01-15,META,Meta,Big Tech,618.733
 2026-01-15,MRVL,Marvell,AI semis,80.3024
 2026-01-15,MSFT,Microsoft,Big Tech,452.9062
 2026-01-15,MU,Micron,AI semis,336.3176
@@ -723,17 +669,16 @@ Date,ticker,name,group,close
 2026-01-15,NVDA,Nvidia,AI semis,186.3155
 2026-01-15,SPY,S&P 500 (SPY),S&P 500,684.6429
 2026-01-15,TSM,TSMC,AI semis,337.9223
-2026-01-15,VRT,Vertiv,AI power,172.3282
+2026-01-15,VRT,Vertiv,AI power,172.3283
 2026-01-15,VST,Vistra,AI power,179.1108
 2026-01-16,AAPL,Apple,Big Tech,254.6429
 2026-01-16,AMD,AMD,AI semis,231.83
 2026-01-16,AMZN,Amazon,Big Tech,239.12
 2026-01-16,APLD,Applied Digital,AI cloud & data-center,37.4
-2026-01-16,AVGO,Broadcom,AI semis,349.1382
 2026-01-16,CEG,Constellation,AI power,305.8837
 2026-01-16,CORZ,Core Scientific,AI cloud & data-center,18.89
 2026-01-16,CRWV,CoreWeave,AI cloud & data-center,101.23
-2026-01-16,ETN,Eaton,AI power,339.8547
+2026-01-16,ETN,Eaton,AI power,339.8546
 2026-01-16,GEV,GE Vernova,AI power,680.3922
 2026-01-16,GOOGL,Alphabet,Big Tech,329.1054
 2026-01-16,IREN,IREN,AI cloud & data-center,57.82
@@ -743,19 +688,18 @@ Date,ticker,name,group,close
 2026-01-16,MU,Micron,AI semis,362.4134
 2026-01-16,NBIS,Nebius,AI cloud & data-center,108.73
 2026-01-16,NVDA,Nvidia,AI semis,185.4987
-2026-01-16,SPY,S&P 500 (SPY),S&P 500,684.0692
-2026-01-16,TSM,TSMC,AI semis,338.6741
+2026-01-16,SPY,S&P 500 (SPY),S&P 500,684.0693
+2026-01-16,TSM,TSMC,AI semis,338.674
 2026-01-16,VRT,Vertiv,AI power,176.7129
 2026-01-16,VST,Vistra,AI power,165.6114
 2026-01-20,AAPL,Apple,Big Tech,245.8435
 2026-01-20,AMD,AMD,AI semis,231.92
 2026-01-20,AMZN,Amazon,Big Tech,231.0
 2026-01-20,APLD,Applied Digital,AI cloud & data-center,35.46
-2026-01-20,AVGO,Broadcom,AI semis,330.168
 2026-01-20,CEG,Constellation,AI power,293.6468
 2026-01-20,CORZ,Core Scientific,AI cloud & data-center,18.36
 2026-01-20,CRWV,CoreWeave,AI cloud & data-center,95.22
-2026-01-20,ETN,Eaton,AI power,333.7645
+2026-01-20,ETN,Eaton,AI power,333.7644
 2026-01-20,GEV,GE Vernova,AI power,683.6965
 2026-01-20,GOOGL,Alphabet,Big Tech,321.1271
 2026-01-20,IREN,IREN,AI cloud & data-center,54.26
@@ -765,7 +709,7 @@ Date,ticker,name,group,close
 2026-01-20,MU,Micron,AI semis,364.6613
 2026-01-20,NBIS,Nebius,AI cloud & data-center,99.29
 2026-01-20,NVDA,Nvidia,AI semis,177.3708
-2026-01-20,SPY,S&P 500 (SPY),S&P 500,670.1437
+2026-01-20,SPY,S&P 500 (SPY),S&P 500,670.1438
 2026-01-20,TSM,TSMC,AI semis,323.5999
 2026-01-20,VRT,Vertiv,AI power,174.965
 2026-01-20,VST,Vistra,AI power,155.8795
@@ -773,11 +717,10 @@ Date,ticker,name,group,close
 2026-01-21,AMD,AMD,AI semis,249.8
 2026-01-21,AMZN,Amazon,Big Tech,231.31
 2026-01-21,APLD,Applied Digital,AI cloud & data-center,35.06
-2026-01-21,AVGO,Broadcom,AI semis,326.3957
 2026-01-21,CEG,Constellation,AI power,292.6229
 2026-01-21,CORZ,Core Scientific,AI cloud & data-center,18.2
 2026-01-21,CRWV,CoreWeave,AI cloud & data-center,94.05
-2026-01-21,ETN,Eaton,AI power,334.1303
+2026-01-21,ETN,Eaton,AI power,334.1302
 2026-01-21,GEV,GE Vernova,AI power,666.7554
 2026-01-21,GOOGL,Alphabet,Big Tech,327.4898
 2026-01-21,IREN,IREN,AI cloud & data-center,53.48
@@ -787,7 +730,7 @@ Date,ticker,name,group,close
 2026-01-21,MU,Micron,AI semis,388.7489
 2026-01-21,NBIS,Nebius,AI cloud & data-center,98.87
 2026-01-21,NVDA,Nvidia,AI semis,182.6002
-2026-01-21,SPY,S&P 500 (SPY),S&P 500,677.8779
+2026-01-21,SPY,S&P 500 (SPY),S&P 500,677.878
 2026-01-21,TSM,TSMC,AI semis,322.5712
 2026-01-21,VRT,Vertiv,AI power,181.2473
 2026-01-21,VST,Vistra,AI power,159.0704
@@ -795,12 +738,11 @@ Date,ticker,name,group,close
 2026-01-22,AMD,AMD,AI semis,253.73
 2026-01-22,AMZN,Amazon,Big Tech,234.34
 2026-01-22,APLD,Applied Digital,AI cloud & data-center,34.74
-2026-01-22,AVGO,Broadcom,AI semis,323.1099
-2026-01-22,CEG,Constellation,AI power,285.6446
+2026-01-22,CEG,Constellation,AI power,285.6445
 2026-01-22,CORZ,Core Scientific,AI cloud & data-center,18.08
 2026-01-22,CRWV,CoreWeave,AI cloud & data-center,91.79
 2026-01-22,ETN,Eaton,AI power,330.2547
-2026-01-22,GEV,GE Vernova,AI power,660.546
+2026-01-22,GEV,GE Vernova,AI power,660.5459
 2026-01-22,GOOGL,Alphabet,Big Tech,329.644
 2026-01-22,IREN,IREN,AI cloud & data-center,52.26
 2026-01-22,META,Meta,Big Tech,645.4736
@@ -817,7 +759,6 @@ Date,ticker,name,group,close
 2026-01-23,AMD,AMD,AI semis,259.68
 2026-01-23,AMZN,Amazon,Big Tech,239.16
 2026-01-23,APLD,Applied Digital,AI cloud & data-center,37.69
-2026-01-23,AVGO,Broadcom,AI semis,317.7097
 2026-01-23,CEG,Constellation,AI power,287.3444
 2026-01-23,CORZ,Core Scientific,AI cloud & data-center,18.79
 2026-01-23,CRWV,CoreWeave,AI cloud & data-center,92.98
@@ -825,43 +766,41 @@ Date,ticker,name,group,close
 2026-01-23,GEV,GE Vernova,AI power,656.6626
 2026-01-23,GOOGL,Alphabet,Big Tech,327.041
 2026-01-23,IREN,IREN,AI cloud & data-center,56.68
-2026-01-23,META,Meta,Big Tech,656.5665
+2026-01-23,META,Meta,Big Tech,656.5666
 2026-01-23,MRVL,Marvell,AI semis,80.1526
-2026-01-23,MSFT,Microsoft,Big Tech,462.1199
+2026-01-23,MSFT,Microsoft,Big Tech,462.1198
 2026-01-23,MU,Micron,AI semis,399.2791
 2026-01-23,NBIS,Nebius,AI cloud & data-center,94.5
 2026-01-23,NVDA,Nvidia,AI semis,186.9331
 2026-01-23,SPY,S&P 500 (SPY),S&P 500,681.6659
 2026-01-23,TSM,TSMC,AI semis,331.226
 2026-01-23,VRT,Vertiv,AI power,182.2661
-2026-01-23,VST,Vistra,AI power,159.1698
+2026-01-23,VST,Vistra,AI power,159.1699
 2026-01-26,AAPL,Apple,Big Tech,254.5233
 2026-01-26,AMD,AMD,AI semis,251.31
 2026-01-26,AMZN,Amazon,Big Tech,238.42
 2026-01-26,APLD,Applied Digital,AI cloud & data-center,36.18
-2026-01-26,AVGO,Broadcom,AI semis,322.4746
-2026-01-26,CEG,Constellation,AI power,283.5768
+2026-01-26,CEG,Constellation,AI power,283.5769
 2026-01-26,CORZ,Core Scientific,AI cloud & data-center,19.05
 2026-01-26,CRWV,CoreWeave,AI cloud & data-center,98.31
 2026-01-26,ETN,Eaton,AI power,328.5146
 2026-01-26,GEV,GE Vernova,AI power,664.8586
 2026-01-26,GOOGL,Alphabet,Big Tech,332.3566
 2026-01-26,IREN,IREN,AI cloud & data-center,52.36
-2026-01-26,META,Meta,Big Tech,670.1212
+2026-01-26,META,Meta,Big Tech,670.1213
 2026-01-26,MRVL,Marvell,AI semis,81.6911
 2026-01-26,MSFT,Microsoft,Big Tech,466.4143
 2026-01-26,MU,Micron,AI semis,388.7289
 2026-01-26,NBIS,Nebius,AI cloud & data-center,91.46
 2026-01-26,NVDA,Nvidia,AI semis,185.7378
-2026-01-26,SPY,S&P 500 (SPY),S&P 500,685.1275
+2026-01-26,SPY,S&P 500 (SPY),S&P 500,685.1274
 2026-01-26,TSM,TSMC,AI semis,329.0895
 2026-01-26,VRT,Vertiv,AI power,181.0076
 2026-01-26,VST,Vistra,AI power,157.8676
-2026-01-27,AAPL,Apple,Big Tech,257.3734
+2026-01-27,AAPL,Apple,Big Tech,257.3733
 2026-01-27,AMD,AMD,AI semis,252.03
 2026-01-27,AMZN,Amazon,Big Tech,244.68
 2026-01-27,APLD,Applied Digital,AI cloud & data-center,41.35
-2026-01-27,AVGO,Broadcom,AI semis,330.3566
 2026-01-27,CEG,Constellation,AI power,287.0462
 2026-01-27,CORZ,Core Scientific,AI cloud & data-center,19.94
 2026-01-27,CRWV,CoreWeave,AI cloud & data-center,108.86
@@ -876,14 +815,13 @@ Date,ticker,name,group,close
 2026-01-27,NBIS,Nebius,AI cloud & data-center,97.87
 2026-01-27,NVDA,Nvidia,AI semis,187.7798
 2026-01-27,SPY,S&P 500 (SPY),S&P 500,687.8572
-2026-01-27,TSM,TSMC,AI semis,334.6583
+2026-01-27,TSM,TSMC,AI semis,334.6582
 2026-01-27,VRT,Vertiv,AI power,188.9778
 2026-01-27,VST,Vistra,AI power,163.2853
 2026-01-28,AAPL,Apple,Big Tech,255.5497
 2026-01-28,AMD,AMD,AI semis,252.74
 2026-01-28,AMZN,Amazon,Big Tech,243.01
 2026-01-28,APLD,Applied Digital,AI cloud & data-center,40.22
-2026-01-28,AVGO,Broadcom,AI semis,330.8033
 2026-01-28,CEG,Constellation,AI power,286.241
 2026-01-28,CORZ,Core Scientific,AI cloud & data-center,19.49
 2026-01-28,CRWV,CoreWeave,AI cloud & data-center,106.02
@@ -891,26 +829,25 @@ Date,ticker,name,group,close
 2026-01-28,GEV,GE Vernova,AI power,710.3812
 2026-01-28,GOOGL,Alphabet,Big Tech,335.0991
 2026-01-28,IREN,IREN,AI cloud & data-center,62.94
-2026-01-28,META,Meta,Big Tech,666.5033
+2026-01-28,META,Meta,Big Tech,666.5034
 2026-01-28,MRVL,Marvell,AI semis,83.5393
 2026-01-28,MSFT,Microsoft,Big Tech,477.671
 2026-01-28,MU,Micron,AI semis,434.876
 2026-01-28,NBIS,Nebius,AI cloud & data-center,100.43
 2026-01-28,NVDA,Nvidia,AI semis,190.768
 2026-01-28,SPY,S&P 500 (SPY),S&P 500,687.788
-2026-01-28,TSM,TSMC,AI semis,338.5751
+2026-01-28,TSM,TSMC,AI semis,338.5752
 2026-01-28,VRT,Vertiv,AI power,193.5222
 2026-01-28,VST,Vistra,AI power,164.6571
 2026-01-29,AAPL,Apple,Big Tech,257.3833
 2026-01-29,AMD,AMD,AI semis,252.18
 2026-01-29,AMZN,Amazon,Big Tech,241.73
 2026-01-29,APLD,Applied Digital,AI cloud & data-center,38.07
-2026-01-29,AVGO,Broadcom,AI semis,328.3116
-2026-01-29,CEG,Constellation,AI power,285.744
+2026-01-29,CEG,Constellation,AI power,285.7439
 2026-01-29,CORZ,Core Scientific,AI cloud & data-center,18.84
 2026-01-29,CRWV,CoreWeave,AI cloud & data-center,99.53
 2026-01-29,ETN,Eaton,AI power,350.3543
-2026-01-29,GEV,GE Vernova,AI power,716.1714
+2026-01-29,GEV,GE Vernova,AI power,716.1713
 2026-01-29,GOOGL,Alphabet,Big Tech,337.333
 2026-01-29,IREN,IREN,AI cloud & data-center,59.84
 2026-01-29,META,Meta,Big Tech,735.8517
@@ -920,19 +857,18 @@ Date,ticker,name,group,close
 2026-01-29,NBIS,Nebius,AI cloud & data-center,94.91
 2026-01-29,NVDA,Nvidia,AI semis,191.7541
 2026-01-29,SPY,S&P 500 (SPY),S&P 500,686.4232
-2026-01-29,TSM,TSMC,AI semis,335.8551
+2026-01-29,TSM,TSMC,AI semis,335.855
 2026-01-29,VRT,Vertiv,AI power,194.8606
 2026-01-29,VST,Vistra,AI power,161.6153
 2026-01-30,AAPL,Apple,Big Tech,258.5792
 2026-01-30,AMD,AMD,AI semis,236.73
 2026-01-30,AMZN,Amazon,Big Tech,239.3
 2026-01-30,APLD,Applied Digital,AI cloud & data-center,33.88
-2026-01-30,AVGO,Broadcom,AI semis,328.8774
 2026-01-30,CEG,Constellation,AI power,279.0141
 2026-01-30,CORZ,Core Scientific,AI cloud & data-center,17.99
 2026-01-30,CRWV,CoreWeave,AI cloud & data-center,93.19
-2026-01-30,ETN,Eaton,AI power,347.4377
-2026-01-30,GEV,GE Vernova,AI power,725.1361
+2026-01-30,ETN,Eaton,AI power,347.4378
+2026-01-30,GEV,GE Vernova,AI power,725.136
 2026-01-30,GOOGL,Alphabet,Big Tech,337.0837
 2026-01-30,IREN,IREN,AI cloud & data-center,53.74
 2026-01-30,META,Meta,Big Tech,714.1143
@@ -941,7 +877,7 @@ Date,ticker,name,group,close
 2026-01-30,MU,Micron,AI semis,414.495
 2026-01-30,NBIS,Nebius,AI cloud & data-center,85.19
 2026-01-30,NVDA,Nvidia,AI semis,190.3795
-2026-01-30,SPY,S&P 500 (SPY),S&P 500,684.3758
+2026-01-30,SPY,S&P 500 (SPY),S&P 500,684.3759
 2026-01-30,TSM,TSMC,AI semis,326.9629
 2026-01-30,VRT,Vertiv,AI power,185.9515
 2026-01-30,VST,Vistra,AI power,157.4104
@@ -949,12 +885,11 @@ Date,ticker,name,group,close
 2026-02-02,AMD,AMD,AI semis,246.27
 2026-02-02,AMZN,Amazon,Big Tech,242.96
 2026-02-02,APLD,Applied Digital,AI cloud & data-center,34.8
-2026-02-02,AVGO,Broadcom,AI semis,328.6888
 2026-02-02,CEG,Constellation,AI power,269.2723
 2026-02-02,CORZ,Core Scientific,AI cloud & data-center,17.87
 2026-02-02,CRWV,CoreWeave,AI cloud & data-center,88.94
 2026-02-02,ETN,Eaton,AI power,355.3669
-2026-02-02,GEV,GE Vernova,AI power,753.6875
+2026-02-02,GEV,GE Vernova,AI power,753.6874
 2026-02-02,GOOGL,Alphabet,Big Tech,342.7583
 2026-02-02,IREN,IREN,AI cloud & data-center,53.08
 2026-02-02,META,Meta,Big Tech,704.0579
@@ -963,15 +898,14 @@ Date,ticker,name,group,close
 2026-02-02,MU,Micron,AI semis,437.3937
 2026-02-02,NBIS,Nebius,AI cloud & data-center,88.16
 2026-02-02,NVDA,Nvidia,AI semis,184.8812
-2026-02-02,SPY,S&P 500 (SPY),S&P 500,687.778
+2026-02-02,SPY,S&P 500 (SPY),S&P 500,687.7781
 2026-02-02,TSM,TSMC,AI semis,337.6454
 2026-02-02,VRT,Vertiv,AI power,189.7768
-2026-02-02,VST,Vistra,AI power,153.3446
+2026-02-02,VST,Vistra,AI power,153.3447
 2026-02-03,AAPL,Apple,Big Tech,268.5444
 2026-02-03,AMD,AMD,AI semis,242.11
 2026-02-03,AMZN,Amazon,Big Tech,238.62
 2026-02-03,APLD,Applied Digital,AI cloud & data-center,36.7
-2026-02-03,AVGO,Broadcom,AI semis,317.9876
 2026-02-03,CEG,Constellation,AI power,266.8567
 2026-02-03,CORZ,Core Scientific,AI cloud & data-center,17.74
 2026-02-03,CRWV,CoreWeave,AI cloud & data-center,90.06
@@ -981,23 +915,22 @@ Date,ticker,name,group,close
 2026-02-03,IREN,IREN,AI cloud & data-center,54.39
 2026-02-03,META,Meta,Big Tech,689.3969
 2026-02-03,MRVL,Marvell,AI semis,75.4671
-2026-02-03,MSFT,Microsoft,Big Tech,407.8298
+2026-02-03,MSFT,Microsoft,Big Tech,407.8299
 2026-02-03,MU,Micron,AI semis,419.0508
 2026-02-03,NBIS,Nebius,AI cloud & data-center,89.95
 2026-02-03,NVDA,Nvidia,AI semis,179.6319
 2026-02-03,SPY,S&P 500 (SPY),S&P 500,681.9626
 2026-02-03,TSM,TSMC,AI semis,332.0964
-2026-02-03,VRT,Vertiv,AI power,189.9166
+2026-02-03,VRT,Vertiv,AI power,189.9167
 2026-02-03,VST,Vistra,AI power,152.0921
 2026-02-04,AAPL,Apple,Big Tech,275.5301
 2026-02-04,AMD,AMD,AI semis,200.19
 2026-02-04,AMZN,Amazon,Big Tech,232.99
 2026-02-04,APLD,Applied Digital,AI cloud & data-center,31.54
-2026-02-04,AVGO,Broadcom,AI semis,305.7975
 2026-02-04,CEG,Constellation,AI power,248.9735
 2026-02-04,CORZ,Core Scientific,AI cloud & data-center,16.15
 2026-02-04,CRWV,CoreWeave,AI cloud & data-center,82.46
-2026-02-04,ETN,Eaton,AI power,360.8638
+2026-02-04,ETN,Eaton,AI power,360.8639
 2026-02-04,GEV,GE Vernova,AI power,744.9523
 2026-02-04,GOOGL,Alphabet,Big Tech,332.1372
 2026-02-04,IREN,IREN,AI cloud & data-center,44.94
@@ -1006,44 +939,42 @@ Date,ticker,name,group,close
 2026-02-04,MSFT,Microsoft,Big Tech,410.7853
 2026-02-04,MU,Micron,AI semis,379.0479
 2026-02-04,NBIS,Nebius,AI cloud & data-center,82.39
-2026-02-04,NVDA,Nvidia,AI semis,173.5061
-2026-02-04,SPY,S&P 500 (SPY),S&P 500,678.6592
-2026-02-04,TSM,TSMC,AI semis,322.1954
+2026-02-04,NVDA,Nvidia,AI semis,173.506
+2026-02-04,SPY,S&P 500 (SPY),S&P 500,678.6593
+2026-02-04,TSM,TSMC,AI semis,322.1953
 2026-02-04,VRT,Vertiv,AI power,182.336
 2026-02-04,VST,Vistra,AI power,141.6743
 2026-02-05,AAPL,Apple,Big Tech,274.9521
 2026-02-05,AMD,AMD,AI semis,192.5
 2026-02-05,AMZN,Amazon,Big Tech,222.69
 2026-02-05,APLD,Applied Digital,AI cloud & data-center,27.845
-2026-02-05,AVGO,Broadcom,AI semis,308.2395
 2026-02-05,CEG,Constellation,AI power,245.5937
 2026-02-05,CORZ,Core Scientific,AI cloud & data-center,14.815
 2026-02-05,CRWV,CoreWeave,AI cloud & data-center,74.65
 2026-02-05,ETN,Eaton,AI power,350.6509
 2026-02-05,GEV,GE Vernova,AI power,736.2771
-2026-02-05,GOOGL,Alphabet,Big Tech,330.352
+2026-02-05,GOOGL,Alphabet,Big Tech,330.3521
 2026-02-05,IREN,IREN,AI cloud & data-center,39.79
 2026-02-05,META,Meta,Big Tech,667.9785
 2026-02-05,MRVL,Marvell,AI semis,74.1384
-2026-02-05,MSFT,Microsoft,Big Tech,390.4341
+2026-02-05,MSFT,Microsoft,Big Tech,390.434
 2026-02-05,MU,Micron,AI semis,382.5347
 2026-02-05,NBIS,Nebius,AI cloud & data-center,73.87
 2026-02-05,NVDA,Nvidia,AI semis,171.2051
 2026-02-05,SPY,S&P 500 (SPY),S&P 500,670.1833
-2026-02-05,TSM,TSMC,AI semis,327.1311
+2026-02-05,TSM,TSMC,AI semis,327.131
 2026-02-05,VRT,Vertiv,AI power,177.5319
 2026-02-05,VST,Vistra,AI power,142.2211
 2026-02-06,AAPL,Apple,Big Tech,277.1544
 2026-02-06,AMD,AMD,AI semis,208.44
 2026-02-06,AMZN,Amazon,Big Tech,210.32
 2026-02-06,APLD,Applied Digital,AI cloud & data-center,34.95
-2026-02-06,AVGO,Broadcom,AI semis,330.4856
 2026-02-06,CEG,Constellation,AI power,259.8685
 2026-02-06,CORZ,Core Scientific,AI cloud & data-center,16.81
 2026-02-06,CRWV,CoreWeave,AI cloud & data-center,89.95
 2026-02-06,ETN,Eaton,AI power,369.5839
-2026-02-06,GEV,GE Vernova,AI power,778.026
-2026-02-06,GOOGL,Alphabet,Big Tech,321.9847
+2026-02-06,GEV,GE Vernova,AI power,778.0261
+2026-02-06,GOOGL,Alphabet,Big Tech,321.9848
 2026-02-06,IREN,IREN,AI cloud & data-center,41.83
 2026-02-06,META,Meta,Big Tech,659.2576
 2026-02-06,MRVL,Marvell,AI semis,80.2025
@@ -1051,7 +982,7 @@ Date,ticker,name,group,close
 2026-02-06,MU,Micron,AI semis,394.3237
 2026-02-06,NBIS,Nebius,AI cloud & data-center,86.1
 2026-02-06,NVDA,Nvidia,AI semis,184.682
-2026-02-06,SPY,S&P 500 (SPY),S&P 500,683.0406
+2026-02-06,SPY,S&P 500 (SPY),S&P 500,683.0407
 2026-02-06,TSM,TSMC,AI semis,345.0539
 2026-02-06,VRT,Vertiv,AI power,195.34
 2026-02-06,VST,Vistra,AI power,148.762
@@ -1059,8 +990,7 @@ Date,ticker,name,group,close
 2026-02-09,AMD,AMD,AI semis,216.0
 2026-02-09,AMZN,Amazon,Big Tech,208.72
 2026-02-09,APLD,Applied Digital,AI cloud & data-center,38.26
-2026-02-09,AVGO,Broadcom,AI semis,341.425
-2026-02-09,CEG,Constellation,AI power,270.5347
+2026-02-09,CEG,Constellation,AI power,270.5348
 2026-02-09,CORZ,Core Scientific,AI cloud & data-center,18.55
 2026-02-09,CRWV,CoreWeave,AI cloud & data-center,96.79
 2026-02-09,ETN,Eaton,AI power,372.7872
@@ -1081,34 +1011,32 @@ Date,ticker,name,group,close
 2026-02-10,AMD,AMD,AI semis,213.57
 2026-02-10,AMZN,Amazon,Big Tech,206.96
 2026-02-10,APLD,Applied Digital,AI cloud & data-center,37.47
-2026-02-10,AVGO,Broadcom,AI semis,337.9506
 2026-02-10,CEG,Constellation,AI power,269.5308
 2026-02-10,CORZ,Core Scientific,AI cloud & data-center,18.13
 2026-02-10,CRWV,CoreWeave,AI cloud & data-center,95.11
-2026-02-10,ETN,Eaton,AI power,373.1925
+2026-02-10,ETN,Eaton,AI power,373.1926
 2026-02-10,GEV,GE Vernova,AI power,789.4466
 2026-02-10,GOOGL,Alphabet,Big Tech,317.7163
 2026-02-10,IREN,IREN,AI cloud & data-center,42.93
 2026-02-10,META,Meta,Big Tech,668.4867
-2026-02-10,MRVL,Marvell,AI semis,81.9308
+2026-02-10,MRVL,Marvell,AI semis,81.9309
 2026-02-10,MSFT,Microsoft,Big Tech,409.8729
 2026-02-10,MU,Micron,AI semis,372.9036
 2026-02-10,NBIS,Nebius,AI cloud & data-center,91.79
 2026-02-10,NVDA,Nvidia,AI semis,187.7997
 2026-02-10,SPY,S&P 500 (SPY),S&P 500,684.5242
-2026-02-10,TSM,TSMC,AI semis,357.9718
+2026-02-10,TSM,TSMC,AI semis,357.9717
 2026-02-10,VRT,Vertiv,AI power,199.375
 2026-02-10,VST,Vistra,AI power,158.653
 2026-02-11,AAPL,Apple,Big Tech,274.8004
 2026-02-11,AMD,AMD,AI semis,213.58
 2026-02-11,AMZN,Amazon,Big Tech,204.08
 2026-02-11,APLD,Applied Digital,AI cloud & data-center,36.6
-2026-02-11,AVGO,Broadcom,AI semis,340.2537
-2026-02-11,CEG,Constellation,AI power,275.2069
+2026-02-11,CEG,Constellation,AI power,275.2068
 2026-02-11,CORZ,Core Scientific,AI cloud & data-center,18.09
 2026-02-11,CRWV,CoreWeave,AI cloud & data-center,95.15
 2026-02-11,ETN,Eaton,AI power,391.6015
-2026-02-11,GEV,GE Vernova,AI power,822.2708
+2026-02-11,GEV,GE Vernova,AI power,822.2707
 2026-02-11,GOOGL,Alphabet,Big Tech,310.117
 2026-02-11,IREN,IREN,AI cloud & data-center,42.67
 2026-02-11,META,Meta,Big Tech,666.4635
@@ -1125,13 +1053,12 @@ Date,ticker,name,group,close
 2026-02-12,AMD,AMD,AI semis,205.94
 2026-02-12,AMZN,Amazon,Big Tech,199.6
 2026-02-12,APLD,Applied Digital,AI cloud & data-center,36.17
-2026-02-12,AVGO,Broadcom,AI semis,328.7484
 2026-02-12,CEG,Constellation,AI power,274.4812
 2026-02-12,CORZ,Core Scientific,AI cloud & data-center,17.48
 2026-02-12,CRWV,CoreWeave,AI cloud & data-center,95.7
 2026-02-12,ETN,Eaton,AI power,385.9068
 2026-02-12,GEV,GE Vernova,AI power,815.1729
-2026-02-12,GOOGL,Alphabet,Big Tech,308.1623
+2026-02-12,GOOGL,Alphabet,Big Tech,308.1624
 2026-02-12,IREN,IREN,AI cloud & data-center,40.03
 2026-02-12,META,Meta,Big Tech,647.6464
 2026-02-12,MRVL,Marvell,AI semis,78.1545
@@ -1147,7 +1074,6 @@ Date,ticker,name,group,close
 2026-02-13,AMD,AMD,AI semis,207.32
 2026-02-13,AMZN,Amazon,Big Tech,198.79
 2026-02-13,APLD,Applied Digital,AI cloud & data-center,35.28
-2026-02-13,AVGO,Broadcom,AI semis,322.7923
 2026-02-13,CEG,Constellation,AI power,286.7181
 2026-02-13,CORZ,Core Scientific,AI cloud & data-center,17.84
 2026-02-13,CRWV,CoreWeave,AI cloud & data-center,96.04
@@ -1169,39 +1095,37 @@ Date,ticker,name,group,close
 2026-02-17,AMD,AMD,AI semis,203.08
 2026-02-17,AMZN,Amazon,Big Tech,201.15
 2026-02-17,APLD,Applied Digital,AI cloud & data-center,33.56
-2026-02-17,AVGO,Broadcom,AI semis,330.1084
 2026-02-17,CEG,Constellation,AI power,301.2116
 2026-02-17,CORZ,Core Scientific,AI cloud & data-center,17.23
 2026-02-17,CRWV,CoreWeave,AI cloud & data-center,91.0
-2026-02-17,ETN,Eaton,AI power,387.0536
+2026-02-17,ETN,Eaton,AI power,387.0537
 2026-02-17,GEV,GE Vernova,AI power,817.7584
 2026-02-17,GOOGL,Alphabet,Big Tech,301.2012
 2026-02-17,IREN,IREN,AI cloud & data-center,40.97
-2026-02-17,META,Meta,Big Tech,637.1613
-2026-02-17,MRVL,Marvell,AI semis,78.9337
-2026-02-17,MSFT,Microsoft,Big Tech,393.5978
+2026-02-17,META,Meta,Big Tech,637.1614
+2026-02-17,MRVL,Marvell,AI semis,78.9338
+2026-02-17,MSFT,Microsoft,Big Tech,393.5977
 2026-02-17,MU,Micron,AI semis,399.409
 2026-02-17,NBIS,Nebius,AI cloud & data-center,97.52
 2026-02-17,NVDA,Nvidia,AI semis,184.2437
 2026-02-17,SPY,S&P 500 (SPY),S&P 500,675.3559
-2026-02-17,TSM,TSMC,AI semis,360.2368
+2026-02-17,TSM,TSMC,AI semis,360.2369
 2026-02-17,VRT,Vertiv,AI power,243.2311
 2026-02-17,VST,Vistra,AI power,172.6494
 2026-02-18,AAPL,Apple,Big Tech,263.6788
 2026-02-18,AMD,AMD,AI semis,200.12
 2026-02-18,AMZN,Amazon,Big Tech,204.79
 2026-02-18,APLD,Applied Digital,AI cloud & data-center,31.91
-2026-02-18,AVGO,Broadcom,AI semis,331.0713
-2026-02-18,CEG,Constellation,AI power,292.3048
+2026-02-18,CEG,Constellation,AI power,292.3047
 2026-02-18,CORZ,Core Scientific,AI cloud & data-center,17.27
 2026-02-18,CRWV,CoreWeave,AI cloud & data-center,95.45
-2026-02-18,ETN,Eaton,AI power,376.0695
+2026-02-18,ETN,Eaton,AI power,376.0696
 2026-02-18,GEV,GE Vernova,AI power,816.1612
 2026-02-18,GOOGL,Alphabet,Big Tech,302.5077
 2026-02-18,IREN,IREN,AI cloud & data-center,42.08
-2026-02-18,META,Meta,Big Tech,641.0783
+2026-02-18,META,Meta,Big Tech,641.0782
 2026-02-18,MRVL,Marvell,AI semis,79.0137
-2026-02-18,MSFT,Microsoft,Big Tech,396.3152
+2026-02-18,MSFT,Microsoft,Big Tech,396.3153
 2026-02-18,MU,Micron,AI semis,420.5594
 2026-02-18,NBIS,Nebius,AI cloud & data-center,101.8
 2026-02-18,NVDA,Nvidia,AI semis,187.2419
@@ -1213,11 +1137,10 @@ Date,ticker,name,group,close
 2026-02-19,AMD,AMD,AI semis,203.37
 2026-02-19,AMZN,Amazon,Big Tech,204.86
 2026-02-19,APLD,Applied Digital,AI cloud & data-center,31.53
-2026-02-19,AVGO,Broadcom,AI semis,331.5478
 2026-02-19,CEG,Constellation,AI power,289.929
 2026-02-19,CORZ,Core Scientific,AI cloud & data-center,17.98
 2026-02-19,CRWV,CoreWeave,AI cloud & data-center,97.14
-2026-02-19,ETN,Eaton,AI power,373.0442
+2026-02-19,ETN,Eaton,AI power,373.0443
 2026-02-19,GEV,GE Vernova,AI power,833.1921
 2026-02-19,GOOGL,Alphabet,Big Tech,302.029
 2026-02-19,IREN,IREN,AI cloud & data-center,43.29
@@ -1235,13 +1158,12 @@ Date,ticker,name,group,close
 2026-02-20,AMD,AMD,AI semis,200.15
 2026-02-20,AMZN,Amazon,Big Tech,210.11
 2026-02-20,APLD,Applied Digital,AI cloud & data-center,29.04
-2026-02-20,AVGO,Broadcom,AI semis,330.2176
 2026-02-20,CEG,Constellation,AI power,293.0901
 2026-02-20,CORZ,Core Scientific,AI cloud & data-center,17.3
 2026-02-20,CRWV,CoreWeave,AI cloud & data-center,89.25
 2026-02-20,ETN,Eaton,AI power,369.1489
 2026-02-20,GEV,GE Vernova,AI power,828.9294
-2026-02-20,GOOGL,Alphabet,Big Tech,314.1261
+2026-02-20,GOOGL,Alphabet,Big Tech,314.1262
 2026-02-20,IREN,IREN,AI cloud & data-center,39.98
 2026-02-20,META,Meta,Big Tech,653.4769
 2026-02-20,MRVL,Marvell,AI semis,79.4033
@@ -1249,7 +1171,7 @@ Date,ticker,name,group,close
 2026-02-20,MU,Micron,AI semis,427.7726
 2026-02-20,NBIS,Nebius,AI cloud & data-center,97.92
 2026-02-20,NVDA,Nvidia,AI semis,189.0747
-2026-02-20,SPY,S&P 500 (SPY),S&P 500,681.8638
+2026-02-20,SPY,S&P 500 (SPY),S&P 500,681.8636
 2026-02-20,TSM,TSMC,AI semis,366.5079
 2026-02-20,VRT,Vertiv,AI power,243.4509
 2026-02-20,VST,Vistra,AI power,170.3829
@@ -1257,8 +1179,7 @@ Date,ticker,name,group,close
 2026-02-23,AMD,AMD,AI semis,196.6
 2026-02-23,AMZN,Amazon,Big Tech,205.27
 2026-02-23,APLD,Applied Digital,AI cloud & data-center,30.0
-2026-02-23,AVGO,Broadcom,AI semis,327.9245
-2026-02-23,CEG,Constellation,AI power,292.0562
+2026-02-23,CEG,Constellation,AI power,292.0563
 2026-02-23,CORZ,Core Scientific,AI cloud & data-center,16.89
 2026-02-23,CRWV,CoreWeave,AI cloud & data-center,90.84
 2026-02-23,ETN,Eaton,AI power,357.9473
@@ -1279,11 +1200,10 @@ Date,ticker,name,group,close
 2026-02-24,AMD,AMD,AI semis,213.84
 2026-02-24,AMZN,Amazon,Big Tech,208.56
 2026-02-24,APLD,Applied Digital,AI cloud & data-center,30.66
-2026-02-24,AVGO,Broadcom,AI semis,323.1099
 2026-02-24,CEG,Constellation,AI power,310.7845
 2026-02-24,CORZ,Core Scientific,AI cloud & data-center,17.87
 2026-02-24,CRWV,CoreWeave,AI cloud & data-center,99.3
-2026-02-24,ETN,Eaton,AI power,370.3155
+2026-02-24,ETN,Eaton,AI power,370.3156
 2026-02-24,GEV,GE Vernova,AI power,878.2355
 2026-02-24,GOOGL,Alphabet,Big Tech,310.0572
 2026-02-24,IREN,IREN,AI cloud & data-center,45.45
@@ -1293,7 +1213,7 @@ Date,ticker,name,group,close
 2026-02-24,MU,Micron,AI semis,417.6221
 2026-02-24,NBIS,Nebius,AI cloud & data-center,102.58
 2026-02-24,NVDA,Nvidia,AI semis,192.0928
-2026-02-24,SPY,S&P 500 (SPY),S&P 500,679.8065
+2026-02-24,SPY,S&P 500 (SPY),S&P 500,679.8066
 2026-02-24,TSM,TSMC,AI semis,381.5523
 2026-02-24,VRT,Vertiv,AI power,252.8393
 2026-02-24,VST,Vistra,AI power,170.6016
@@ -1301,15 +1221,14 @@ Date,ticker,name,group,close
 2026-02-25,AMD,AMD,AI semis,210.86
 2026-02-25,AMZN,Amazon,Big Tech,210.64
 2026-02-25,APLD,Applied Digital,AI cloud & data-center,29.08
-2026-02-25,AVGO,Broadcom,AI semis,329.8801
 2026-02-25,CEG,Constellation,AI power,323.9061
 2026-02-25,CORZ,Core Scientific,AI cloud & data-center,18.08
 2026-02-25,CRWV,CoreWeave,AI cloud & data-center,98.01
-2026-02-25,ETN,Eaton,AI power,369.2971
+2026-02-25,ETN,Eaton,AI power,369.2972
 2026-02-25,GEV,GE Vernova,AI power,874.5219
 2026-02-25,GOOGL,Alphabet,Big Tech,312.0518
 2026-02-25,IREN,IREN,AI cloud & data-center,44.03
-2026-02-25,META,Meta,Big Tech,651.5134
+2026-02-25,META,Meta,Big Tech,651.5135
 2026-02-25,MRVL,Marvell,AI semis,80.8419
 2026-02-25,MSFT,Microsoft,Big Tech,398.2139
 2026-02-25,MU,Micron,AI semis,428.6019
@@ -1323,18 +1242,17 @@ Date,ticker,name,group,close
 2026-02-26,AMD,AMD,AI semis,203.68
 2026-02-26,AMZN,Amazon,Big Tech,207.92
 2026-02-26,APLD,Applied Digital,AI cloud & data-center,28.65
-2026-02-26,AVGO,Broadcom,AI semis,319.3477
 2026-02-26,CEG,Constellation,AI power,321.6396
 2026-02-26,CORZ,Core Scientific,AI cloud & data-center,17.98
 2026-02-26,CRWV,CoreWeave,AI cloud & data-center,97.63
 2026-02-26,ETN,Eaton,AI power,370.3452
 2026-02-26,GEV,GE Vernova,AI power,874.9711
-2026-02-26,GOOGL,Alphabet,Big Tech,306.5468
+2026-02-26,GOOGL,Alphabet,Big Tech,306.5467
 2026-02-26,IREN,IREN,AI cloud & data-center,44.24
 2026-02-26,META,Meta,Big Tech,654.8224
 2026-02-26,MRVL,Marvell,AI semis,79.2135
 2026-02-26,MSFT,Microsoft,Big Tech,399.3272
-2026-02-26,MU,Micron,AI semis,415.1744
+2026-02-26,MU,Micron,AI semis,415.1743
 2026-02-26,NBIS,Nebius,AI cloud & data-center,104.88
 2026-02-26,NVDA,Nvidia,AI semis,184.164
 2026-02-26,SPY,S&P 500 (SPY),S&P 500,681.7351
@@ -1345,7 +1263,6 @@ Date,ticker,name,group,close
 2026-02-27,AMD,AMD,AI semis,200.21
 2026-02-27,AMZN,Amazon,Big Tech,210.0
 2026-02-27,APLD,Applied Digital,AI cloud & data-center,27.27
-2026-02-27,AVGO,Broadcom,AI semis,317.2133
 2026-02-27,CEG,Constellation,AI power,327.9221
 2026-02-27,CORZ,Core Scientific,AI cloud & data-center,16.97
 2026-02-27,CRWV,CoreWeave,AI cloud & data-center,79.56
@@ -1358,7 +1275,7 @@ Date,ticker,name,group,close
 2026-02-27,MSFT,Microsoft,Big Tech,390.4007
 2026-02-27,MU,Micron,AI semis,411.9873
 2026-02-27,NBIS,Nebius,AI cloud & data-center,91.19
-2026-02-27,NVDA,Nvidia,AI semis,176.4943
+2026-02-27,NVDA,Nvidia,AI semis,176.4942
 2026-02-27,SPY,S&P 500 (SPY),S&P 500,678.4615
 2026-02-27,TSM,TSMC,AI semis,370.5039
 2026-02-27,VRT,Vertiv,AI power,254.5772
@@ -1367,13 +1284,12 @@ Date,ticker,name,group,close
 2026-03-02,AMD,AMD,AI semis,198.62
 2026-03-02,AMZN,Amazon,Big Tech,208.39
 2026-03-02,APLD,Applied Digital,AI cloud & data-center,27.93
-2026-03-02,AVGO,Broadcom,AI semis,316.4887
 2026-03-02,CEG,Constellation,AI power,325.2183
 2026-03-02,CORZ,Core Scientific,AI cloud & data-center,16.49
 2026-03-02,CRWV,CoreWeave,AI cloud & data-center,78.05
 2026-03-02,ETN,Eaton,AI power,373.1233
 2026-03-02,GEV,GE Vernova,AI power,879.683
-2026-03-02,GOOGL,Alphabet,Big Tech,305.689
+2026-03-02,GOOGL,Alphabet,Big Tech,305.6891
 2026-03-02,IREN,IREN,AI cloud & data-center,41.39
 2026-03-02,META,Meta,Big Tech,651.3839
 2026-03-02,MRVL,Marvell,AI semis,80.782
@@ -1389,15 +1305,14 @@ Date,ticker,name,group,close
 2026-03-03,AMD,AMD,AI semis,190.95
 2026-03-03,AMZN,Amazon,Big Tech,208.73
 2026-03-03,APLD,Applied Digital,AI cloud & data-center,26.15
-2026-03-03,AVGO,Broadcom,AI semis,311.5451
-2026-03-03,CEG,Constellation,AI power,322.9419
+2026-03-03,CEG,Constellation,AI power,322.9418
 2026-03-03,CORZ,Core Scientific,AI cloud & data-center,15.3
 2026-03-03,CRWV,CoreWeave,AI cloud & data-center,73.78
-2026-03-03,ETN,Eaton,AI power,351.5309
+2026-03-03,ETN,Eaton,AI power,351.5308
 2026-03-03,GEV,GE Vernova,AI power,840.5696
 2026-03-03,GOOGL,Alphabet,Big Tech,302.757
 2026-03-03,IREN,IREN,AI cloud & data-center,38.85
-2026-03-03,META,Meta,Big Tech,652.8989
+2026-03-03,META,Meta,Big Tech,652.8988
 2026-03-03,MRVL,Marvell,AI semis,77.4352
 2026-03-03,MSFT,Microsoft,Big Tech,401.524
 2026-03-03,MU,Micron,AI semis,379.3276
@@ -1411,15 +1326,14 @@ Date,ticker,name,group,close
 2026-03-04,AMD,AMD,AI semis,202.07
 2026-03-04,AMZN,Amazon,Big Tech,216.82
 2026-03-04,APLD,Applied Digital,AI cloud & data-center,28.65
-2026-03-04,AVGO,Broadcom,AI semis,315.2081
 2026-03-04,CEG,Constellation,AI power,320.9339
 2026-03-04,CORZ,Core Scientific,AI cloud & data-center,15.84
 2026-03-04,CRWV,CoreWeave,AI cloud & data-center,79.5
 2026-03-04,ETN,Eaton,AI power,350.4433
-2026-03-04,GEV,GE Vernova,AI power,839.8408
-2026-03-04,GOOGL,Alphabet,Big Tech,302.3083
+2026-03-04,GEV,GE Vernova,AI power,839.8409
+2026-03-04,GOOGL,Alphabet,Big Tech,302.3082
 2026-03-04,IREN,IREN,AI cloud & data-center,43.84
-2026-03-04,META,Meta,Big Tech,665.5067
+2026-03-04,META,Meta,Big Tech,665.5068
 2026-03-04,MRVL,Marvell,AI semis,78.0146
 2026-03-04,MSFT,Microsoft,Big Tech,402.7865
 2026-03-04,MU,Micron,AI semis,400.398
@@ -1433,13 +1347,12 @@ Date,ticker,name,group,close
 2026-03-05,AMD,AMD,AI semis,199.45
 2026-03-05,AMZN,Amazon,Big Tech,218.94
 2026-03-05,APLD,Applied Digital,AI cloud & data-center,28.09
-2026-03-05,AVGO,Broadcom,AI semis,330.3367
-2026-03-05,CEG,Constellation,AI power,330.0991
+2026-03-05,CEG,Constellation,AI power,330.0992
 2026-03-05,CORZ,Core Scientific,AI cloud & data-center,16.0
 2026-03-05,CRWV,CoreWeave,AI cloud & data-center,74.82
 2026-03-05,ETN,Eaton,AI power,350.7695
 2026-03-05,GEV,GE Vernova,AI power,813.6255
-2026-03-05,GOOGL,Alphabet,Big Tech,300.0644
+2026-03-05,GOOGL,Alphabet,Big Tech,300.0643
 2026-03-05,IREN,IREN,AI cloud & data-center,40.125
 2026-03-05,META,Meta,Big Tech,658.3705
 2026-03-05,MRVL,Marvell,AI semis,75.607
@@ -1447,42 +1360,40 @@ Date,ticker,name,group,close
 2026-03-05,MU,Micron,AI semis,396.6815
 2026-03-05,NBIS,Nebius,AI cloud & data-center,95.65
 2026-03-05,NVDA,Nvidia,AI semis,182.6201
-2026-03-05,SPY,S&P 500 (SPY),S&P 500,673.8328
-2026-03-05,TSM,TSMC,AI semis,350.0093
+2026-03-05,SPY,S&P 500 (SPY),S&P 500,673.8329
+2026-03-05,TSM,TSMC,AI semis,350.0094
 2026-03-05,VRT,Vertiv,AI power,249.4435
 2026-03-05,VST,Vistra,AI power,166.4067
 2026-03-06,AAPL,Apple,Big Tech,256.8062
 2026-03-06,AMD,AMD,AI semis,192.43
 2026-03-06,AMZN,Amazon,Big Tech,213.21
 2026-03-06,APLD,Applied Digital,AI cloud & data-center,25.14
-2026-03-06,AVGO,Broadcom,AI semis,328.0634
 2026-03-06,CEG,Constellation,AI power,317.1663
 2026-03-06,CORZ,Core Scientific,AI cloud & data-center,14.86
 2026-03-06,CRWV,CoreWeave,AI cloud & data-center,72.99
-2026-03-06,ETN,Eaton,AI power,343.8094
-2026-03-06,GEV,GE Vernova,AI power,787.8893
+2026-03-06,ETN,Eaton,AI power,343.8093
+2026-03-06,GEV,GE Vernova,AI power,787.8892
 2026-03-06,GOOGL,Alphabet,Big Tech,297.7108
 2026-03-06,IREN,IREN,AI cloud & data-center,36.7
-2026-03-06,META,Meta,Big Tech,642.7129
-2026-03-06,MRVL,Marvell,AI semis,89.4836
+2026-03-06,META,Meta,Big Tech,642.7128
+2026-03-06,MRVL,Marvell,AI semis,89.4835
 2026-03-06,MSFT,Microsoft,Big Tech,406.5241
 2026-03-06,MU,Micron,AI semis,369.9563
 2026-03-06,NBIS,Nebius,AI cloud & data-center,89.33
 2026-03-06,NVDA,Nvidia,AI semis,177.1218
 2026-03-06,SPY,S&P 500 (SPY),S&P 500,665.0009
-2026-03-06,TSM,TSMC,AI semis,335.2023
+2026-03-06,TSM,TSMC,AI semis,335.2022
 2026-03-06,VRT,Vertiv,AI power,241.4833
 2026-03-06,VST,Vistra,AI power,157.7086
 2026-03-09,AAPL,Apple,Big Tech,259.2201
 2026-03-09,AMD,AMD,AI semis,202.68
 2026-03-09,AMZN,Amazon,Big Tech,213.49
 2026-03-09,APLD,Applied Digital,AI cloud & data-center,27.03
-2026-03-09,AVGO,Broadcom,AI semis,343.2218
 2026-03-09,CEG,Constellation,AI power,321.5033
 2026-03-09,CORZ,Core Scientific,AI cloud & data-center,15.16
 2026-03-09,CRWV,CoreWeave,AI cloud & data-center,74.41
 2026-03-09,ETN,Eaton,AI power,349.86
-2026-03-09,GEV,GE Vernova,AI power,828.6898
+2026-03-09,GEV,GE Vernova,AI power,828.6899
 2026-03-09,GOOGL,Alphabet,Big Tech,305.7445
 2026-03-09,IREN,IREN,AI cloud & data-center,38.84
 2026-03-09,META,Meta,Big Tech,645.2344
@@ -1491,7 +1402,7 @@ Date,ticker,name,group,close
 2026-03-09,MU,Micron,AI semis,388.9587
 2026-03-09,NBIS,Nebius,AI cloud & data-center,94.94
 2026-03-09,NVDA,Nvidia,AI semis,181.9328
-2026-03-09,SPY,S&P 500 (SPY),S&P 500,670.8263
+2026-03-09,SPY,S&P 500 (SPY),S&P 500,670.8262
 2026-03-09,TSM,TSMC,AI semis,344.9055
 2026-03-09,VRT,Vertiv,AI power,264.0256
 2026-03-09,VST,Vistra,AI power,162.6491
@@ -1499,18 +1410,17 @@ Date,ticker,name,group,close
 2026-03-10,AMD,AMD,AI semis,203.23
 2026-03-10,AMZN,Amazon,Big Tech,214.33
 2026-03-10,APLD,Applied Digital,AI cloud & data-center,27.4
-2026-03-10,AVGO,Broadcom,AI semis,340.075
-2026-03-10,CEG,Constellation,AI power,315.6304
+2026-03-10,CEG,Constellation,AI power,315.6305
 2026-03-10,CORZ,Core Scientific,AI cloud & data-center,15.46
 2026-03-10,CRWV,CoreWeave,AI cloud & data-center,74.92
 2026-03-10,ETN,Eaton,AI power,358.0816
 2026-03-10,GEV,GE Vernova,AI power,837.7744
 2026-03-10,GOOGL,Alphabet,Big Tech,306.4232
 2026-03-10,IREN,IREN,AI cloud & data-center,38.12
-2026-03-10,META,Meta,Big Tech,651.8922
+2026-03-10,META,Meta,Big Tech,651.8923
 2026-03-10,MRVL,Marvell,AI semis,93.21
 2026-03-10,MSFT,Microsoft,Big Tech,403.3431
-2026-03-10,MU,Micron,AI semis,402.7359
+2026-03-10,MU,Micron,AI semis,402.7358
 2026-03-10,NBIS,Nebius,AI cloud & data-center,96.43
 2026-03-10,NVDA,Nvidia,AI semis,184.0445
 2026-03-10,SPY,S&P 500 (SPY),S&P 500,669.7482
@@ -1521,29 +1431,27 @@ Date,ticker,name,group,close
 2026-03-11,AMD,AMD,AI semis,204.83
 2026-03-11,AMZN,Amazon,Big Tech,212.65
 2026-03-11,APLD,Applied Digital,AI cloud & data-center,28.52
-2026-03-11,AVGO,Broadcom,AI semis,339.0724
 2026-03-11,CEG,Constellation,AI power,299.3059
 2026-03-11,CORZ,Core Scientific,AI cloud & data-center,16.54
 2026-03-11,CRWV,CoreWeave,AI cloud & data-center,81.96
-2026-03-11,ETN,Eaton,AI power,352.8551
+2026-03-11,ETN,Eaton,AI power,352.855
 2026-03-11,GEV,GE Vernova,AI power,846.21
 2026-03-11,GOOGL,Alphabet,Big Tech,308.0799
 2026-03-11,IREN,IREN,AI cloud & data-center,41.98
 2026-03-11,META,Meta,Big Tech,652.6796
 2026-03-11,MRVL,Marvell,AI semis,90.3527
 2026-03-11,MSFT,Microsoft,Big Tech,402.4684
-2026-03-11,MU,Micron,AI semis,418.3014
+2026-03-11,MU,Micron,AI semis,418.3015
 2026-03-11,NBIS,Nebius,AI cloud & data-center,111.995
 2026-03-11,NVDA,Nvidia,AI semis,185.3096
 2026-03-11,SPY,S&P 500 (SPY),S&P 500,668.9075
-2026-03-11,TSM,TSMC,AI semis,350.7017
+2026-03-11,TSM,TSMC,AI semis,350.7018
 2026-03-11,VRT,Vertiv,AI power,267.9308
 2026-03-11,VST,Vistra,AI power,158.2156
 2026-03-12,AAPL,Apple,Big Tech,255.1105
 2026-03-12,AMD,AMD,AI semis,197.74
 2026-03-12,AMZN,Amazon,Big Tech,209.53
 2026-03-12,APLD,Applied Digital,AI cloud & data-center,27.48
-2026-03-12,AVGO,Broadcom,AI semis,333.5133
 2026-03-12,CEG,Constellation,AI power,300.162
 2026-03-12,CORZ,Core Scientific,AI cloud & data-center,16.24
 2026-03-12,CRWV,CoreWeave,AI cloud & data-center,79.86
@@ -1565,8 +1473,7 @@ Date,ticker,name,group,close
 2026-03-13,AMD,AMD,AI semis,193.39
 2026-03-13,AMZN,Amazon,Big Tech,207.67
 2026-03-13,APLD,Applied Digital,AI cloud & data-center,27.05
-2026-03-13,AVGO,Broadcom,AI semis,319.8043
-2026-03-13,CEG,Constellation,AI power,300.381
+2026-03-13,CEG,Constellation,AI power,300.3809
 2026-03-13,CORZ,Core Scientific,AI cloud & data-center,16.49
 2026-03-13,CRWV,CoreWeave,AI cloud & data-center,81.11
 2026-03-13,ETN,Eaton,AI power,352.4683
@@ -1576,22 +1483,21 @@ Date,ticker,name,group,close
 2026-03-13,META,Meta,Big Tech,611.6666
 2026-03-13,MRVL,Marvell,AI semis,87.7752
 2026-03-13,MSFT,Microsoft,Big Tech,393.1939
-2026-03-13,MU,Micron,AI semis,425.7345
+2026-03-13,MU,Micron,AI semis,425.7346
 2026-03-13,NBIS,Nebius,AI cloud & data-center,112.95
 2026-03-13,NVDA,Nvidia,AI semis,179.552
 2026-03-13,SPY,S&P 500 (SPY),S&P 500,655.0216
-2026-03-13,TSM,TSMC,AI semis,334.6286
+2026-03-13,TSM,TSMC,AI semis,334.6285
 2026-03-13,VRT,Vertiv,AI power,258.5623
 2026-03-13,VST,Vistra,AI power,158.0068
 2026-03-16,AAPL,Apple,Big Tech,252.178
 2026-03-16,AMD,AMD,AI semis,196.58
 2026-03-16,AMZN,Amazon,Big Tech,211.74
 2026-03-16,APLD,Applied Digital,AI cloud & data-center,27.71
-2026-03-16,AVGO,Broadcom,AI semis,322.5441
 2026-03-16,CEG,Constellation,AI power,304.1734
 2026-03-16,CORZ,Core Scientific,AI cloud & data-center,16.97
 2026-03-16,CRWV,CoreWeave,AI cloud & data-center,85.86
-2026-03-16,ETN,Eaton,AI power,358.0618
+2026-03-16,ETN,Eaton,AI power,358.0617
 2026-03-16,GEV,GE Vernova,AI power,825.9645
 2026-03-16,GOOGL,Alphabet,Big Tech,304.9462
 2026-03-16,IREN,IREN,AI cloud & data-center,44.94
@@ -1609,7 +1515,6 @@ Date,ticker,name,group,close
 2026-03-17,AMD,AMD,AI semis,196.31
 2026-03-17,AMZN,Amazon,Big Tech,215.2
 2026-03-17,APLD,Applied Digital,AI cloud & data-center,27.51
-2026-03-17,AVGO,Broadcom,AI semis,318.9605
 2026-03-17,CEG,Constellation,AI power,306.2737
 2026-03-17,CORZ,Core Scientific,AI cloud & data-center,16.42
 2026-03-17,CRWV,CoreWeave,AI cloud & data-center,82.12
@@ -1617,13 +1522,13 @@ Date,ticker,name,group,close
 2026-03-17,GEV,GE Vernova,AI power,843.1257
 2026-03-17,GOOGL,Alphabet,Big Tech,310.2954
 2026-03-17,IREN,IREN,AI cloud & data-center,42.96
-2026-03-17,META,Meta,Big Tech,621.118
+2026-03-17,META,Meta,Big Tech,621.1181
 2026-03-17,MRVL,Marvell,AI semis,90.7024
 2026-03-17,MSFT,Microsoft,Big Tech,397.031
 2026-03-17,MU,Micron,AI semis,461.2615
 2026-03-17,NBIS,Nebius,AI cloud & data-center,116.33
 2026-03-17,NVDA,Nvidia,AI semis,181.2254
-2026-03-17,SPY,S&P 500 (SPY),S&P 500,663.4283
+2026-03-17,SPY,S&P 500 (SPY),S&P 500,663.4282
 2026-03-17,TSM,TSMC,AI semis,343.1794
 2026-03-17,VRT,Vertiv,AI power,268.1444
 2026-03-17,VST,Vistra,AI power,163.3549
@@ -1631,7 +1536,6 @@ Date,ticker,name,group,close
 2026-03-18,AMD,AMD,AI semis,199.46
 2026-03-18,AMZN,Amazon,Big Tech,209.87
 2026-03-18,APLD,Applied Digital,AI cloud & data-center,26.65
-2026-03-18,AVGO,Broadcom,AI semis,313.6198
 2026-03-18,CEG,Constellation,AI power,315.7598
 2026-03-18,CORZ,Core Scientific,AI cloud & data-center,16.35
 2026-03-18,CRWV,CoreWeave,AI cloud & data-center,82.82
@@ -1639,13 +1543,13 @@ Date,ticker,name,group,close
 2026-03-18,GEV,GE Vernova,AI power,857.5298
 2026-03-18,GOOGL,Alphabet,Big Tech,307.0719
 2026-03-18,IREN,IREN,AI cloud & data-center,42.21
-2026-03-18,META,Meta,Big Tech,614.1553
+2026-03-18,META,Meta,Big Tech,614.1554
 2026-03-18,MRVL,Marvell,AI semis,87.5354
 2026-03-18,MSFT,Microsoft,Big Tech,389.4563
 2026-03-18,MU,Micron,AI semis,461.3015
 2026-03-18,NBIS,Nebius,AI cloud & data-center,118.56
 2026-03-18,NVDA,Nvidia,AI semis,179.7014
-2026-03-18,SPY,S&P 500 (SPY),S&P 500,654.171
+2026-03-18,SPY,S&P 500 (SPY),S&P 500,654.1711
 2026-03-18,TSM,TSMC,AI semis,336.8213
 2026-03-18,VRT,Vertiv,AI power,264.4481
 2026-03-18,VST,Vistra,AI power,169.1105
@@ -1653,7 +1557,6 @@ Date,ticker,name,group,close
 2026-03-19,AMD,AMD,AI semis,205.27
 2026-03-19,AMZN,Amazon,Big Tech,208.76
 2026-03-19,APLD,Applied Digital,AI cloud & data-center,26.7
-2026-03-19,AVGO,Broadcom,AI semis,317.5013
 2026-03-19,CEG,Constellation,AI power,315.0133
 2026-03-19,CORZ,Core Scientific,AI cloud & data-center,16.48
 2026-03-19,CRWV,CoreWeave,AI cloud & data-center,80.66
@@ -1675,11 +1578,10 @@ Date,ticker,name,group,close
 2026-03-20,AMD,AMD,AI semis,201.33
 2026-03-20,AMZN,Amazon,Big Tech,205.37
 2026-03-20,APLD,Applied Digital,AI cloud & data-center,25.93
-2026-03-20,AVGO,Broadcom,AI semis,308.2395
 2026-03-20,CEG,Constellation,AI power,280.692
 2026-03-20,CORZ,Core Scientific,AI cloud & data-center,15.81
 2026-03-20,CRWV,CoreWeave,AI cloud & data-center,81.47
-2026-03-20,ETN,Eaton,AI power,353.8568
+2026-03-20,ETN,Eaton,AI power,353.8567
 2026-03-20,GEV,GE Vernova,AI power,850.138
 2026-03-20,GOOGL,Alphabet,Big Tech,300.3953
 2026-03-20,IREN,IREN,AI cloud & data-center,41.29
@@ -1697,8 +1599,7 @@ Date,ticker,name,group,close
 2026-03-23,AMD,AMD,AI semis,202.68
 2026-03-23,AMZN,Amazon,Big Tech,210.14
 2026-03-23,APLD,Applied Digital,AI cloud & data-center,27.26
-2026-03-23,AVGO,Broadcom,AI semis,320.8233
-2026-03-23,CEG,Constellation,AI power,288.4263
+2026-03-23,CEG,Constellation,AI power,288.4262
 2026-03-23,CORZ,Core Scientific,AI cloud & data-center,16.58
 2026-03-23,CRWV,CoreWeave,AI cloud & data-center,81.96
 2026-03-23,ETN,Eaton,AI power,356.7725
@@ -1712,14 +1613,13 @@ Date,ticker,name,group,close
 2026-03-23,NBIS,Nebius,AI cloud & data-center,114.15
 2026-03-23,NVDA,Nvidia,AI semis,174.9598
 2026-03-23,SPY,S&P 500 (SPY),S&P 500,649.9576
-2026-03-23,TSM,TSMC,AI semis,335.7103
+2026-03-23,TSM,TSMC,AI semis,335.7104
 2026-03-23,VRT,Vertiv,AI power,255.7467
 2026-03-23,VST,Vistra,AI power,150.5974
 2026-03-24,AAPL,Apple,Big Tech,251.001
 2026-03-24,AMD,AMD,AI semis,205.37
 2026-03-24,AMZN,Amazon,Big Tech,207.24
 2026-03-24,APLD,Applied Digital,AI cloud & data-center,26.79
-2026-03-24,AVGO,Broadcom,AI semis,316.6254
 2026-03-24,CEG,Constellation,AI power,293.4928
 2026-03-24,CORZ,Core Scientific,AI cloud & data-center,16.85
 2026-03-24,CRWV,CoreWeave,AI cloud & data-center,83.02
@@ -1727,7 +1627,7 @@ Date,ticker,name,group,close
 2026-03-24,GEV,GE Vernova,AI power,908.4141
 2026-03-24,GOOGL,Alphabet,Big Tech,289.8566
 2026-03-24,IREN,IREN,AI cloud & data-center,41.12
-2026-03-24,META,Meta,Big Tech,591.4518
+2026-03-24,META,Meta,Big Tech,591.4517
 2026-03-24,MRVL,Marvell,AI semis,92.2709
 2026-03-24,MSFT,Microsoft,Big Tech,370.5198
 2026-03-24,MU,Micron,AI semis,395.1629
@@ -1741,7 +1641,6 @@ Date,ticker,name,group,close
 2026-03-25,AMD,AMD,AI semis,220.27
 2026-03-25,AMZN,Amazon,Big Tech,211.71
 2026-03-25,APLD,Applied Digital,AI cloud & data-center,28.37
-2026-03-25,AVGO,Broadcom,AI semis,317.1427
 2026-03-25,CEG,Constellation,AI power,301.9238
 2026-03-25,CORZ,Core Scientific,AI cloud & data-center,17.05
 2026-03-25,CRWV,CoreWeave,AI cloud & data-center,87.58
@@ -1763,11 +1662,10 @@ Date,ticker,name,group,close
 2026-03-26,AMD,AMD,AI semis,203.77
 2026-03-26,AMZN,Amazon,Big Tech,207.54
 2026-03-26,APLD,Applied Digital,AI cloud & data-center,25.715
-2026-03-26,AVGO,Broadcom,AI semis,307.8018
 2026-03-26,CEG,Constellation,AI power,293.8312
 2026-03-26,CORZ,Core Scientific,AI cloud & data-center,15.79
 2026-03-26,CRWV,CoreWeave,AI cloud & data-center,80.45
-2026-03-26,ETN,Eaton,AI power,354.1543
+2026-03-26,ETN,Eaton,AI power,354.1542
 2026-03-26,GEV,GE Vernova,AI power,872.1638
 2026-03-26,GOOGL,Alphabet,Big Tech,280.3557
 2026-03-26,IREN,IREN,AI cloud & data-center,37.45
@@ -1776,7 +1674,7 @@ Date,ticker,name,group,close
 2026-03-26,MSFT,Microsoft,Big Tech,363.7901
 2026-03-26,MU,Micron,AI semis,355.1301
 2026-03-26,NBIS,Nebius,AI cloud & data-center,105.97
-2026-03-26,NVDA,Nvidia,AI semis,170.5768
+2026-03-26,NVDA,Nvidia,AI semis,170.5769
 2026-03-26,SPY,S&P 500 (SPY),S&P 500,639.7528
 2026-03-26,TSM,TSMC,AI semis,323.4702
 2026-03-26,VRT,Vertiv,AI power,252.1503
@@ -1785,7 +1683,6 @@ Date,ticker,name,group,close
 2026-03-27,AMD,AMD,AI semis,201.99
 2026-03-27,AMZN,Amazon,Big Tech,199.34
 2026-03-27,APLD,Applied Digital,AI cloud & data-center,23.76
-2026-03-27,AVGO,Broadcom,AI semis,299.1075
 2026-03-27,CEG,Constellation,AI power,300.1022
 2026-03-27,CORZ,Core Scientific,AI cloud & data-center,15.07
 2026-03-27,CRWV,CoreWeave,AI cloud & data-center,74.81
@@ -1793,12 +1690,12 @@ Date,ticker,name,group,close
 2026-03-27,GEV,GE Vernova,AI power,852.2257
 2026-03-27,GOOGL,Alphabet,Big Tech,273.7889
 2026-03-27,IREN,IREN,AI cloud & data-center,35.09
-2026-03-27,META,Meta,Big Tech,524.4182
+2026-03-27,META,Meta,Big Tech,524.4181
 2026-03-27,MRVL,Marvell,AI semis,94.7884
 2026-03-27,MSFT,Microsoft,Big Tech,354.645
 2026-03-27,MU,Micron,AI semis,356.8885
 2026-03-27,NBIS,Nebius,AI cloud & data-center,100.82
-2026-03-27,NVDA,Nvidia,AI semis,166.8713
+2026-03-27,NVDA,Nvidia,AI semis,166.8712
 2026-03-27,SPY,S&P 500 (SPY),S&P 500,628.8438
 2026-03-27,TSM,TSMC,AI semis,324.0952
 2026-03-27,VRT,Vertiv,AI power,250.8216
@@ -1807,7 +1704,6 @@ Date,ticker,name,group,close
 2026-03-30,AMD,AMD,AI semis,196.04
 2026-03-30,AMZN,Amazon,Big Tech,200.95
 2026-03-30,APLD,Applied Digital,AI cloud & data-center,20.545
-2026-03-30,AVGO,Broadcom,AI semis,291.8755
 2026-03-30,CEG,Constellation,AI power,297.2355
 2026-03-30,CORZ,Core Scientific,AI cloud & data-center,13.91
 2026-03-30,CRWV,CoreWeave,AI cloud & data-center,69.15
@@ -1829,7 +1725,6 @@ Date,ticker,name,group,close
 2026-03-31,AMD,AMD,AI semis,203.43
 2026-03-31,AMZN,Amazon,Big Tech,208.27
 2026-03-31,APLD,Applied Digital,AI cloud & data-center,23.74
-2026-03-31,AVGO,Broadcom,AI semis,307.8913
 2026-03-31,CEG,Constellation,AI power,277.9646
 2026-03-31,CORZ,Core Scientific,AI cloud & data-center,14.96
 2026-03-31,CRWV,CoreWeave,AI cloud & data-center,77.47
@@ -1837,7 +1732,7 @@ Date,ticker,name,group,close
 2026-03-31,GEV,GE Vernova,AI power,871.9442
 2026-03-31,GOOGL,Alphabet,Big Tech,286.9823
 2026-03-31,IREN,IREN,AI cloud & data-center,34.28
-2026-03-31,META,Meta,Big Tech,570.7132
+2026-03-31,META,Meta,Big Tech,570.7133
 2026-03-31,MRVL,Marvell,AI semis,98.9544
 2026-03-31,MSFT,Microsoft,Big Tech,367.9651
 2026-03-31,MU,Micron,AI semis,337.6682
@@ -1851,7 +1746,6 @@ Date,ticker,name,group,close
 2026-04-01,AMD,AMD,AI semis,210.21
 2026-04-01,AMZN,Amazon,Big Tech,210.57
 2026-04-01,APLD,Applied Digital,AI cloud & data-center,24.49
-2026-04-01,AVGO,Broadcom,AI semis,311.8505
 2026-04-01,CEG,Constellation,AI power,278.1736
 2026-04-01,CORZ,Core Scientific,AI cloud & data-center,15.3
 2026-04-01,CRWV,CoreWeave,AI cloud & data-center,78.44
@@ -1873,7 +1767,6 @@ Date,ticker,name,group,close
 2026-04-02,AMD,AMD,AI semis,217.5
 2026-04-02,AMZN,Amazon,Big Tech,209.77
 2026-04-02,APLD,Applied Digital,AI cloud & data-center,24.56
-2026-04-02,AVGO,Broadcom,AI semis,312.9049
 2026-04-02,CEG,Constellation,AI power,271.5642
 2026-04-02,CORZ,Core Scientific,AI cloud & data-center,16.23
 2026-04-02,CRWV,CoreWeave,AI cloud & data-center,82.24
@@ -1895,15 +1788,14 @@ Date,ticker,name,group,close
 2026-04-06,AMD,AMD,AI semis,220.18
 2026-04-06,AMZN,Amazon,Big Tech,212.79
 2026-04-06,APLD,Applied Digital,AI cloud & data-center,25.19
-2026-04-06,AVGO,Broadcom,AI semis,312.7856
-2026-04-06,CEG,Constellation,AI power,273.8935
+2026-04-06,CEG,Constellation,AI power,273.8934
 2026-04-06,CORZ,Core Scientific,AI cloud & data-center,16.29
 2026-04-06,CRWV,CoreWeave,AI cloud & data-center,80.94
 2026-04-06,ETN,Eaton,AI power,360.8883
 2026-04-06,GEV,GE Vernova,AI power,896.3773
 2026-04-06,GOOGL,Alphabet,Big Tech,299.3874
 2026-04-06,IREN,IREN,AI cloud & data-center,35.13
-2026-04-06,META,Meta,Big Tech,571.6011
+2026-04-06,META,Meta,Big Tech,571.601
 2026-04-06,MRVL,Marvell,AI semis,109.4043
 2026-04-06,MSFT,Microsoft,Big Tech,370.659
 2026-04-06,MU,Micron,AI semis,377.568
@@ -1917,11 +1809,10 @@ Date,ticker,name,group,close
 2026-04-07,AMD,AMD,AI semis,221.53
 2026-04-07,AMZN,Amazon,Big Tech,213.77
 2026-04-07,APLD,Applied Digital,AI cloud & data-center,25.18
-2026-04-07,AVGO,Broadcom,AI semis,332.2234
 2026-04-07,CEG,Constellation,AI power,271.3253
 2026-04-07,CORZ,Core Scientific,AI cloud & data-center,16.83
 2026-04-07,CRWV,CoreWeave,AI cloud & data-center,85.24
-2026-04-07,ETN,Eaton,AI power,365.8074
+2026-04-07,ETN,Eaton,AI power,365.8073
 2026-04-07,GEV,GE Vernova,AI power,909.7526
 2026-04-07,GOOGL,Alphabet,Big Tech,304.8464
 2026-04-07,IREN,IREN,AI cloud & data-center,35.74
@@ -1939,7 +1830,6 @@ Date,ticker,name,group,close
 2026-04-08,AMD,AMD,AI semis,231.82
 2026-04-08,AMZN,Amazon,Big Tech,221.25
 2026-04-08,APLD,Applied Digital,AI cloud & data-center,27.79
-2026-04-08,AVGO,Broadcom,AI semis,348.7963
 2026-04-08,CEG,Constellation,AI power,282.9615
 2026-04-08,CORZ,Core Scientific,AI cloud & data-center,17.66
 2026-04-08,CRWV,CoreWeave,AI cloud & data-center,88.9
@@ -1956,12 +1846,11 @@ Date,ticker,name,group,close
 2026-04-08,SPY,S&P 500 (SPY),S&P 500,670.4169
 2026-04-08,TSM,TSMC,AI semis,362.9381
 2026-04-08,VRT,Vertiv,AI power,280.752
-2026-04-08,VST,Vistra,AI power,155.1764
+2026-04-08,VST,Vistra,AI power,155.1763
 2026-04-09,AAPL,Apple,Big Tech,259.8286
 2026-04-09,AMD,AMD,AI semis,236.64
 2026-04-09,AMZN,Amazon,Big Tech,233.65
 2026-04-09,APLD,Applied Digital,AI cloud & data-center,25.57
-2026-04-09,AVGO,Broadcom,AI semis,353.0539
 2026-04-09,CEG,Constellation,AI power,278.96
 2026-04-09,CORZ,Core Scientific,AI cloud & data-center,17.98
 2026-04-09,CRWV,CoreWeave,AI cloud & data-center,92.0
@@ -1975,7 +1864,7 @@ Date,ticker,name,group,close
 2026-04-09,MU,Micron,AI semis,421.2957
 2026-04-09,NBIS,Nebius,AI cloud & data-center,136.33
 2026-04-09,NVDA,Nvidia,AI semis,183.1978
-2026-04-09,SPY,S&P 500 (SPY),S&P 500,674.2846
+2026-04-09,SPY,S&P 500 (SPY),S&P 500,674.2847
 2026-04-09,TSM,TSMC,AI semis,362.5315
 2026-04-09,VRT,Vertiv,AI power,287.3554
 2026-04-09,VST,Vistra,AI power,152.0507
@@ -1983,7 +1872,6 @@ Date,ticker,name,group,close
 2026-04-10,AMD,AMD,AI semis,245.04
 2026-04-10,AMZN,Amazon,Big Tech,238.38
 2026-04-10,APLD,Applied Digital,AI cloud & data-center,26.26
-2026-04-10,AVGO,Broadcom,AI semis,369.6068
 2026-04-10,CEG,Constellation,AI power,285.1813
 2026-04-10,CORZ,Core Scientific,AI cloud & data-center,18.32
 2026-04-10,CRWV,CoreWeave,AI cloud & data-center,102.0
@@ -1991,7 +1879,7 @@ Date,ticker,name,group,close
 2026-04-10,GEV,GE Vernova,AI power,990.2344
 2026-04-10,GOOGL,Alphabet,Big Tech,316.6027
 2026-04-10,IREN,IREN,AI cloud & data-center,39.32
-2026-04-10,META,Meta,Big Tech,628.3002
+2026-04-10,META,Meta,Big Tech,628.3003
 2026-04-10,MRVL,Marvell,AI semis,128.4303
 2026-04-10,MSFT,Microsoft,Big Tech,368.6609
 2026-04-10,MU,Micron,AI semis,420.3762
@@ -2005,29 +1893,27 @@ Date,ticker,name,group,close
 2026-04-13,AMD,AMD,AI semis,246.83
 2026-04-13,AMZN,Amazon,Big Tech,239.89
 2026-04-13,APLD,Applied Digital,AI cloud & data-center,27.6
-2026-04-13,AVGO,Broadcom,AI semis,377.764
 2026-04-13,CEG,Constellation,AI power,290.3772
 2026-04-13,CORZ,Core Scientific,AI cloud & data-center,18.71
 2026-04-13,CRWV,CoreWeave,AI cloud & data-center,110.27
-2026-04-13,ETN,Eaton,AI power,400.0326
+2026-04-13,ETN,Eaton,AI power,400.0327
 2026-04-13,GEV,GE Vernova,AI power,990.0346
 2026-04-13,GOOGL,Alphabet,Big Tech,320.6646
 2026-04-13,IREN,IREN,AI cloud & data-center,43.07
 2026-04-13,META,Meta,Big Tech,632.9587
 2026-04-13,MRVL,Marvell,AI semis,131.2389
 2026-04-13,MSFT,Microsoft,Big Tech,382.0805
-2026-04-13,MU,Micron,AI semis,426.3431
+2026-04-13,MU,Micron,AI semis,426.3432
 2026-04-13,NBIS,Nebius,AI cloud & data-center,154.56
 2026-04-13,NVDA,Nvidia,AI semis,188.5769
-2026-04-13,SPY,S&P 500 (SPY),S&P 500,680.4235
-2026-04-13,TSM,TSMC,AI semis,366.5785
+2026-04-13,SPY,S&P 500 (SPY),S&P 500,680.4234
+2026-04-13,TSM,TSMC,AI semis,366.5784
 2026-04-13,VRT,Vertiv,AI power,299.6632
 2026-04-13,VST,Vistra,AI power,157.4758
 2026-04-14,AAPL,Apple,Big Tech,258.1728
 2026-04-14,AMD,AMD,AI semis,255.07
 2026-04-14,AMZN,Amazon,Big Tech,249.02
 2026-04-14,APLD,Applied Digital,AI cloud & data-center,31.47
-2026-04-14,AVGO,Broadcom,AI semis,378.7886
 2026-04-14,CEG,Constellation,AI power,295.2447
 2026-04-14,CORZ,Core Scientific,AI cloud & data-center,18.68
 2026-04-14,CRWV,CoreWeave,AI cloud & data-center,117.2
@@ -2041,7 +1927,7 @@ Date,ticker,name,group,close
 2026-04-14,MU,Micron,AI semis,465.4233
 2026-04-14,NBIS,Nebius,AI cloud & data-center,161.94
 2026-04-14,NVDA,Nvidia,AI semis,195.749
-2026-04-14,SPY,S&P 500 (SPY),S&P 500,688.7144
+2026-04-14,SPY,S&P 500 (SPY),S&P 500,688.7143
 2026-04-14,TSM,TSMC,AI semis,376.8149
 2026-04-14,VRT,Vertiv,AI power,310.2028
 2026-04-14,VST,Vistra,AI power,163.2194
@@ -2049,7 +1935,6 @@ Date,ticker,name,group,close
 2026-04-15,AMD,AMD,AI semis,258.12
 2026-04-15,AMZN,Amazon,Big Tech,248.5
 2026-04-15,APLD,Applied Digital,AI cloud & data-center,30.81
-2026-04-15,AVGO,Broadcom,AI semis,394.6452
 2026-04-15,CEG,Constellation,AI power,293.3734
 2026-04-15,CORZ,Core Scientific,AI cloud & data-center,19.08
 2026-04-15,CRWV,CoreWeave,AI cloud & data-center,118.69
@@ -2057,7 +1942,7 @@ Date,ticker,name,group,close
 2026-04-15,GEV,GE Vernova,AI power,984.8403
 2026-04-15,GOOGL,Alphabet,Big Tech,336.4428
 2026-04-15,IREN,IREN,AI cloud & data-center,48.82
-2026-04-15,META,Meta,Big Tech,669.917
+2026-04-15,META,Meta,Big Tech,669.9169
 2026-04-15,MRVL,Marvell,AI semis,134.5374
 2026-04-15,MSFT,Microsoft,Big Tech,408.7706
 2026-04-15,MU,Micron,AI semis,455.9981
@@ -2071,7 +1956,6 @@ Date,ticker,name,group,close
 2026-04-16,AMD,AMD,AI semis,278.26
 2026-04-16,AMZN,Amazon,Big Tech,249.7
 2026-04-16,APLD,Applied Digital,AI cloud & data-center,30.09
-2026-04-16,AVGO,Broadcom,AI semis,396.386
 2026-04-16,CEG,Constellation,AI power,297.7631
 2026-04-16,CORZ,Core Scientific,AI cloud & data-center,19.44
 2026-04-16,CRWV,CoreWeave,AI cloud & data-center,119.56
@@ -2093,7 +1977,6 @@ Date,ticker,name,group,close
 2026-04-17,AMD,AMD,AI semis,278.39
 2026-04-17,AMZN,Amazon,Big Tech,250.56
 2026-04-17,APLD,Applied Digital,AI cloud & data-center,31.53
-2026-04-17,AVGO,Broadcom,AI semis,404.4139
 2026-04-17,CEG,Constellation,AI power,294.8465
 2026-04-17,CORZ,Core Scientific,AI cloud & data-center,19.85
 2026-04-17,CRWV,CoreWeave,AI cloud & data-center,116.85
@@ -2115,7 +1998,6 @@ Date,ticker,name,group,close
 2026-04-20,AMD,AMD,AI semis,274.95
 2026-04-20,AMZN,Amazon,Big Tech,248.28
 2026-04-20,APLD,Applied Digital,AI cloud & data-center,32.19
-2026-04-20,AVGO,Broadcom,AI semis,397.54
 2026-04-20,CEG,Constellation,AI power,286.2364
 2026-04-20,CORZ,Core Scientific,AI cloud & data-center,19.87
 2026-04-20,CRWV,CoreWeave,AI cloud & data-center,117.43
@@ -2137,7 +2019,6 @@ Date,ticker,name,group,close
 2026-04-21,AMD,AMD,AI semis,284.49
 2026-04-21,AMZN,Amazon,Big Tech,249.91
 2026-04-21,APLD,Applied Digital,AI cloud & data-center,31.32
-2026-04-21,AVGO,Broadcom,AI semis,400.0667
 2026-04-21,CEG,Constellation,AI power,276.4218
 2026-04-21,CORZ,Core Scientific,AI cloud & data-center,20.77
 2026-04-21,CRWV,CoreWeave,AI cloud & data-center,115.16
@@ -2159,15 +2040,14 @@ Date,ticker,name,group,close
 2026-04-22,AMD,AMD,AI semis,303.46
 2026-04-22,AMZN,Amazon,Big Tech,255.36
 2026-04-22,APLD,Applied Digital,AI cloud & data-center,32.43
-2026-04-22,AVGO,Broadcom,AI semis,420.4396
 2026-04-22,CEG,Constellation,AI power,285.8382
 2026-04-22,CORZ,Core Scientific,AI cloud & data-center,21.19
 2026-04-22,CRWV,CoreWeave,AI cloud & data-center,122.54
-2026-04-22,ETN,Eaton,AI power,410.4559
+2026-04-22,ETN,Eaton,AI power,410.456
 2026-04-22,GEV,GE Vernova,AI power,1126.3253
 2026-04-22,GOOGL,Alphabet,Big Tech,338.6384
 2026-04-22,IREN,IREN,AI cloud & data-center,48.39
-2026-04-22,META,Meta,Big Tech,673.0492
+2026-04-22,META,Meta,Big Tech,673.0491
 2026-04-22,MRVL,Marvell,AI semis,157.2469
 2026-04-22,MSFT,Microsoft,Big Tech,430.3414
 2026-04-22,MU,Micron,AI semis,487.2322
@@ -2181,7 +2061,6 @@ Date,ticker,name,group,close
 2026-04-23,AMD,AMD,AI semis,305.33
 2026-04-23,AMZN,Amazon,Big Tech,255.08
 2026-04-23,APLD,Applied Digital,AI cloud & data-center,36.35
-2026-04-23,AVGO,Broadcom,AI semis,417.7437
 2026-04-23,CEG,Constellation,AI power,291.4224
 2026-04-23,CORZ,Core Scientific,AI cloud & data-center,20.81
 2026-04-23,CRWV,CoreWeave,AI cloud & data-center,117.42
@@ -2195,15 +2074,14 @@ Date,ticker,name,group,close
 2026-04-23,MU,Micron,AI semis,481.4751
 2026-04-23,NBIS,Nebius,AI cloud & data-center,157.08
 2026-04-23,NVDA,Nvidia,AI semis,198.8669
-2026-04-23,SPY,S&P 500 (SPY),S&P 500,702.5886
+2026-04-23,SPY,S&P 500 (SPY),S&P 500,702.5885
 2026-04-23,TSM,TSMC,AI semis,379.5625
-2026-04-23,VRT,Vertiv,AI power,321.4316
+2026-04-23,VRT,Vertiv,AI power,321.4317
 2026-04-23,VST,Vistra,AI power,156.132
 2026-04-24,AAPL,Apple,Big Tech,270.3717
 2026-04-24,AMD,AMD,AI semis,347.81
 2026-04-24,AMZN,Amazon,Big Tech,263.99
 2026-04-24,APLD,Applied Digital,AI cloud & data-center,34.98
-2026-04-24,AVGO,Broadcom,AI semis,420.549
 2026-04-24,CEG,Constellation,AI power,312.0868
 2026-04-24,CORZ,Core Scientific,AI cloud & data-center,20.88
 2026-04-24,CRWV,CoreWeave,AI cloud & data-center,110.14
@@ -2211,21 +2089,20 @@ Date,ticker,name,group,close
 2026-04-24,GEV,GE Vernova,AI power,1147.9314
 2026-04-24,GOOGL,Alphabet,Big Tech,343.7082
 2026-04-24,IREN,IREN,AI cloud & data-center,50.64
-2026-04-24,META,Meta,Big Tech,673.3585
+2026-04-24,META,Meta,Big Tech,673.3584
 2026-04-24,MRVL,Marvell,AI semis,164.2336
 2026-04-24,MSFT,Microsoft,Big Tech,422.0908
 2026-04-24,MU,Micron,AI semis,496.4675
 2026-04-24,NBIS,Nebius,AI cloud & data-center,147.16
-2026-04-24,NVDA,Nvidia,AI semis,207.4635
-2026-04-24,SPY,S&P 500 (SPY),S&P 500,708.0332
+2026-04-24,NVDA,Nvidia,AI semis,207.4634
+2026-04-24,SPY,S&P 500 (SPY),S&P 500,708.0331
 2026-04-24,TSM,TSMC,AI semis,399.2022
 2026-04-24,VRT,Vertiv,AI power,323.14
-2026-04-24,VST,Vistra,AI power,163.5976
+2026-04-24,VST,Vistra,AI power,163.5977
 2026-04-27,AAPL,Apple,Big Tech,266.9305
 2026-04-27,AMD,AMD,AI semis,334.63
 2026-04-27,AMZN,Amazon,Big Tech,261.12
 2026-04-27,APLD,Applied Digital,AI cloud & data-center,33.67
-2026-04-27,AVGO,Broadcom,AI semis,416.0129
 2026-04-27,CEG,Constellation,AI power,313.7193
 2026-04-27,CORZ,Core Scientific,AI cloud & data-center,21.1
 2026-04-27,CRWV,CoreWeave,AI cloud & data-center,112.06
@@ -2236,7 +2113,7 @@ Date,ticker,name,group,close
 2026-04-27,META,Meta,Big Tech,676.9395
 2026-04-27,MRVL,Marvell,AI semis,158.1364
 2026-04-27,MSFT,Microsoft,Big Tech,422.2896
-2026-04-27,MU,Micron,AI semis,524.2933
+2026-04-27,MU,Micron,AI semis,524.2934
 2026-04-27,NBIS,Nebius,AI cloud & data-center,144.96
 2026-04-27,NVDA,Nvidia,AI semis,215.7711
 2026-04-27,SPY,S&P 500 (SPY),S&P 500,709.2529
@@ -2247,11 +2124,10 @@ Date,ticker,name,group,close
 2026-04-28,AMD,AMD,AI semis,323.21
 2026-04-28,AMZN,Amazon,Big Tech,259.7
 2026-04-28,APLD,Applied Digital,AI cloud & data-center,32.11
-2026-04-28,AVGO,Broadcom,AI semis,397.7389
 2026-04-28,CEG,Constellation,AI power,304.3028
 2026-04-28,CORZ,Core Scientific,AI cloud & data-center,20.02
 2026-04-28,CRWV,CoreWeave,AI cloud & data-center,105.53
-2026-04-28,ETN,Eaton,AI power,409.6625
+2026-04-28,ETN,Eaton,AI power,409.6626
 2026-04-28,GEV,GE Vernova,AI power,1087.7375
 2026-04-28,GOOGL,Alphabet,Big Tech,349.0774
 2026-04-28,IREN,IREN,AI cloud & data-center,44.44
@@ -2269,7 +2145,6 @@ Date,ticker,name,group,close
 2026-04-29,AMD,AMD,AI semis,337.11
 2026-04-29,AMZN,Amazon,Big Tech,263.04
 2026-04-29,APLD,Applied Digital,AI cloud & data-center,32.685
-2026-04-29,AVGO,Broadcom,AI semis,403.3296
 2026-04-29,CEG,Constellation,AI power,295.6329
 2026-04-29,CORZ,Core Scientific,AI cloud & data-center,19.56
 2026-04-29,CRWV,CoreWeave,AI cloud & data-center,114.19
@@ -2280,7 +2155,7 @@ Date,ticker,name,group,close
 2026-04-29,META,Meta,Big Tech,667.4631
 2026-04-29,MRVL,Marvell,AI semis,156.4972
 2026-04-29,MSFT,Microsoft,Big Tech,421.9318
-2026-04-29,MU,Micron,AI semis,518.1965
+2026-04-29,MU,Micron,AI semis,518.1964
 2026-04-29,NBIS,Nebius,AI cloud & data-center,141.19
 2026-04-29,NVDA,Nvidia,AI semis,208.4397
 2026-04-29,SPY,S&P 500 (SPY),S&P 500,705.6926
@@ -2291,7 +2166,6 @@ Date,ticker,name,group,close
 2026-04-30,AMD,AMD,AI semis,354.49
 2026-04-30,AMZN,Amazon,Big Tech,265.06
 2026-04-30,APLD,Applied Digital,AI cloud & data-center,34.25
-2026-04-30,AVGO,Broadcom,AI semis,415.2469
 2026-04-30,CEG,Constellation,AI power,311.5593
 2026-04-30,CORZ,Core Scientific,AI cloud & data-center,20.0
 2026-04-30,CRWV,CoreWeave,AI cloud & data-center,111.6
@@ -2302,18 +2176,17 @@ Date,ticker,name,group,close
 2026-04-30,META,Meta,Big Tech,610.3947
 2026-04-30,MRVL,Marvell,AI semis,165.0732
 2026-04-30,MSFT,Microsoft,Big Tech,405.3511
-2026-04-30,MU,Micron,AI semis,516.897
+2026-04-30,MU,Micron,AI semis,516.8971
 2026-04-30,NBIS,Nebius,AI cloud & data-center,138.23
 2026-04-30,NVDA,Nvidia,AI semis,198.7971
 2026-04-30,SPY,S&P 500 (SPY),S&P 500,712.7141
 2026-04-30,TSM,TSMC,AI semis,392.854
-2026-04-30,VRT,Vertiv,AI power,328.1649
+2026-04-30,VRT,Vertiv,AI power,328.165
 2026-04-30,VST,Vistra,AI power,157.1174
 2026-05-01,AAPL,Apple,Big Tech,279.4286
 2026-05-01,AMD,AMD,AI semis,360.54
 2026-05-01,AMZN,Amazon,Big Tech,268.26
 2026-05-01,APLD,Applied Digital,AI cloud & data-center,33.55
-2026-05-01,AVGO,Broadcom,AI semis,419.0768
 2026-05-01,CEG,Constellation,AI power,306.3932
 2026-05-01,CORZ,Core Scientific,AI cloud & data-center,20.35
 2026-05-01,CRWV,CoreWeave,AI cloud & data-center,119.01
@@ -2324,18 +2197,17 @@ Date,ticker,name,group,close
 2026-05-01,META,Meta,Big Tech,607.2426
 2026-05-01,MRVL,Marvell,AI semis,164.8733
 2026-05-01,MSFT,Microsoft,Big Tech,411.9714
-2026-05-01,MU,Micron,AI semis,541.9343
+2026-05-01,MU,Micron,AI semis,541.9344
 2026-05-01,NBIS,Nebius,AI cloud & data-center,154.49
 2026-05-01,NVDA,Nvidia,AI semis,197.6815
 2026-05-01,SPY,S&P 500 (SPY),S&P 500,714.6876
 2026-05-01,TSM,TSMC,AI semis,394.451
-2026-05-01,VRT,Vertiv,AI power,327.9852
+2026-05-01,VRT,Vertiv,AI power,327.9851
 2026-05-01,VST,Vistra,AI power,154.5691
 2026-05-04,AAPL,Apple,Big Tech,276.127
 2026-05-04,AMD,AMD,AI semis,341.54
 2026-05-04,AMZN,Amazon,Big Tech,272.05
 2026-05-04,APLD,Applied Digital,AI cloud & data-center,35.63
-2026-05-04,AVGO,Broadcom,AI semis,414.3218
 2026-05-04,CEG,Constellation,AI power,319.5722
 2026-05-04,CORZ,Core Scientific,AI cloud & data-center,21.1
 2026-05-04,CRWV,CoreWeave,AI cloud & data-center,125.43
@@ -2352,12 +2224,11 @@ Date,ticker,name,group,close
 2026-05-04,SPY,S&P 500 (SPY),S&P 500,712.0695
 2026-05-04,TSM,TSMC,AI semis,398.3591
 2026-05-04,VRT,Vertiv,AI power,330.6425
-2026-05-04,VST,Vistra,AI power,160.1136
+2026-05-04,VST,Vistra,AI power,160.1137
 2026-05-05,AAPL,Apple,Big Tech,283.4584
 2026-05-05,AMD,AMD,AI semis,355.26
 2026-05-05,AMZN,Amazon,Big Tech,273.55
 2026-05-05,APLD,Applied Digital,AI cloud & data-center,39.88
-2026-05-05,AVGO,Broadcom,AI semis,425.1249
 2026-05-05,CEG,Constellation,AI power,318.9451
 2026-05-05,CORZ,Core Scientific,AI cloud & data-center,22.19
 2026-05-05,CRWV,CoreWeave,AI cloud & data-center,127.89
@@ -2371,19 +2242,18 @@ Date,ticker,name,group,close
 2026-05-05,MU,Micron,AI semis,639.8746
 2026-05-05,NBIS,Nebius,AI cloud & data-center,175.92
 2026-05-05,NVDA,Nvidia,AI semis,195.739
-2026-05-05,SPY,S&P 500 (SPY),S&P 500,717.7818
-2026-05-05,TSM,TSMC,AI semis,391.2174
+2026-05-05,SPY,S&P 500 (SPY),S&P 500,717.7819
+2026-05-05,TSM,TSMC,AI semis,391.2173
 2026-05-05,VRT,Vertiv,AI power,340.6826
 2026-05-05,VST,Vistra,AI power,159.6458
 2026-05-06,AAPL,Apple,Big Tech,286.7799
 2026-05-06,AMD,AMD,AI semis,421.39
 2026-05-06,AMZN,Amazon,Big Tech,274.99
 2026-05-06,APLD,Applied Digital,AI cloud & data-center,44.24
-2026-05-06,AVGO,Broadcom,AI semis,423.215
 2026-05-06,CEG,Constellation,AI power,321.2943
 2026-05-06,CORZ,Core Scientific,AI cloud & data-center,24.63
 2026-05-06,CRWV,CoreWeave,AI cloud & data-center,137.98
-2026-05-06,ETN,Eaton,AI power,417.9139
+2026-05-06,ETN,Eaton,AI power,417.914
 2026-05-06,GEV,GE Vernova,AI power,1117.7345
 2026-05-06,GOOGL,Alphabet,Big Tech,397.2404
 2026-05-06,IREN,IREN,AI cloud & data-center,60.98
@@ -2393,15 +2263,14 @@ Date,ticker,name,group,close
 2026-05-06,MU,Micron,AI semis,666.2512
 2026-05-06,NBIS,Nebius,AI cloud & data-center,195.09
 2026-05-06,NVDA,Nvidia,AI semis,207.0251
-2026-05-06,SPY,S&P 500 (SPY),S&P 500,727.7586
-2026-05-06,TSM,TSMC,AI semis,416.1043
-2026-05-06,VRT,Vertiv,AI power,358.5649
+2026-05-06,SPY,S&P 500 (SPY),S&P 500,727.7585
+2026-05-06,TSM,TSMC,AI semis,416.1042
+2026-05-06,VRT,Vertiv,AI power,358.5648
 2026-05-06,VST,Vistra,AI power,157.5654
 2026-05-07,AAPL,Apple,Big Tech,286.7101
 2026-05-07,AMD,AMD,AI semis,408.46
 2026-05-07,AMZN,Amazon,Big Tech,271.17
 2026-05-07,APLD,Applied Digital,AI cloud & data-center,41.53
-2026-05-07,AVGO,Broadcom,AI semis,410.4023
 2026-05-07,CEG,Constellation,AI power,309.8472
 2026-05-07,CORZ,Core Scientific,AI cloud & data-center,22.36
 2026-05-07,CRWV,CoreWeave,AI cloud & data-center,128.84
@@ -2418,12 +2287,11 @@ Date,ticker,name,group,close
 2026-05-07,SPY,S&P 500 (SPY),S&P 500,725.5272
 2026-05-07,TSM,TSMC,AI semis,410.7976
 2026-05-07,VRT,Vertiv,AI power,339.6736
-2026-05-07,VST,Vistra,AI power,153.2453
+2026-05-07,VST,Vistra,AI power,153.2452
 2026-05-08,AAPL,Apple,Big Tech,292.5752
 2026-05-08,AMD,AMD,AI semis,455.19
 2026-05-08,AMZN,Amazon,Big Tech,272.68
 2026-05-08,APLD,Applied Digital,AI cloud & data-center,41.25
-2026-05-08,AVGO,Broadcom,AI semis,427.7511
 2026-05-08,CEG,Constellation,AI power,302.2324
 2026-05-08,CORZ,Core Scientific,AI cloud & data-center,22.92
 2026-05-08,CRWV,CoreWeave,AI cloud & data-center,114.15
@@ -2445,7 +2313,6 @@ Date,ticker,name,group,close
 2026-05-11,AMD,AMD,AI semis,458.79
 2026-05-11,AMZN,Amazon,Big Tech,268.99
 2026-05-11,APLD,Applied Digital,AI cloud & data-center,44.59
-2026-05-11,AVGO,Broadcom,AI semis,426.1893
 2026-05-11,CEG,Constellation,AI power,298.3105
 2026-05-11,CORZ,Core Scientific,AI cloud & data-center,22.95
 2026-05-11,CRWV,CoreWeave,AI cloud & data-center,114.7
@@ -2456,7 +2323,7 @@ Date,ticker,name,group,close
 2026-05-11,META,Meta,Big Tech,597.377
 2026-05-11,MRVL,Marvell,AI semis,170.7605
 2026-05-11,MSFT,Microsoft,Big Tech,410.202
-2026-05-11,MU,Micron,AI semis,794.9257
+2026-05-11,MU,Micron,AI semis,794.9258
 2026-05-11,NBIS,Nebius,AI cloud & data-center,186.1
 2026-05-11,NVDA,Nvidia,AI semis,218.5902
 2026-05-11,SPY,S&P 500 (SPY),S&P 500,733.1833
@@ -2467,7 +2334,6 @@ Date,ticker,name,group,close
 2026-05-12,AMD,AMD,AI semis,448.29
 2026-05-12,AMZN,Amazon,Big Tech,265.82
 2026-05-12,APLD,Applied Digital,AI cloud & data-center,43.93
-2026-05-12,AVGO,Broadcom,AI semis,417.1071
 2026-05-12,CEG,Constellation,AI power,292.2486
 2026-05-12,CORZ,Core Scientific,AI cloud & data-center,22.79
 2026-05-12,CRWV,CoreWeave,AI cloud & data-center,107.75
@@ -2489,11 +2355,10 @@ Date,ticker,name,group,close
 2026-05-13,AMD,AMD,AI semis,445.5
 2026-05-13,AMZN,Amazon,Big Tech,270.13
 2026-05-13,APLD,Applied Digital,AI cloud & data-center,45.48
-2026-05-13,AVGO,Broadcom,AI semis,414.6102
 2026-05-13,CEG,Constellation,AI power,273.6247
 2026-05-13,CORZ,Core Scientific,AI cloud & data-center,24.0
 2026-05-13,CRWV,CoreWeave,AI cloud & data-center,111.31
-2026-05-13,ETN,Eaton,AI power,404.6984
+2026-05-13,ETN,Eaton,AI power,404.6985
 2026-05-13,GEV,GE Vernova,AI power,1061.4062
 2026-05-13,GOOGL,Alphabet,Big Tech,401.8112
 2026-05-13,IREN,IREN,AI cloud & data-center,55.17
@@ -2502,16 +2367,15 @@ Date,ticker,name,group,close
 2026-05-13,MSFT,Microsoft,Big Tech,402.7964
 2026-05-13,MU,Micron,AI semis,803.2215
 2026-05-13,NBIS,Nebius,AI cloud & data-center,207.27
-2026-05-13,NVDA,Nvidia,AI semis,224.9554
+2026-05-13,NVDA,Nvidia,AI semis,224.9555
 2026-05-13,SPY,S&P 500 (SPY),S&P 500,736.1684
-2026-05-13,TSM,TSMC,AI semis,396.5638
+2026-05-13,TSM,TSMC,AI semis,396.5637
 2026-05-13,VRT,Vertiv,AI power,369.6239
 2026-05-13,VST,Vistra,AI power,141.9572
 2026-05-14,AAPL,Apple,Big Tech,297.7268
 2026-05-14,AMD,AMD,AI semis,449.7
 2026-05-14,AMZN,Amazon,Big Tech,267.22
 2026-05-14,APLD,Applied Digital,AI cloud & data-center,46.71
-2026-05-14,AVGO,Broadcom,AI semis,437.49
 2026-05-14,CEG,Constellation,AI power,273.993
 2026-05-14,CORZ,Core Scientific,AI cloud & data-center,24.92
 2026-05-14,CRWV,CoreWeave,AI cloud & data-center,114.215
@@ -2522,7 +2386,7 @@ Date,ticker,name,group,close
 2026-05-14,META,Meta,Big Tech,616.8986
 2026-05-14,MRVL,Marvell,AI semis,182.4951
 2026-05-14,MSFT,Microsoft,Big Tech,406.9913
-2026-05-14,MU,Micron,AI semis,775.6156
+2026-05-14,MU,Micron,AI semis,775.6155
 2026-05-14,NBIS,Nebius,AI cloud & data-center,221.15
 2026-05-14,NVDA,Nvidia,AI semis,234.8271
 2026-05-14,SPY,S&P 500 (SPY),S&P 500,741.9799
@@ -2533,7 +2397,6 @@ Date,ticker,name,group,close
 2026-05-15,AMD,AMD,AI semis,424.1
 2026-05-15,AMZN,Amazon,Big Tech,264.14
 2026-05-15,APLD,Applied Digital,AI cloud & data-center,42.56
-2026-05-15,AVGO,Broadcom,AI semis,422.9663
 2026-05-15,CEG,Constellation,AI power,266.3833
 2026-05-15,CORZ,Core Scientific,AI cloud & data-center,24.21
 2026-05-15,CRWV,CoreWeave,AI cloud & data-center,107.3
@@ -2541,13 +2404,13 @@ Date,ticker,name,group,close
 2026-05-15,GEV,GE Vernova,AI power,1048.0809
 2026-05-15,GOOGL,Alphabet,Big Tech,395.9829
 2026-05-15,IREN,IREN,AI cloud & data-center,52.94
-2026-05-15,META,Meta,Big Tech,612.7089
+2026-05-15,META,Meta,Big Tech,612.709
 2026-05-15,MRVL,Marvell,AI semis,176.8077
 2026-05-15,MSFT,Microsoft,Big Tech,419.4069
 2026-05-15,MU,Micron,AI semis,724.2916
 2026-05-15,NBIS,Nebius,AI cloud & data-center,219.94
 2026-05-15,NVDA,Nvidia,AI semis,224.4474
-2026-05-15,SPY,S&P 500 (SPY),S&P 500,733.0543
+2026-05-15,SPY,S&P 500 (SPY),S&P 500,733.0544
 2026-05-15,TSM,TSMC,AI semis,401.0769
 2026-05-15,VRT,Vertiv,AI power,370.573
 2026-05-15,VST,Vistra,AI power,139.0406
@@ -2555,7 +2418,6 @@ Date,ticker,name,group,close
 2026-05-18,AMD,AMD,AI semis,420.99
 2026-05-18,AMZN,Amazon,Big Tech,264.86
 2026-05-18,APLD,Applied Digital,AI cloud & data-center,39.14
-2026-05-18,AVGO,Broadcom,AI semis,418.5097
 2026-05-18,CEG,Constellation,AI power,261.1992
 2026-05-18,CORZ,Core Scientific,AI cloud & data-center,23.57
 2026-05-18,CRWV,CoreWeave,AI cloud & data-center,103.77
@@ -2577,11 +2439,10 @@ Date,ticker,name,group,close
 2026-05-19,AMD,AMD,AI semis,414.05
 2026-05-19,AMZN,Amazon,Big Tech,259.34
 2026-05-19,APLD,Applied Digital,AI cloud & data-center,36.62
-2026-05-19,AVGO,Broadcom,AI semis,408.9202
 2026-05-19,CEG,Constellation,AI power,259.8733
 2026-05-19,CORZ,Core Scientific,AI cloud & data-center,22.92
 2026-05-19,CRWV,CoreWeave,AI cloud & data-center,99.81
-2026-05-19,ETN,Eaton,AI power,369.8315
+2026-05-19,ETN,Eaton,AI power,369.8316
 2026-05-19,GEV,GE Vernova,AI power,1010.692
 2026-05-19,GOOGL,Alphabet,Big Tech,386.8813
 2026-05-19,IREN,IREN,AI cloud & data-center,47.74
@@ -2599,7 +2460,6 @@ Date,ticker,name,group,close
 2026-05-20,AMD,AMD,AI semis,447.58
 2026-05-20,AMZN,Amazon,Big Tech,265.01
 2026-05-20,APLD,Applied Digital,AI cloud & data-center,39.52
-2026-05-20,AVGO,Broadcom,AI semis,415.5752
 2026-05-20,CEG,Constellation,AI power,280.4004
 2026-05-20,CORZ,Core Scientific,AI cloud & data-center,23.18
 2026-05-20,CRWV,CoreWeave,AI cloud & data-center,101.28
@@ -2613,7 +2473,7 @@ Date,ticker,name,group,close
 2026-05-20,MU,Micron,AI semis,731.6179
 2026-05-20,NBIS,Nebius,AI cloud & data-center,191.82
 2026-05-20,NVDA,Nvidia,AI semis,222.6046
-2026-05-20,SPY,S&P 500 (SPY),S&P 500,735.1172
+2026-05-20,SPY,S&P 500 (SPY),S&P 500,735.1171
 2026-05-20,TSM,TSMC,AI semis,398.369
 2026-05-20,VRT,Vertiv,AI power,315.3577
 2026-05-20,VST,Vistra,AI power,143.3408
@@ -2621,7 +2481,6 @@ Date,ticker,name,group,close
 2026-05-21,AMD,AMD,AI semis,449.59
 2026-05-21,AMZN,Amazon,Big Tech,268.46
 2026-05-21,APLD,Applied Digital,AI cloud & data-center,48.02
-2026-05-21,AVGO,Broadcom,AI semis,412.4018
 2026-05-21,CEG,Constellation,AI power,284.9564
 2026-05-21,CORZ,Core Scientific,AI cloud & data-center,24.82
 2026-05-21,CRWV,CoreWeave,AI cloud & data-center,107.58
@@ -2638,12 +2497,11 @@ Date,ticker,name,group,close
 2026-05-21,SPY,S&P 500 (SPY),S&P 500,736.575
 2026-05-21,TSM,TSMC,AI semis,403.8542
 2026-05-21,VRT,Vertiv,AI power,323.08
-2026-05-21,VST,Vistra,AI power,148.3975
+2026-05-21,VST,Vistra,AI power,148.3976
 2026-05-22,AAPL,Apple,Big Tech,308.3196
 2026-05-22,AMD,AMD,AI semis,467.51
 2026-05-22,AMZN,Amazon,Big Tech,266.32
 2026-05-22,APLD,Applied Digital,AI cloud & data-center,45.87
-2026-05-22,AVGO,Broadcom,AI semis,411.9741
 2026-05-22,CEG,Constellation,AI power,293.1712
 2026-05-22,CORZ,Core Scientific,AI cloud & data-center,25.26
 2026-05-22,CRWV,CoreWeave,AI cloud & data-center,105.49
@@ -2654,7 +2512,7 @@ Date,ticker,name,group,close
 2026-05-22,META,Meta,Big Tech,608.7488
 2026-05-22,MRVL,Marvell,AI semis,196.2387
 2026-05-22,MSFT,Microsoft,Big Tech,416.978
-2026-05-22,MU,Micron,AI semis,750.6182
+2026-05-22,MU,Micron,AI semis,750.6183
 2026-05-22,NBIS,Nebius,AI cloud & data-center,214.77
 2026-05-22,NVDA,Nvidia,AI semis,214.4961
 2026-05-22,SPY,S&P 500 (SPY),S&P 500,739.4709
@@ -2665,7 +2523,6 @@ Date,ticker,name,group,close
 2026-05-26,AMD,AMD,AI semis,503.89
 2026-05-26,AMZN,Amazon,Big Tech,265.29
 2026-05-26,APLD,Applied Digital,AI cloud & data-center,45.14
-2026-05-26,AVGO,Broadcom,AI semis,419.8029
 2026-05-26,CEG,Constellation,AI power,300.6483
 2026-05-26,CORZ,Core Scientific,AI cloud & data-center,26.37
 2026-05-26,CRWV,CoreWeave,AI cloud & data-center,105.89
@@ -2687,7 +2544,6 @@ Date,ticker,name,group,close
 2026-05-27,AMD,AMD,AI semis,495.54
 2026-05-27,AMZN,Amazon,Big Tech,271.85
 2026-05-27,APLD,Applied Digital,AI cloud & data-center,48.98
-2026-05-27,AVGO,Broadcom,AI semis,419.6537
 2026-05-27,CEG,Constellation,AI power,287.7977
 2026-05-27,CORZ,Core Scientific,AI cloud & data-center,27.2
 2026-05-27,CRWV,CoreWeave,AI cloud & data-center,104.27
@@ -2709,7 +2565,6 @@ Date,ticker,name,group,close
 2026-05-28,AMD,AMD,AI semis,518.09
 2026-05-28,AMZN,Amazon,Big Tech,274.0
 2026-05-28,APLD,Applied Digital,AI cloud & data-center,49.65
-2026-05-28,AVGO,Broadcom,AI semis,424.349
 2026-05-28,CEG,Constellation,AI power,285.4349
 2026-05-28,CORZ,Core Scientific,AI cloud & data-center,27.76
 2026-05-28,CRWV,CoreWeave,AI cloud & data-center,106.86
@@ -2720,10 +2575,10 @@ Date,ticker,name,group,close
 2026-05-28,META,Meta,Big Tech,633.7168
 2026-05-28,MRVL,Marvell,AI semis,204.7348
 2026-05-28,MSFT,Microsoft,Big Tech,425.366
-2026-05-28,MU,Micron,AI semis,923.0506
+2026-05-28,MU,Micron,AI semis,923.0505
 2026-05-28,NBIS,Nebius,AI cloud & data-center,226.34
 2026-05-28,NVDA,Nvidia,AI semis,213.4203
-2026-05-28,SPY,S&P 500 (SPY),S&P 500,748.3568
+2026-05-28,SPY,S&P 500 (SPY),S&P 500,748.3567
 2026-05-28,TSM,TSMC,AI semis,421.4209
 2026-05-28,VRT,Vertiv,AI power,313.8691
 2026-05-28,VST,Vistra,AI power,159.5463
@@ -2731,21 +2586,20 @@ Date,ticker,name,group,close
 2026-05-29,AMD,AMD,AI semis,516.1
 2026-05-29,AMZN,Amazon,Big Tech,270.64
 2026-05-29,APLD,Applied Digital,AI cloud & data-center,47.28
-2026-05-29,AVGO,Broadcom,AI semis,444.4334
 2026-05-29,CEG,Constellation,AI power,286.8705
 2026-05-29,CORZ,Core Scientific,AI cloud & data-center,26.85
 2026-05-29,CRWV,CoreWeave,AI cloud & data-center,109.53
-2026-05-29,ETN,Eaton,AI power,398.3933
+2026-05-29,ETN,Eaton,AI power,398.3934
 2026-05-29,GEV,GE Vernova,AI power,967.2596
 2026-05-29,GOOGL,Alphabet,Big Tech,379.576
 2026-05-29,IREN,IREN,AI cloud & data-center,63.54
 2026-05-29,META,Meta,Big Tech,630.9437
 2026-05-29,MRVL,Marvell,AI semis,204.9047
 2026-05-29,MSFT,Microsoft,Big Tech,448.5276
-2026-05-29,MU,Micron,AI semis,970.5063
+2026-05-29,MU,Micron,AI semis,970.5064
 2026-05-29,NBIS,Nebius,AI cloud & data-center,231.09
 2026-05-29,NVDA,Nvidia,AI semis,210.3223
-2026-05-29,SPY,S&P 500 (SPY),S&P 500,750.2212
+2026-05-29,SPY,S&P 500 (SPY),S&P 500,750.2211
 2026-05-29,TSM,TSMC,AI semis,415.0628
 2026-05-29,VRT,Vertiv,AI power,315.3976
 2026-05-29,VST,Vistra,AI power,159.4965
@@ -2753,7 +2607,6 @@ Date,ticker,name,group,close
 2026-06-01,AMD,AMD,AI semis,510.13
 2026-06-01,AMZN,Amazon,Big Tech,261.26
 2026-06-01,APLD,Applied Digital,AI cloud & data-center,47.94
-2026-06-01,AVGO,Broadcom,AI semis,457.5644
 2026-06-01,CEG,Constellation,AI power,264.8879
 2026-06-01,CORZ,Core Scientific,AI cloud & data-center,28.55
 2026-06-01,CRWV,CoreWeave,AI cloud & data-center,124.82
@@ -2764,7 +2617,7 @@ Date,ticker,name,group,close
 2026-06-01,META,Meta,Big Tech,598.983
 2026-06-01,MRVL,Marvell,AI semis,219.328
 2026-06-01,MSFT,Microsoft,Big Tech,458.7685
-2026-06-01,MU,Micron,AI semis,1034.9735
+2026-06-01,MU,Micron,AI semis,1034.9736
 2026-06-01,NBIS,Nebius,AI cloud & data-center,264.51
 2026-06-01,NVDA,Nvidia,AI semis,223.4911
 2026-06-01,SPY,S&P 500 (SPY),S&P 500,752.2641
@@ -2775,7 +2628,6 @@ Date,ticker,name,group,close
 2026-06-02,AMD,AMD,AI semis,521.54
 2026-06-02,AMZN,Amazon,Big Tech,256.52
 2026-06-02,APLD,Applied Digital,AI cloud & data-center,47.86
-2026-06-02,AVGO,Broadcom,AI semis,479.0515
 2026-06-02,CEG,Constellation,AI power,271.8167
 2026-06-02,CORZ,Core Scientific,AI cloud & data-center,29.05
 2026-06-02,CRWV,CoreWeave,AI cloud & data-center,119.27
@@ -2786,7 +2638,7 @@ Date,ticker,name,group,close
 2026-06-02,META,Meta,Big Tech,596.1501
 2026-06-02,MRVL,Marvell,AI semis,290.6548
 2026-06-02,MSFT,Microsoft,Big Tech,439.6315
-2026-06-02,MU,Micron,AI semis,1063.5591
+2026-06-02,MU,Micron,AI semis,1063.559
 2026-06-02,NBIS,Nebius,AI cloud & data-center,260.58
 2026-06-02,NVDA,Nvidia,AI semis,221.9571
 2026-06-02,SPY,S&P 500 (SPY),S&P 500,753.2856
@@ -2797,7 +2649,6 @@ Date,ticker,name,group,close
 2026-06-03,AMD,AMD,AI semis,542.52
 2026-06-03,AMZN,Amazon,Big Tech,250.02
 2026-06-03,APLD,Applied Digital,AI cloud & data-center,44.71
-2026-06-03,AVGO,Broadcom,AI semis,476.7237
 2026-06-03,CEG,Constellation,AI power,266.4232
 2026-06-03,CORZ,Core Scientific,AI cloud & data-center,28.93
 2026-06-03,CRWV,CoreWeave,AI cloud & data-center,110.93
@@ -2808,18 +2659,17 @@ Date,ticker,name,group,close
 2026-06-03,META,Meta,Big Tech,621.4373
 2026-06-03,MRVL,Marvell,AI semis,301.5097
 2026-06-03,MSFT,Microsoft,Big Tech,425.7147
-2026-06-03,MU,Micron,AI semis,1079.0211
+2026-06-03,MU,Micron,AI semis,1079.021
 2026-06-03,NBIS,Nebius,AI cloud & data-center,251.68
 2026-06-03,NVDA,Nvidia,AI semis,213.9184
 2026-06-03,SPY,S&P 500 (SPY),S&P 500,747.9997
-2026-06-03,TSM,TSMC,AI semis,433.1552
+2026-06-03,TSM,TSMC,AI semis,433.1551
 2026-06-03,VRT,Vertiv,AI power,331.1121
 2026-06-03,VST,Vistra,AI power,153.0959
 2026-06-04,AAPL,Apple,Big Tech,310.7257
 2026-06-04,AMD,AMD,AI semis,523.2
 2026-06-04,AMZN,Amazon,Big Tech,253.79
 2026-06-04,APLD,Applied Digital,AI cloud & data-center,44.15
-2026-06-04,AVGO,Broadcom,AI semis,416.7191
 2026-06-04,CEG,Constellation,AI power,263.7813
 2026-06-04,CORZ,Core Scientific,AI cloud & data-center,27.91
 2026-06-04,CRWV,CoreWeave,AI cloud & data-center,108.03
@@ -2827,7 +2677,7 @@ Date,ticker,name,group,close
 2026-06-04,GEV,GE Vernova,AI power,962.275
 2026-06-04,GOOGL,Alphabet,Big Tech,371.4423
 2026-06-04,IREN,IREN,AI cloud & data-center,61.86
-2026-06-04,META,Meta,Big Tech,626.016
+2026-06-04,META,Meta,Big Tech,626.0159
 2026-06-04,MRVL,Marvell,AI semis,316.2828
 2026-06-04,MSFT,Microsoft,Big Tech,426.422
 2026-06-04,MU,Micron,AI semis,995.4937
@@ -2841,7 +2691,6 @@ Date,ticker,name,group,close
 2026-06-05,AMD,AMD,AI semis,466.38
 2026-06-05,AMZN,Amazon,Big Tech,246.03
 2026-06-05,APLD,Applied Digital,AI cloud & data-center,39.62
-2026-06-05,AVGO,Broadcom,AI semis,383.7127
 2026-06-05,CEG,Constellation,AI power,254.0511
 2026-06-05,CORZ,Core Scientific,AI cloud & data-center,25.85
 2026-06-05,CRWV,CoreWeave,AI cloud & data-center,100.39
@@ -2863,7 +2712,6 @@ Date,ticker,name,group,close
 2026-06-08,AMD,AMD,AI semis,490.33
 2026-06-08,AMZN,Amazon,Big Tech,245.22
 2026-06-08,APLD,Applied Digital,AI cloud & data-center,40.945
-2026-06-08,AVGO,Broadcom,AI semis,394.5258
 2026-06-08,CEG,Constellation,AI power,249.9038
 2026-06-08,CORZ,Core Scientific,AI cloud & data-center,27.15
 2026-06-08,CRWV,CoreWeave,AI cloud & data-center,102.37
@@ -2885,7 +2733,6 @@ Date,ticker,name,group,close
 2026-06-09,AMD,AMD,AI semis,475.51
 2026-06-09,AMZN,Amazon,Big Tech,244.19
 2026-06-09,APLD,Applied Digital,AI cloud & data-center,41.91
-2026-06-09,AVGO,Broadcom,AI semis,390.109
 2026-06-09,CEG,Constellation,AI power,250.8808
 2026-06-09,CORZ,Core Scientific,AI cloud & data-center,27.01
 2026-06-09,CRWV,CoreWeave,AI cloud & data-center,98.45
@@ -2896,7 +2743,7 @@ Date,ticker,name,group,close
 2026-06-09,META,Meta,Big Tech,583.1424
 2026-06-09,MRVL,Marvell,AI semis,266.7559
 2026-06-09,MSFT,Microsoft,Big Tech,401.8757
-2026-06-09,MU,Micron,AI semis,935.4143
+2026-06-09,MU,Micron,AI semis,935.4142
 2026-06-09,NBIS,Nebius,AI cloud & data-center,220.12
 2026-06-09,NVDA,Nvidia,AI semis,207.6255
 2026-06-09,SPY,S&P 500 (SPY),S&P 500,730.9519
@@ -2907,7 +2754,6 @@ Date,ticker,name,group,close
 2026-06-10,AMD,AMD,AI semis,452.4
 2026-06-10,AMZN,Amazon,Big Tech,238.0
 2026-06-10,APLD,Applied Digital,AI cloud & data-center,38.92
-2026-06-10,AVGO,Broadcom,AI semis,370.1539
 2026-06-10,CEG,Constellation,AI power,241.5594
 2026-06-10,CORZ,Core Scientific,AI cloud & data-center,25.69
 2026-06-10,CRWV,CoreWeave,AI cloud & data-center,95.61
@@ -2915,13 +2761,13 @@ Date,ticker,name,group,close
 2026-06-10,GEV,GE Vernova,AI power,866.1404
 2026-06-10,GOOGL,Alphabet,Big Tech,355.8766
 2026-06-10,IREN,IREN,AI cloud & data-center,51.52
-2026-06-10,META,Meta,Big Tech,569.5661
+2026-06-10,META,Meta,Big Tech,569.566
 2026-06-10,MRVL,Marvell,AI semis,252.4725
 2026-06-10,MSFT,Microsoft,Big Tech,395.8487
-2026-06-10,MU,Micron,AI semis,891.4266
+2026-06-10,MU,Micron,AI semis,891.4267
 2026-06-10,NBIS,Nebius,AI cloud & data-center,211.69
 2026-06-10,NVDA,Nvidia,AI semis,199.8765
-2026-06-10,SPY,S&P 500 (SPY),S&P 500,719.4281
+2026-06-10,SPY,S&P 500 (SPY),S&P 500,719.428
 2026-06-10,TSM,TSMC,AI semis,405.4413
 2026-06-10,VRT,Vertiv,AI power,280.702
 2026-06-10,VST,Vistra,AI power,137.9058
@@ -2929,7 +2775,6 @@ Date,ticker,name,group,close
 2026-06-11,AMD,AMD,AI semis,488.45
 2026-06-11,AMZN,Amazon,Big Tech,241.51
 2026-06-11,APLD,Applied Digital,AI cloud & data-center,41.47
-2026-06-11,AVGO,Broadcom,AI semis,383.5535
 2026-06-11,CEG,Constellation,AI power,245.9559
 2026-06-11,CORZ,Core Scientific,AI cloud & data-center,27.22
 2026-06-11,CRWV,CoreWeave,AI cloud & data-center,95.74
@@ -2943,7 +2788,7 @@ Date,ticker,name,group,close
 2026-06-11,MU,Micron,AI semis,995.3638
 2026-06-11,NBIS,Nebius,AI cloud & data-center,222.24
 2026-06-11,NVDA,Nvidia,AI semis,204.3145
-2026-06-11,SPY,S&P 500 (SPY),S&P 500,731.656
+2026-06-11,SPY,S&P 500 (SPY),S&P 500,731.6561
 2026-06-11,TSM,TSMC,AI semis,418.6397
 2026-06-11,VRT,Vertiv,AI power,297.5853
 2026-06-11,VST,Vistra,AI power,145.7099
@@ -2951,7 +2796,6 @@ Date,ticker,name,group,close
 2026-06-12,AMD,AMD,AI semis,511.57
 2026-06-12,AMZN,Amazon,Big Tech,238.55
 2026-06-12,APLD,Applied Digital,AI cloud & data-center,42.7
-2026-06-12,AVGO,Broadcom,AI semis,380.0718
 2026-06-12,CEG,Constellation,AI power,252.9844
 2026-06-12,CORZ,Core Scientific,AI cloud & data-center,27.6
 2026-06-12,CRWV,CoreWeave,AI cloud & data-center,100.55
@@ -2959,7 +2803,7 @@ Date,ticker,name,group,close
 2026-06-12,GEV,GE Vernova,AI power,939.6298
 2026-06-12,GOOGL,Alphabet,Big Tech,359.1718
 2026-06-12,IREN,IREN,AI cloud & data-center,59.77
-2026-06-12,META,Meta,Big Tech,565.576
+2026-06-12,META,Meta,Big Tech,565.5759
 2026-06-12,MRVL,Marvell,AI semis,279.5699
 2026-06-12,MSFT,Microsoft,Big Tech,389.2538
 2026-06-12,MU,Micron,AI semis,981.111
@@ -2973,7 +2817,6 @@ Date,ticker,name,group,close
 2026-06-15,AMD,AMD,AI semis,547.26
 2026-06-15,AMZN,Amazon,Big Tech,246.02
 2026-06-15,APLD,Applied Digital,AI cloud & data-center,46.47
-2026-06-15,AVGO,Broadcom,AI semis,391.8798
 2026-06-15,CEG,Constellation,AI power,261.5482
 2026-06-15,CORZ,Core Scientific,AI cloud & data-center,28.22
 2026-06-15,CRWV,CoreWeave,AI cloud & data-center,106.71
@@ -2995,7 +2838,6 @@ Date,ticker,name,group,close
 2026-06-16,AMD,AMD,AI semis,507.29
 2026-06-16,AMZN,Amazon,Big Tech,246.0
 2026-06-16,APLD,Applied Digital,AI cloud & data-center,46.27
-2026-06-16,AVGO,Broadcom,AI semis,374.7398
 2026-06-16,CEG,Constellation,AI power,267.1809
 2026-06-16,CORZ,Core Scientific,AI cloud & data-center,28.08
 2026-06-16,CRWV,CoreWeave,AI cloud & data-center,117.03
@@ -3017,7 +2859,6 @@ Date,ticker,name,group,close
 2026-06-17,AMD,AMD,AI semis,512.48
 2026-06-17,AMZN,Amazon,Big Tech,237.5
 2026-06-17,APLD,Applied Digital,AI cloud & data-center,45.57
-2026-06-17,AVGO,Broadcom,AI semis,390.8452
 2026-06-17,CEG,Constellation,AI power,266.3534
 2026-06-17,CORZ,Core Scientific,AI cloud & data-center,28.38
 2026-06-17,CRWV,CoreWeave,AI cloud & data-center,115.21
@@ -3028,7 +2869,7 @@ Date,ticker,name,group,close
 2026-06-17,META,Meta,Big Tech,566.6993
 2026-06-17,MRVL,Marvell,AI semis,289.4053
 2026-06-17,MSFT,Microsoft,Big Tech,377.4688
-2026-06-17,MU,Micron,AI semis,1042.6597
+2026-06-17,MU,Micron,AI semis,1042.6595
 2026-06-17,NBIS,Nebius,AI cloud & data-center,280.91
 2026-06-17,NVDA,Nvidia,AI semis,204.095
 2026-06-17,SPY,S&P 500 (SPY),S&P 500,734.8297
@@ -3039,7 +2880,6 @@ Date,ticker,name,group,close
 2026-06-18,AMD,AMD,AI semis,537.37
 2026-06-18,AMZN,Amazon,Big Tech,244.39
 2026-06-18,APLD,Applied Digital,AI cloud & data-center,46.59
-2026-06-18,AVGO,Broadcom,AI semis,409.1987
 2026-06-18,CEG,Constellation,AI power,273.2224
 2026-06-18,CORZ,Core Scientific,AI cloud & data-center,29.16
 2026-06-18,CRWV,CoreWeave,AI cloud & data-center,117.95
@@ -3061,18 +2901,17 @@ Date,ticker,name,group,close
 2026-06-22,AMD,AMD,AI semis,551.63
 2026-06-22,AMZN,Amazon,Big Tech,232.79
 2026-06-22,APLD,Applied Digital,AI cloud & data-center,45.2
-2026-06-22,AVGO,Broadcom,AI semis,390.6966
 2026-06-22,CEG,Constellation,AI power,274.6878
 2026-06-22,CORZ,Core Scientific,AI cloud & data-center,29.08
 2026-06-22,CRWV,CoreWeave,AI cloud & data-center,111.29
-2026-06-22,ETN,Eaton,AI power,433.3796
+2026-06-22,ETN,Eaton,AI power,433.3795
 2026-06-22,GEV,GE Vernova,AI power,1126.9307
 2026-06-22,GOOGL,Alphabet,Big Tech,349.186
 2026-06-22,IREN,IREN,AI cloud & data-center,56.87
 2026-06-22,META,Meta,Big Tech,562.975
 2026-06-22,MRVL,Marvell,AI semis,307.7168
 2026-06-22,MSFT,Microsoft,Big Tech,365.9429
-2026-06-22,MU,Micron,AI semis,1210.7642
+2026-06-22,MU,Micron,AI semis,1210.764
 2026-06-22,NBIS,Nebius,AI cloud & data-center,283.61
 2026-06-22,NVDA,Nvidia,AI semis,208.0842
 2026-06-22,SPY,S&P 500 (SPY),S&P 500,740.1331
@@ -3083,7 +2922,6 @@ Date,ticker,name,group,close
 2026-06-23,AMD,AMD,AI semis,519.85
 2026-06-23,AMZN,Amazon,Big Tech,234.11
 2026-06-23,APLD,Applied Digital,AI cloud & data-center,45.27
-2026-06-23,AVGO,Broadcom,AI semis,378.7604
 2026-06-23,CEG,Constellation,AI power,269.434
 2026-06-23,CORZ,Core Scientific,AI cloud & data-center,29.16
 2026-06-23,CRWV,CoreWeave,AI cloud & data-center,105.72
@@ -3105,7 +2943,6 @@ Date,ticker,name,group,close
 2026-06-24,AMD,AMD,AI semis,519.74
 2026-06-24,AMZN,Amazon,Big Tech,234.27
 2026-06-24,APLD,Applied Digital,AI cloud & data-center,41.98
-2026-06-24,AVGO,Broadcom,AI semis,380.6734
 2026-06-24,CEG,Constellation,AI power,267.1509
 2026-06-24,CORZ,Core Scientific,AI cloud & data-center,27.79
 2026-06-24,CRWV,CoreWeave,AI cloud & data-center,100.88
@@ -3127,7 +2964,6 @@ Date,ticker,name,group,close
 2026-06-25,AMD,AMD,AI semis,532.57
 2026-06-25,AMZN,Amazon,Big Tech,227.01
 2026-06-25,APLD,Applied Digital,AI cloud & data-center,40.95
-2026-06-25,AVGO,Broadcom,AI semis,377.5249
 2026-06-25,CEG,Constellation,AI power,267.8687
 2026-06-25,CORZ,Core Scientific,AI cloud & data-center,27.27
 2026-06-25,CRWV,CoreWeave,AI cloud & data-center,98.76
@@ -3141,15 +2977,14 @@ Date,ticker,name,group,close
 2026-06-25,MU,Micron,AI semis,1212.9432
 2026-06-25,NBIS,Nebius,AI cloud & data-center,256.63
 2026-06-25,NVDA,Nvidia,AI semis,195.2092
-2026-06-25,SPY,S&P 500 (SPY),S&P 500,730.1008
+2026-06-25,SPY,S&P 500 (SPY),S&P 500,730.1007
 2026-06-25,TSM,TSMC,AI semis,432.4793
 2026-06-25,VRT,Vertiv,AI power,325.3156
-2026-06-25,VST,Vistra,AI power,167.2359
+2026-06-25,VST,Vistra,AI power,167.2358
 2026-06-26,AAPL,Apple,Big Tech,283.3202
 2026-06-26,AMD,AMD,AI semis,521.58
 2026-06-26,AMZN,Amazon,Big Tech,232.69
 2026-06-26,APLD,Applied Digital,AI cloud & data-center,39.16
-2026-06-26,AVGO,Broadcom,AI semis,363.6857
 2026-06-26,CEG,Constellation,AI power,263.213
 2026-06-26,CORZ,Core Scientific,AI cloud & data-center,27.2
 2026-06-26,CRWV,CoreWeave,AI cloud & data-center,96.58
@@ -3160,7 +2995,7 @@ Date,ticker,name,group,close
 2026-06-26,META,Meta,Big Tech,549.3961
 2026-06-26,MRVL,Marvell,AI semis,266.6459
 2026-06-26,MSFT,Microsoft,Big Tech,371.5515
-2026-06-26,MU,Micron,AI semis,1131.7544
+2026-06-26,MU,Micron,AI semis,1131.7543
 2026-06-26,NBIS,Nebius,AI cloud & data-center,240.3
 2026-06-26,NVDA,Nvidia,AI semis,192.0079
 2026-06-26,SPY,S&P 500 (SPY),S&P 500,724.8211
@@ -3171,7 +3006,6 @@ Date,ticker,name,group,close
 2026-06-29,AMD,AMD,AI semis,539.49
 2026-06-29,AMZN,Amazon,Big Tech,240.14
 2026-06-29,APLD,Applied Digital,AI cloud & data-center,37.77
-2026-06-29,AVGO,Broadcom,AI semis,371.0885
 2026-06-29,CEG,Constellation,AI power,258.5274
 2026-06-29,CORZ,Core Scientific,AI cloud & data-center,25.94
 2026-06-29,CRWV,CoreWeave,AI cloud & data-center,95.51
@@ -3186,14 +3020,13 @@ Date,ticker,name,group,close
 2026-06-29,NBIS,Nebius,AI cloud & data-center,261.15
 2026-06-29,NVDA,Nvidia,AI semis,194.4413
 2026-06-29,SPY,S&P 500 (SPY),S&P 500,736.7625
-2026-06-29,TSM,TSMC,AI semis,452.4733
+2026-06-29,TSM,TSMC,AI semis,452.4732
 2026-06-29,VRT,Vertiv,AI power,306.7301
 2026-06-29,VST,Vistra,AI power,161.863
 2026-06-30,AAPL,Apple,Big Tech,288.8911
 2026-06-30,AMD,AMD,AI semis,580.91
 2026-06-30,AMZN,Amazon,Big Tech,238.34
 2026-06-30,APLD,Applied Digital,AI cloud & data-center,37.3
-2026-06-30,AVGO,Broadcom,AI semis,376.3691
 2026-06-30,CEG,Constellation,AI power,247.6109
 2026-06-30,CORZ,Core Scientific,AI cloud & data-center,25.59
 2026-06-30,CRWV,CoreWeave,AI cloud & data-center,99.54
@@ -3201,21 +3034,20 @@ Date,ticker,name,group,close
 2026-06-30,GEV,GE Vernova,AI power,1174.173
 2026-06-30,GOOGL,Alphabet,Big Tech,356.8651
 2026-06-30,IREN,IREN,AI cloud & data-center,45.73
-2026-06-30,META,Meta,Big Tech,562.4158
+2026-06-30,META,Meta,Big Tech,562.4159
 2026-06-30,MRVL,Marvell,AI semis,297.7515
 2026-06-30,MSFT,Microsoft,Big Tech,371.6013
-2026-06-30,MU,Micron,AI semis,1153.7031
+2026-06-30,MU,Micron,AI semis,1153.7032
 2026-06-30,NBIS,Nebius,AI cloud & data-center,276.17
 2026-06-30,NVDA,Nvidia,AI semis,199.5474
 2026-06-30,SPY,S&P 500 (SPY),S&P 500,742.4995
 2026-06-30,TSM,TSMC,AI semis,474.8136
 2026-06-30,VRT,Vertiv,AI power,334.5583
-2026-06-30,VST,Vistra,AI power,158.125
+2026-06-30,VST,Vistra,AI power,158.1249
 2026-07-01,AAPL,Apple,Big Tech,293.903
 2026-07-01,AMD,AMD,AI semis,540.88
 2026-07-01,AMZN,Amazon,Big Tech,241.7
 2026-07-01,APLD,Applied Digital,AI cloud & data-center,35.52
-2026-07-01,AVGO,Broadcom,AI semis,367.9899
 2026-07-01,CEG,Constellation,AI power,235.7772
 2026-07-01,CORZ,Core Scientific,AI cloud & data-center,23.71
 2026-07-01,CRWV,CoreWeave,AI cloud & data-center,85.685
@@ -3226,7 +3058,7 @@ Date,ticker,name,group,close
 2026-07-01,META,Meta,Big Tech,611.9589
 2026-07-01,MRVL,Marvell,AI semis,271.9235
 2026-07-01,MSFT,Microsoft,Big Tech,382.8185
-2026-07-01,MU,Micron,AI semis,1031.7554
+2026-07-01,MU,Micron,AI semis,1031.7552
 2026-07-01,NBIS,Nebius,AI cloud & data-center,229.18
 2026-07-01,NVDA,Nvidia,AI semis,197.0442
 2026-07-01,SPY,S&P 500 (SPY),S&P 500,741.4952
@@ -3237,7 +3069,6 @@ Date,ticker,name,group,close
 2026-07-02,AMD,AMD,AI semis,517.82
 2026-07-02,AMZN,Amazon,Big Tech,242.67
 2026-07-02,APLD,Applied Digital,AI cloud & data-center,33.06
-2026-07-02,AVGO,Broadcom,AI semis,359.1324
 2026-07-02,CEG,Constellation,AI power,238.5188
 2026-07-02,CORZ,Core Scientific,AI cloud & data-center,21.43
 2026-07-02,CRWV,CoreWeave,AI cloud & data-center,81.745
@@ -3259,11 +3090,10 @@ Date,ticker,name,group,close
 2026-07-06,AMD,AMD,AI semis,552.05
 2026-07-06,AMZN,Amazon,Big Tech,244.16
 2026-07-06,APLD,Applied Digital,AI cloud & data-center,33.5
-2026-07-06,AVGO,Broadcom,AI semis,372.5332
 2026-07-06,CEG,Constellation,AI power,245.1185
 2026-07-06,CORZ,Core Scientific,AI cloud & data-center,22.8
 2026-07-06,CRWV,CoreWeave,AI cloud & data-center,86.46
-2026-07-06,ETN,Eaton,AI power,411.1427
+2026-07-06,ETN,Eaton,AI power,411.1428
 2026-07-06,GEV,GE Vernova,AI power,1151.3665
 2026-07-06,GOOGL,Alphabet,Big Tech,365.9423
 2026-07-06,IREN,IREN,AI cloud & data-center,43.91
@@ -3273,7 +3103,7 @@ Date,ticker,name,group,close
 2026-07-06,MU,Micron,AI semis,984.4008
 2026-07-06,NBIS,Nebius,AI cloud & data-center,213.02
 2026-07-06,NVDA,Nvidia,AI semis,195.0197
-2026-07-06,SPY,S&P 500 (SPY),S&P 500,746.9836
+2026-07-06,SPY,S&P 500 (SPY),S&P 500,746.9837
 2026-07-06,TSM,TSMC,AI semis,449.1824
 2026-07-06,VRT,Vertiv,AI power,318.2211
 2026-07-06,VST,Vistra,AI power,156.7194
@@ -3281,11 +3111,10 @@ Date,ticker,name,group,close
 2026-07-07,AMD,AMD,AI semis,516.11
 2026-07-07,AMZN,Amazon,Big Tech,245.98
 2026-07-07,APLD,Applied Digital,AI cloud & data-center,30.71
-2026-07-07,AVGO,Broadcom,AI semis,369.4246
 2026-07-07,CEG,Constellation,AI power,238.9774
 2026-07-07,CORZ,Core Scientific,AI cloud & data-center,21.54
 2026-07-07,CRWV,CoreWeave,AI cloud & data-center,83.53
-2026-07-07,ETN,Eaton,AI power,393.5005
+2026-07-07,ETN,Eaton,AI power,393.5004
 2026-07-07,GEV,GE Vernova,AI power,1076.4502
 2026-07-07,GOOGL,Alphabet,Big Tech,366.5115
 2026-07-07,IREN,IREN,AI cloud & data-center,39.815
@@ -3303,7 +3132,6 @@ Date,ticker,name,group,close
 2026-07-08,AMD,AMD,AI semis,517.41
 2026-07-08,AMZN,Amazon,Big Tech,243.62
 2026-07-08,APLD,Applied Digital,AI cloud & data-center,31.44
-2026-07-08,AVGO,Broadcom,AI semis,387.2692
 2026-07-08,CEG,Constellation,AI power,243.7726
 2026-07-08,CORZ,Core Scientific,AI cloud & data-center,23.5
 2026-07-08,CRWV,CoreWeave,AI cloud & data-center,90.0
@@ -3314,7 +3142,7 @@ Date,ticker,name,group,close
 2026-07-08,META,Meta,Big Tech,602.1841
 2026-07-08,MRVL,Marvell,AI semis,231.6022
 2026-07-08,MSFT,Microsoft,Big Tech,381.882
-2026-07-08,MU,Micron,AI semis,948.4635
+2026-07-08,MU,Micron,AI semis,948.4636
 2026-07-08,NBIS,Nebius,AI cloud & data-center,216.48
 2026-07-08,NVDA,Nvidia,AI semis,203.5665
 2026-07-08,SPY,S&P 500 (SPY),S&P 500,741.1373
@@ -3325,7 +3153,6 @@ Date,ticker,name,group,close
 2026-07-09,AMD,AMD,AI semis,546.72
 2026-07-09,AMZN,Amazon,Big Tech,247.04
 2026-07-09,APLD,Applied Digital,AI cloud & data-center,32.29
-2026-07-09,AVGO,Broadcom,AI semis,399.6437
 2026-07-09,CEG,Constellation,AI power,249.9736
 2026-07-09,CORZ,Core Scientific,AI cloud & data-center,23.74
 2026-07-09,CRWV,CoreWeave,AI cloud & data-center,89.7
@@ -3333,10 +3160,10 @@ Date,ticker,name,group,close
 2026-07-09,GEV,GE Vernova,AI power,1074.6312
 2026-07-09,GOOGL,Alphabet,Big Tech,358.383
 2026-07-09,IREN,IREN,AI cloud & data-center,41.72
-2026-07-09,META,Meta,Big Tech,630.5
+2026-07-09,META,Meta,Big Tech,630.5001
 2026-07-09,MRVL,Marvell,AI semis,243.1569
 2026-07-09,MSFT,Microsoft,Big Tech,382.8981
-2026-07-09,MU,Micron,AI semis,991.2884
+2026-07-09,MU,Micron,AI semis,991.2883
 2026-07-09,NBIS,Nebius,AI cloud & data-center,216.2
 2026-07-09,NVDA,Nvidia,AI semis,202.2301
 2026-07-09,SPY,S&P 500 (SPY),S&P 500,747.4113
@@ -3347,7 +3174,6 @@ Date,ticker,name,group,close
 2026-07-10,AMD,AMD,AI semis,557.89
 2026-07-10,AMZN,Amazon,Big Tech,245.34
 2026-07-10,APLD,Applied Digital,AI cloud & data-center,31.15
-2026-07-10,AVGO,Broadcom,AI semis,398.5079
 2026-07-10,CEG,Constellation,AI power,250.6117
 2026-07-10,CORZ,Core Scientific,AI cloud & data-center,23.49
 2026-07-10,CRWV,CoreWeave,AI cloud & data-center,88.88
@@ -3355,7 +3181,7 @@ Date,ticker,name,group,close
 2026-07-10,GEV,GE Vernova,AI power,1090.9316
 2026-07-10,GOOGL,Alphabet,Big Tech,356.6754
 2026-07-10,IREN,IREN,AI cloud & data-center,41.14
-2026-07-10,META,Meta,Big Tech,668.1716
+2026-07-10,META,Meta,Big Tech,668.1715
 2026-07-10,MRVL,Marvell,AI semis,235.7585
 2026-07-10,MSFT,Microsoft,Big Tech,383.6353
 2026-07-10,MU,Micron,AI semis,978.9527
@@ -3369,7 +3195,6 @@ Date,ticker,name,group,close
 2026-07-13,AMD,AMD,AI semis,534.39
 2026-07-13,AMZN,Amazon,Big Tech,247.31
 2026-07-13,APLD,Applied Digital,AI cloud & data-center,28.84
-2026-07-13,AVGO,Broadcom,AI semis,382.6461
 2026-07-13,CEG,Constellation,AI power,256.7828
 2026-07-13,CORZ,Core Scientific,AI cloud & data-center,22.71
 2026-07-13,CRWV,CoreWeave,AI cloud & data-center,83.31
@@ -3391,11 +3216,10 @@ Date,ticker,name,group,close
 2026-07-14,AMD,AMD,AI semis,548.13
 2026-07-14,AMZN,Amazon,Big Tech,247.49
 2026-07-14,APLD,Applied Digital,AI cloud & data-center,28.47
-2026-07-14,AVGO,Broadcom,AI semis,387.6876
 2026-07-14,CEG,Constellation,AI power,255.6462
 2026-07-14,CORZ,Core Scientific,AI cloud & data-center,22.09
 2026-07-14,CRWV,CoreWeave,AI cloud & data-center,79.94
-2026-07-14,ETN,Eaton,AI power,413.2311
+2026-07-14,ETN,Eaton,AI power,413.2312
 2026-07-14,GEV,GE Vernova,AI power,1065.3867
 2026-07-14,GOOGL,Alphabet,Big Tech,359.0021
 2026-07-14,IREN,IREN,AI cloud & data-center,38.59
@@ -3413,7 +3237,6 @@ Date,ticker,name,group,close
 2026-07-15,AMD,AMD,AI semis,529.14
 2026-07-15,AMZN,Amazon,Big Tech,254.96
 2026-07-15,APLD,Applied Digital,AI cloud & data-center,29.03
-2026-07-15,AVGO,Broadcom,AI semis,392.8387
 2026-07-15,CEG,Constellation,AI power,257.3261
 2026-07-15,CORZ,Core Scientific,AI cloud & data-center,22.72
 2026-07-15,CRWV,CoreWeave,AI cloud & data-center,77.12
@@ -3428,14 +3251,13 @@ Date,ticker,name,group,close
 2026-07-15,NBIS,Nebius,AI cloud & data-center,199.51
 2026-07-15,NVDA,Nvidia,AI semis,211.9238
 2026-07-15,SPY,S&P 500 (SPY),S&P 500,750.4935
-2026-07-15,TSM,TSMC,AI semis,417.0588
+2026-07-15,TSM,TSMC,AI semis,417.0589
 2026-07-15,VRT,Vertiv,AI power,304.332
 2026-07-15,VST,Vistra,AI power,159.7198
 2026-07-16,AAPL,Apple,Big Tech,332.72
 2026-07-16,AMD,AMD,AI semis,500.94
 2026-07-16,AMZN,Amazon,Big Tech,249.89
 2026-07-16,APLD,Applied Digital,AI cloud & data-center,26.44
-2026-07-16,AVGO,Broadcom,AI semis,373.0812
 2026-07-16,CEG,Constellation,AI power,251.0005
 2026-07-16,CORZ,Core Scientific,AI cloud & data-center,21.02
 2026-07-16,CRWV,CoreWeave,AI cloud & data-center,72.91
@@ -3443,21 +3265,20 @@ Date,ticker,name,group,close
 2026-07-16,GEV,GE Vernova,AI power,1035.614
 2026-07-16,GOOGL,Alphabet,Big Tech,353.9592
 2026-07-16,IREN,IREN,AI cloud & data-center,34.83
-2026-07-16,META,Meta,Big Tech,663.5087
+2026-07-16,META,Meta,Big Tech,663.5088
 2026-07-16,MRVL,Marvell,AI semis,188.2589
 2026-07-16,MSFT,Microsoft,Big Tech,399.5745
 2026-07-16,MU,Micron,AI semis,852.8975
 2026-07-16,NBIS,Nebius,AI cloud & data-center,171.77
 2026-07-16,NVDA,Nvidia,AI semis,206.8376
 2026-07-16,SPY,S&P 500 (SPY),S&P 500,746.4268
-2026-07-16,TSM,TSMC,AI semis,407.375
+2026-07-16,TSM,TSMC,AI semis,407.3751
 2026-07-16,VRT,Vertiv,AI power,293.8801
 2026-07-16,VST,Vistra,AI power,152.0743
 2026-07-17,AAPL,Apple,Big Tech,333.1992
 2026-07-17,AMD,AMD,AI semis,495.76
 2026-07-17,AMZN,Amazon,Big Tech,247.23
 2026-07-17,APLD,Applied Digital,AI cloud & data-center,25.79
-2026-07-17,AVGO,Broadcom,AI semis,369.4744
 2026-07-17,CEG,Constellation,AI power,251.6186
 2026-07-17,CORZ,Core Scientific,AI cloud & data-center,20.94
 2026-07-17,CRWV,CoreWeave,AI cloud & data-center,73.21
@@ -3465,10 +3286,10 @@ Date,ticker,name,group,close
 2026-07-17,GEV,GE Vernova,AI power,1057.2214
 2026-07-17,GOOGL,Alphabet,Big Tech,346.2801
 2026-07-17,IREN,IREN,AI cloud & data-center,33.62
-2026-07-17,META,Meta,Big Tech,645.0076
+2026-07-17,META,Meta,Big Tech,645.0075
 2026-07-17,MRVL,Marvell,AI semis,188.6388
 2026-07-17,MSFT,Microsoft,Big Tech,392.3221
-2026-07-17,MU,Micron,AI semis,848.649
+2026-07-17,MU,Micron,AI semis,848.6489
 2026-07-17,NBIS,Nebius,AI cloud & data-center,177.71
 2026-07-17,NVDA,Nvidia,AI semis,202.2601
 2026-07-17,SPY,S&P 500 (SPY),S&P 500,739.0393
@@ -3479,7 +3300,6 @@ Date,ticker,name,group,close
 2026-07-20,AMD,AMD,AI semis,503.57
 2026-07-20,AMZN,Amazon,Big Tech,249.99
 2026-07-20,APLD,Applied Digital,AI cloud & data-center,27.85
-2026-07-20,AVGO,Broadcom,AI semis,376.7776
 2026-07-20,CEG,Constellation,AI power,252.7252
 2026-07-20,CORZ,Core Scientific,AI cloud & data-center,22.4
 2026-07-20,CRWV,CoreWeave,AI cloud & data-center,73.06
@@ -3487,7 +3307,7 @@ Date,ticker,name,group,close
 2026-07-20,GEV,GE Vernova,AI power,1078.5491
 2026-07-20,GOOGL,Alphabet,Big Tech,351.4927
 2026-07-20,IREN,IREN,AI cloud & data-center,40.2
-2026-07-20,META,Meta,Big Tech,644.8478
+2026-07-20,META,Meta,Big Tech,644.8477
 2026-07-20,MRVL,Marvell,AI semis,194.8974
 2026-07-20,MSFT,Microsoft,Big Tech,400.7599
 2026-07-20,MU,Micron,AI semis,865.1531
@@ -3501,7 +3321,6 @@ Date,ticker,name,group,close
 2026-07-21,AMD,AMD,AI semis,544.43
 2026-07-21,AMZN,Amazon,Big Tech,247.55
 2026-07-21,APLD,Applied Digital,AI cloud & data-center,30.05
-2026-07-21,AVGO,Broadcom,AI semis,385.0872
 2026-07-21,CEG,Constellation,AI power,261.4185
 2026-07-21,CORZ,Core Scientific,AI cloud & data-center,24.01
 2026-07-21,CRWV,CoreWeave,AI cloud & data-center,79.58
@@ -3512,7 +3331,7 @@ Date,ticker,name,group,close
 2026-07-21,META,Meta,Big Tech,642.8109
 2026-07-21,MRVL,Marvell,AI semis,207.9146
 2026-07-21,MSFT,Microsoft,Big Tech,396.2372
-2026-07-21,MU,Micron,AI semis,970.4758
+2026-07-21,MU,Micron,AI semis,970.4757
 2026-07-21,NBIS,Nebius,AI cloud & data-center,216.92
 2026-07-21,NVDA,Nvidia,AI semis,206.7279
 2026-07-21,SPY,S&P 500 (SPY),S&P 500,744.0009
@@ -3523,7 +3342,6 @@ Date,ticker,name,group,close
 2026-07-22,AMD,AMD,AI semis,552.33
 2026-07-22,AMZN,Amazon,Big Tech,244.85
 2026-07-22,APLD,Applied Digital,AI cloud & data-center,30.08
-2026-07-22,AVGO,Broadcom,AI semis,395.3595
 2026-07-22,CEG,Constellation,AI power,274.0598
 2026-07-22,CORZ,Core Scientific,AI cloud & data-center,23.62
 2026-07-22,CRWV,CoreWeave,AI cloud & data-center,82.64
@@ -3534,18 +3352,17 @@ Date,ticker,name,group,close
 2026-07-22,META,Meta,Big Tech,626.1967
 2026-07-22,MRVL,Marvell,AI semis,210.9439
 2026-07-22,MSFT,Microsoft,Big Tech,388.8554
-2026-07-22,MU,Micron,AI semis,959.1398
+2026-07-22,MU,Micron,AI semis,959.1397
 2026-07-22,NBIS,Nebius,AI cloud & data-center,218.16
 2026-07-22,NVDA,Nvidia,AI semis,211.485
-2026-07-22,SPY,S&P 500 (SPY),S&P 500,743.1358
-2026-07-22,TSM,TSMC,AI semis,418.7789
+2026-07-22,SPY,S&P 500 (SPY),S&P 500,743.1357
+2026-07-22,TSM,TSMC,AI semis,418.7788
 2026-07-22,VRT,Vertiv,AI power,300.9246
 2026-07-22,VST,Vistra,AI power,166.2091
 2026-07-23,AAPL,Apple,Big Tech,321.1388
 2026-07-23,AMD,AMD,AI semis,539.69
 2026-07-23,AMZN,Amazon,Big Tech,233.66
 2026-07-23,APLD,Applied Digital,AI cloud & data-center,29.89
-2026-07-23,AVGO,Broadcom,AI semis,391.0353
 2026-07-23,CEG,Constellation,AI power,274.7577
 2026-07-23,CORZ,Core Scientific,AI cloud & data-center,23.96
 2026-07-23,CRWV,CoreWeave,AI cloud & data-center,81.1
@@ -3567,21 +3384,20 @@ Date,ticker,name,group,close
 2026-07-24,AMD,AMD,AI semis,521.95
 2026-07-24,AMZN,Amazon,Big Tech,232.11
 2026-07-24,APLD,Applied Digital,AI cloud & data-center,27.19
-2026-07-24,AVGO,Broadcom,AI semis,380.5239
 2026-07-24,CEG,Constellation,AI power,273.5115
 2026-07-24,CORZ,Core Scientific,AI cloud & data-center,22.75
 2026-07-24,CRWV,CoreWeave,AI cloud & data-center,71.88
-2026-07-24,ETN,Eaton,AI power,401.8442
+2026-07-24,ETN,Eaton,AI power,401.8443
 2026-07-24,GEV,GE Vernova,AI power,1014.1567
 2026-07-24,GOOGL,Alphabet,Big Tech,319.2883
 2026-07-24,IREN,IREN,AI cloud & data-center,37.07
 2026-07-24,META,Meta,Big Tech,594.2664
 2026-07-24,MRVL,Marvell,AI semis,194.1876
 2026-07-24,MSFT,Microsoft,Big Tech,380.2483
-2026-07-24,MU,Micron,AI semis,920.6234
+2026-07-24,MU,Micron,AI semis,920.6235
 2026-07-24,NBIS,Nebius,AI cloud & data-center,187.77
 2026-07-24,NVDA,Nvidia,AI semis,206.2791
-2026-07-24,SPY,S&P 500 (SPY),S&P 500,734.7043
+2026-07-24,SPY,S&P 500 (SPY),S&P 500,734.7042
 2026-07-24,TSM,TSMC,AI semis,401.0816
 2026-07-24,VRT,Vertiv,AI power,290.1331
 2026-07-24,VST,Vistra,AI power,162.8598
@@ -3589,7 +3405,6 @@ Date,ticker,name,group,close
 2026-07-27,AMD,AMD,AI semis,494.95
 2026-07-27,AMZN,Amazon,Big Tech,231.39
 2026-07-27,APLD,Applied Digital,AI cloud & data-center,26.375
-2026-07-27,AVGO,Broadcom,AI semis,381.8192
 2026-07-27,CEG,Constellation,AI power,269.1747
 2026-07-27,CORZ,Core Scientific,AI cloud & data-center,20.74
 2026-07-27,CRWV,CoreWeave,AI cloud & data-center,70.79
@@ -3611,11 +3426,10 @@ Date,ticker,name,group,close
 2026-07-28,AMD,AMD,AI semis,454.62
 2026-07-28,AMZN,Amazon,Big Tech,230.86
 2026-07-28,APLD,Applied Digital,AI cloud & data-center,26.62
-2026-07-28,AVGO,Broadcom,AI semis,379.5176
 2026-07-28,CEG,Constellation,AI power,259.0259
 2026-07-28,CORZ,Core Scientific,AI cloud & data-center,20.745
 2026-07-28,CRWV,CoreWeave,AI cloud & data-center,67.3
-2026-07-28,ETN,Eaton,AI power,384.1323
+2026-07-28,ETN,Eaton,AI power,384.1324
 2026-07-28,GEV,GE Vernova,AI power,942.8284
 2026-07-28,GOOGL,Alphabet,Big Tech,333.2386
 2026-07-28,IREN,IREN,AI cloud & data-center,33.93
@@ -3633,7 +3447,6 @@ Date,ticker,name,group,close
 2026-07-29,AMD,AMD,AI semis,429.56
 2026-07-29,AMZN,Amazon,Big Tech,226.65
 2026-07-29,APLD,Applied Digital,AI cloud & data-center,23.22
-2026-07-29,AVGO,Broadcom,AI semis,368.9663
 2026-07-29,CEG,Constellation,AI power,257.1616
 2026-07-29,CORZ,Core Scientific,AI cloud & data-center,18.12
 2026-07-29,CRWV,CoreWeave,AI cloud & data-center,60.82
@@ -3644,7 +3457,7 @@ Date,ticker,name,group,close
 2026-07-29,META,Meta,Big Tech,584.7012
 2026-07-29,MRVL,Marvell,AI semis,163.3643
 2026-07-29,MSFT,Microsoft,Big Tech,389.0546
-2026-07-29,MU,Micron,AI semis,738.7379
+2026-07-29,MU,Micron,AI semis,738.738
 2026-07-29,NBIS,Nebius,AI cloud & data-center,148.22
 2026-07-29,NVDA,Nvidia,AI semis,189.4948
 2026-07-29,SPY,S&P 500 (SPY),S&P 500,725.2885
@@ -3655,7 +3468,6 @@ Date,ticker,name,group,close
 2026-07-30,AMD,AMD,AI semis,485.39
 2026-07-30,AMZN,Amazon,Big Tech,235.5
 2026-07-30,APLD,Applied Digital,AI cloud & data-center,27.97
-2026-07-30,AVGO,Broadcom,AI semis,386.4223
 2026-07-30,CEG,Constellation,AI power,262.7544
 2026-07-30,CORZ,Core Scientific,AI cloud & data-center,21.81
 2026-07-30,CRWV,CoreWeave,AI cloud & data-center,73.9
@@ -3663,7 +3475,7 @@ Date,ticker,name,group,close
 2026-07-30,GEV,GE Vernova,AI power,981.4058
 2026-07-30,GOOGL,Alphabet,Big Tech,333.1886
 2026-07-30,IREN,IREN,AI cloud & data-center,38.26
-2026-07-30,META,Meta,Big Tech,538.1936
+2026-07-30,META,Meta,Big Tech,538.1935
 2026-07-30,MRVL,Marvell,AI semis,183.26
 2026-07-30,MSFT,Microsoft,Big Tech,449.3843
 2026-07-30,MU,Micron,AI semis,874.3498
@@ -3677,7 +3489,6 @@ Date,ticker,name,group,close
 2026-07-31,AMD,AMD,AI semis,476.15
 2026-07-31,AMZN,Amazon,Big Tech,271.58
 2026-07-31,APLD,Applied Digital,AI cloud & data-center,27.39
-2026-07-31,AVGO,Broadcom,AI semis,387.857
 2026-07-31,CEG,Constellation,AI power,261.9469
 2026-07-31,CORZ,Core Scientific,AI cloud & data-center,20.72
 2026-07-31,CRWV,CoreWeave,AI cloud & data-center,71.77
@@ -3699,7 +3510,6 @@ Date,ticker,name,group,close
 2026-08-03,AMD,AMD,AI semis,484.64
 2026-08-03,AMZN,Amazon,Big Tech,284.02
 2026-08-03,APLD,Applied Digital,AI cloud & data-center,29.49
-2026-08-03,AVGO,Broadcom,AI semis,390.7962
 2026-08-03,CEG,Constellation,AI power,272.8734
 2026-08-03,CORZ,Core Scientific,AI cloud & data-center,22.83
 2026-08-03,CRWV,CoreWeave,AI cloud & data-center,85.76
@@ -3710,7 +3520,7 @@ Date,ticker,name,group,close
 2026-08-03,META,Meta,Big Tech,589.324
 2026-08-03,MRVL,Marvell,AI semis,193.7377
 2026-08-03,MSFT,Microsoft,Big Tech,485.7953
-2026-08-03,MU,Micron,AI semis,829.2059
+2026-08-03,MU,Micron,AI semis,829.2058
 2026-08-03,NBIS,Nebius,AI cloud & data-center,212.58
 2026-08-03,NVDA,Nvidia,AI semis,206.0797
 2026-08-03,SPY,S&P 500 (SPY),S&P 500,753.3371
@@ -3721,7 +3531,6 @@ Date,ticker,name,group,close
 2026-08-04,AMD,AMD,AI semis,518.58
 2026-08-04,AMZN,Amazon,Big Tech,277.42
 2026-08-04,APLD,Applied Digital,AI cloud & data-center,31.27
-2026-08-04,AVGO,Broadcom,AI semis,416.6314
 2026-08-04,CEG,Constellation,AI power,266.4332
 2026-08-04,CORZ,Core Scientific,AI cloud & data-center,22.81
 2026-08-04,CRWV,CoreWeave,AI cloud & data-center,91.9
@@ -3743,7 +3552,6 @@ Date,ticker,name,group,close
 2026-08-05,AMD,AMD,AI semis,482.05
 2026-08-05,AMZN,Amazon,Big Tech,272.65
 2026-08-05,APLD,Applied Digital,AI cloud & data-center,29.87
-2026-08-05,AVGO,Broadcom,AI semis,416.751
 2026-08-05,CEG,Constellation,AI power,264.3097
 2026-08-05,CORZ,Core Scientific,AI cloud & data-center,21.77
 2026-08-05,CRWV,CoreWeave,AI cloud & data-center,89.89
@@ -3754,7 +3562,7 @@ Date,ticker,name,group,close
 2026-08-05,META,Meta,Big Tech,587.8564
 2026-08-05,MRVL,Marvell,AI semis,210.9739
 2026-08-05,MSFT,Microsoft,Big Tech,485.606
-2026-08-05,MU,Micron,AI semis,892.8733
+2026-08-05,MU,Micron,AI semis,892.8732
 2026-08-05,NBIS,Nebius,AI cloud & data-center,218.99
 2026-08-05,NVDA,Nvidia,AI semis,218.6255
 2026-08-05,SPY,S&P 500 (SPY),S&P 500,765.3878
@@ -3765,7 +3573,6 @@ Date,ticker,name,group,close
 2026-08-06,AMD,AMD,AI semis,489.28
 2026-08-06,AMZN,Amazon,Big Tech,272.26
 2026-08-06,APLD,Applied Digital,AI cloud & data-center,28.86
-2026-08-06,AVGO,Broadcom,AI semis,419.0326
 2026-08-06,CEG,Constellation,AI power,260.302
 2026-08-06,CORZ,Core Scientific,AI cloud & data-center,21.05
 2026-08-06,CRWV,CoreWeave,AI cloud & data-center,85.33
@@ -3776,18 +3583,17 @@ Date,ticker,name,group,close
 2026-08-06,META,Meta,Big Tech,588.9846
 2026-08-06,MRVL,Marvell,AI semis,210.494
 2026-08-06,MSFT,Microsoft,Big Tech,497.9588
-2026-08-06,MU,Micron,AI semis,881.1574
+2026-08-06,MU,Micron,AI semis,881.1573
 2026-08-06,NBIS,Nebius,AI cloud & data-center,189.88
 2026-08-06,NVDA,Nvidia,AI semis,218.3962
-2026-08-06,SPY,S&P 500 (SPY),S&P 500,764.1648
-2026-08-06,TSM,TSMC,AI semis,415.7863
+2026-08-06,SPY,S&P 500 (SPY),S&P 500,764.1649
+2026-08-06,TSM,TSMC,AI semis,415.7862
 2026-08-06,VRT,Vertiv,AI power,274.955
 2026-08-06,VST,Vistra,AI power,140.9299
 2026-08-07,AAPL,Apple,Big Tech,312.8223
 2026-08-07,AMD,AMD,AI semis,483.36
 2026-08-07,AMZN,Amazon,Big Tech,274.48
 2026-08-07,APLD,Applied Digital,AI cloud & data-center,29.22
-2026-08-07,AVGO,Broadcom,AI semis,426.1963
 2026-08-07,CEG,Constellation,AI power,269.0651
 2026-08-07,CORZ,Core Scientific,AI cloud & data-center,21.01
 2026-08-07,CRWV,CoreWeave,AI cloud & data-center,90.67
@@ -3798,7 +3604,7 @@ Date,ticker,name,group,close
 2026-08-07,META,Meta,Big Tech,591.1812
 2026-08-07,MRVL,Marvell,AI semis,218.6722
 2026-08-07,MSFT,Microsoft,Big Tech,498.0883
-2026-08-07,MU,Micron,AI semis,877.2588
+2026-08-07,MU,Micron,AI semis,877.2589
 2026-08-07,NBIS,Nebius,AI cloud & data-center,187.97
 2026-08-07,NVDA,Nvidia,AI semis,223.3527
 2026-08-07,SPY,S&P 500 (SPY),S&P 500,768.838
@@ -3809,7 +3615,6 @@ Date,ticker,name,group,close
 2026-08-10,AMD,AMD,AI semis,469.56
 2026-08-10,AMZN,Amazon,Big Tech,278.09
 2026-08-10,APLD,Applied Digital,AI cloud & data-center,29.06
-2026-08-10,AVGO,Broadcom,AI semis,420.8559
 2026-08-10,CEG,Constellation,AI power,269.6035
 2026-08-10,CORZ,Core Scientific,AI cloud & data-center,19.44
 2026-08-10,CRWV,CoreWeave,AI cloud & data-center,88.19
@@ -3820,7 +3625,7 @@ Date,ticker,name,group,close
 2026-08-10,META,Meta,Big Tech,593.9968
 2026-08-10,MRVL,Marvell,AI semis,208.5144
 2026-08-10,MSFT,Microsoft,Big Tech,504.1353
-2026-08-10,MU,Micron,AI semis,860.6947
+2026-08-10,MU,Micron,AI semis,860.6946
 2026-08-10,NBIS,Nebius,AI cloud & data-center,184.11
 2026-08-10,NVDA,Nvidia,AI semis,216.9601
 2026-08-10,SPY,S&P 500 (SPY),S&P 500,768.6093
@@ -3831,7 +3636,6 @@ Date,ticker,name,group,close
 2026-08-11,AMD,AMD,AI semis,474.32
 2026-08-11,AMZN,Amazon,Big Tech,272.27
 2026-08-11,APLD,Applied Digital,AI cloud & data-center,29.69
-2026-08-11,AVGO,Broadcom,AI semis,414.559
 2026-08-11,CEG,Constellation,AI power,277.5092
 2026-08-11,CORZ,Core Scientific,AI cloud & data-center,19.76
 2026-08-11,CRWV,CoreWeave,AI cloud & data-center,90.32
@@ -3853,7 +3657,6 @@ Date,ticker,name,group,close
 2026-08-12,AMD,AMD,AI semis,482.93
 2026-08-12,AMZN,Amazon,Big Tech,267.28
 2026-08-12,APLD,Applied Digital,AI cloud & data-center,31.15
-2026-08-12,AVGO,Broadcom,AI semis,414.5291
 2026-08-12,CEG,Constellation,AI power,277.8282
 2026-08-12,CORZ,Core Scientific,AI cloud & data-center,20.87
 2026-08-12,CRWV,CoreWeave,AI cloud & data-center,107.73
@@ -3864,7 +3667,7 @@ Date,ticker,name,group,close
 2026-08-12,META,Meta,Big Tech,577.9517
 2026-08-12,MRVL,Marvell,AI semis,217.0326
 2026-08-12,MSFT,Microsoft,Big Tech,490.5571
-2026-08-12,MU,Micron,AI semis,910.9668
+2026-08-12,MU,Micron,AI semis,910.9669
 2026-08-12,NBIS,Nebius,AI cloud & data-center,259.2
 2026-08-12,NVDA,Nvidia,AI semis,223.4823
 2026-08-12,SPY,S&P 500 (SPY),S&P 500,768.0723
@@ -3875,7 +3678,6 @@ Date,ticker,name,group,close
 2026-08-13,AMD,AMD,AI semis,483.01
 2026-08-13,AMZN,Amazon,Big Tech,265.13
 2026-08-13,APLD,Applied Digital,AI cloud & data-center,30.62
-2026-08-13,AVGO,Broadcom,AI semis,416.2927
 2026-08-13,CEG,Constellation,AI power,277.7884
 2026-08-13,CORZ,Core Scientific,AI cloud & data-center,19.78
 2026-08-13,CRWV,CoreWeave,AI cloud & data-center,106.29
@@ -3889,7 +3691,7 @@ Date,ticker,name,group,close
 2026-08-13,MU,Micron,AI semis,949.4932
 2026-08-13,NBIS,Nebius,AI cloud & data-center,255.04
 2026-08-13,NVDA,Nvidia,AI semis,224.6891
-2026-08-13,SPY,S&P 500 (SPY),S&P 500,773.4315
+2026-08-13,SPY,S&P 500 (SPY),S&P 500,773.4316
 2026-08-13,TSM,TSMC,AI semis,428.0053
 2026-08-13,VRT,Vertiv,AI power,286.8456
 2026-08-13,VST,Vistra,AI power,145.9339
@@ -3897,7 +3699,6 @@ Date,ticker,name,group,close
 2026-08-14,AMD,AMD,AI semis,514.39
 2026-08-14,AMZN,Amazon,Big Tech,262.65
 2026-08-14,APLD,Applied Digital,AI cloud & data-center,31.2
-2026-08-14,AVGO,Broadcom,AI semis,391.5534
 2026-08-14,CEG,Constellation,AI power,281.6366
 2026-08-14,CORZ,Core Scientific,AI cloud & data-center,20.18
 2026-08-14,CRWV,CoreWeave,AI cloud & data-center,105.26
@@ -3911,7 +3712,7 @@ Date,ticker,name,group,close
 2026-08-14,MU,Micron,AI semis,971.3154
 2026-08-14,NBIS,Nebius,AI cloud & data-center,277.68
 2026-08-14,NVDA,Nvidia,AI semis,224.5494
-2026-08-14,SPY,S&P 500 (SPY),S&P 500,771.9003
+2026-08-14,SPY,S&P 500 (SPY),S&P 500,771.9004
 2026-08-14,TSM,TSMC,AI semis,423.8892
 2026-08-14,VRT,Vertiv,AI power,293.6103
 2026-08-14,VST,Vistra,AI power,147.6584
@@ -3919,7 +3720,6 @@ Date,ticker,name,group,close
 2026-08-17,AMD,AMD,AI semis,506.0
 2026-08-17,AMZN,Amazon,Big Tech,261.31
 2026-08-17,APLD,Applied Digital,AI cloud & data-center,31.18
-2026-08-17,AVGO,Broadcom,AI semis,390.9955
 2026-08-17,CEG,Constellation,AI power,277.3497
 2026-08-17,CORZ,Core Scientific,AI cloud & data-center,20.13
 2026-08-17,CRWV,CoreWeave,AI cloud & data-center,106.0
@@ -3927,7 +3727,7 @@ Date,ticker,name,group,close
 2026-08-17,GEV,GE Vernova,AI power,1078.3691
 2026-08-17,GOOGL,Alphabet,Big Tech,343.514
 2026-08-17,IREN,IREN,AI cloud & data-center,44.9
-2026-08-17,META,Meta,Big Tech,568.087
+2026-08-17,META,Meta,Big Tech,568.0871
 2026-08-17,MRVL,Marvell,AI semis,234.2788
 2026-08-17,MSFT,Microsoft,Big Tech,478.5231
 2026-08-17,MU,Micron,AI semis,1011.3912
@@ -3941,7 +3741,6 @@ Date,ticker,name,group,close
 2026-08-18,AMD,AMD,AI semis,484.39
 2026-08-18,AMZN,Amazon,Big Tech,259.45
 2026-08-18,APLD,Applied Digital,AI cloud & data-center,28.51
-2026-08-18,AVGO,Broadcom,AI semis,378.6109
 2026-08-18,CEG,Constellation,AI power,266.4234
 2026-08-18,CORZ,Core Scientific,AI cloud & data-center,18.85
 2026-08-18,CRWV,CoreWeave,AI cloud & data-center,93.17
@@ -3949,10 +3748,10 @@ Date,ticker,name,group,close
 2026-08-18,GEV,GE Vernova,AI power,1003.9427
 2026-08-18,GOOGL,Alphabet,Big Tech,343.7137
 2026-08-18,IREN,IREN,AI cloud & data-center,42.0
-2026-08-18,META,Meta,Big Tech,542.8264
+2026-08-18,META,Meta,Big Tech,542.8263
 2026-08-18,MRVL,Marvell,AI semis,215.9528
 2026-08-18,MSFT,Microsoft,Big Tech,479.7982
-2026-08-18,MU,Micron,AI semis,940.4264
+2026-08-18,MU,Micron,AI semis,940.4265
 2026-08-18,NBIS,Nebius,AI cloud & data-center,248.43
 2026-08-18,NVDA,Nvidia,AI semis,219.1441
 2026-08-18,SPY,S&P 500 (SPY),S&P 500,763.0612
@@ -3963,7 +3762,6 @@ Date,ticker,name,group,close
 2026-08-19,AMD,AMD,AI semis,466.42
 2026-08-19,AMZN,Amazon,Big Tech,265.84
 2026-08-19,APLD,Applied Digital,AI cloud & data-center,28.23
-2026-08-19,AVGO,Broadcom,AI semis,361.155
 2026-08-19,CEG,Constellation,AI power,273.7522
 2026-08-19,CORZ,Core Scientific,AI cloud & data-center,18.72
 2026-08-19,CRWV,CoreWeave,AI cloud & data-center,90.87
@@ -3977,7 +3775,7 @@ Date,ticker,name,group,close
 2026-08-19,MU,Micron,AI semis,936.7776
 2026-08-19,NBIS,Nebius,AI cloud & data-center,223.9
 2026-08-19,NVDA,Nvidia,AI semis,216.97
-2026-08-19,SPY,S&P 500 (SPY),S&P 500,764.662
+2026-08-19,SPY,S&P 500 (SPY),S&P 500,764.6619
 2026-08-19,TSM,TSMC,AI semis,409.7115
 2026-08-19,VRT,Vertiv,AI power,260.796
 2026-08-19,VST,Vistra,AI power,142.2457
@@ -3985,7 +3783,6 @@ Date,ticker,name,group,close
 2026-08-20,AMD,AMD,AI semis,469.46
 2026-08-20,AMZN,Amazon,Big Tech,260.11
 2026-08-20,APLD,Applied Digital,AI cloud & data-center,28.65
-2026-08-20,AVGO,Broadcom,AI semis,362.6993
 2026-08-20,CEG,Constellation,AI power,272.5041
 2026-08-20,CORZ,Core Scientific,AI cloud & data-center,18.39
 2026-08-20,CRWV,CoreWeave,AI cloud & data-center,89.76
@@ -3996,7 +3793,7 @@ Date,ticker,name,group,close
 2026-08-20,META,Meta,Big Tech,544.983
 2026-08-20,MRVL,Marvell,AI semis,250.9552
 2026-08-20,MSFT,Microsoft,Big Tech,480.2223
-2026-08-20,MU,Micron,AI semis,973.9846
+2026-08-20,MU,Micron,AI semis,973.9845
 2026-08-20,NBIS,Nebius,AI cloud & data-center,220.11
 2026-08-20,NVDA,Nvidia,AI semis,216.262
 2026-08-20,SPY,S&P 500 (SPY),S&P 500,758.2389
@@ -4007,7 +3804,6 @@ Date,ticker,name,group,close
 2026-08-21,AMD,AMD,AI semis,473.25
 2026-08-21,AMZN,Amazon,Big Tech,258.63
 2026-08-21,APLD,Applied Digital,AI cloud & data-center,27.21
-2026-08-21,AVGO,Broadcom,AI semis,367.1031
 2026-08-21,CEG,Constellation,AI power,272.4642
 2026-08-21,CORZ,Core Scientific,AI cloud & data-center,17.81
 2026-08-21,CRWV,CoreWeave,AI cloud & data-center,87.85
@@ -4029,7 +3825,6 @@ Date,ticker,name,group,close
 2026-08-24,AMD,AMD,AI semis,456.75
 2026-08-24,AMZN,Amazon,Big Tech,262.07
 2026-08-24,APLD,Applied Digital,AI cloud & data-center,26.89
-2026-08-24,AVGO,Broadcom,AI semis,357.4485
 2026-08-24,CEG,Constellation,AI power,273.0133
 2026-08-24,CORZ,Core Scientific,AI cloud & data-center,17.27
 2026-08-24,CRWV,CoreWeave,AI cloud & data-center,86.25
@@ -4037,10 +3832,10 @@ Date,ticker,name,group,close
 2026-08-24,GEV,GE Vernova,AI power,941.5491
 2026-08-24,GOOGL,Alphabet,Big Tech,347.5683
 2026-08-24,IREN,IREN,AI cloud & data-center,39.81
-2026-08-24,META,Meta,Big Tech,558.1526
+2026-08-24,META,Meta,Big Tech,558.1525
 2026-08-24,MRVL,Marvell,AI semis,229.2399
 2026-08-24,MSFT,Microsoft,Big Tech,486.3705
-2026-08-24,MU,Micron,AI semis,910.1071
+2026-08-24,MU,Micron,AI semis,910.1072
 2026-08-24,NBIS,Nebius,AI cloud & data-center,210.91
 2026-08-24,NVDA,Nvidia,AI semis,207.9147
 2026-08-24,SPY,S&P 500 (SPY),S&P 500,759.1039
@@ -4051,7 +3846,6 @@ Date,ticker,name,group,close
 2026-08-25,AMD,AMD,AI semis,479.18
 2026-08-25,AMZN,Amazon,Big Tech,261.06
 2026-08-25,APLD,Applied Digital,AI cloud & data-center,28.85
-2026-08-25,AVGO,Broadcom,AI semis,355.4359
 2026-08-25,CEG,Constellation,AI power,277.9957
 2026-08-25,CORZ,Core Scientific,AI cloud & data-center,18.03
 2026-08-25,CRWV,CoreWeave,AI cloud & data-center,88.04
@@ -4062,7 +3856,7 @@ Date,ticker,name,group,close
 2026-08-25,META,Meta,Big Tech,569.1654
 2026-08-25,MRVL,Marvell,AI semis,240.3275
 2026-08-25,MSFT,Microsoft,Big Tech,490.762
-2026-08-25,MU,Micron,AI semis,932.6391
+2026-08-25,MU,Micron,AI semis,932.6392
 2026-08-25,NBIS,Nebius,AI cloud & data-center,221.97
 2026-08-25,NVDA,Nvidia,AI semis,212.4723
 2026-08-25,SPY,S&P 500 (SPY),S&P 500,761.53
@@ -4073,7 +3867,6 @@ Date,ticker,name,group,close
 2026-08-26,AMD,AMD,AI semis,480.93
 2026-08-26,AMZN,Amazon,Big Tech,260.28
 2026-08-26,APLD,Applied Digital,AI cloud & data-center,26.87
-2026-08-26,AVGO,Broadcom,AI semis,354.2902
 2026-08-26,CEG,Constellation,AI power,279.094
 2026-08-26,CORZ,Core Scientific,AI cloud & data-center,17.42
 2026-08-26,CRWV,CoreWeave,AI cloud & data-center,88.01
@@ -4081,7 +3874,7 @@ Date,ticker,name,group,close
 2026-08-26,GEV,GE Vernova,AI power,952.5327
 2026-08-26,GOOGL,Alphabet,Big Tech,341.5168
 2026-08-26,IREN,IREN,AI cloud & data-center,39.58
-2026-08-26,META,Meta,Big Tech,575.2459
+2026-08-26,META,Meta,Big Tech,575.246
 2026-08-26,MRVL,Marvell,AI semis,245.0565
 2026-08-26,MSFT,Microsoft,Big Tech,495.413
 2026-08-26,MU,Micron,AI semis,938.0673
@@ -4095,7 +3888,6 @@ Date,ticker,name,group,close
 2026-08-27,AMD,AMD,AI semis,476.67
 2026-08-27,AMZN,Amazon,Big Tech,256.26
 2026-08-27,APLD,Applied Digital,AI cloud & data-center,27.44
-2026-08-27,AVGO,Broadcom,AI semis,370.1819
 2026-08-27,CEG,Constellation,AI power,281.9796
 2026-08-27,CORZ,Core Scientific,AI cloud & data-center,17.62
 2026-08-27,CRWV,CoreWeave,AI cloud & data-center,86.8
@@ -4109,7 +3901,7 @@ Date,ticker,name,group,close
 2026-08-27,MU,Micron,AI semis,935.0583
 2026-08-27,NBIS,Nebius,AI cloud & data-center,218.48
 2026-08-27,NVDA,Nvidia,AI semis,227.3618
-2026-08-27,SPY,S&P 500 (SPY),S&P 500,766.6902
+2026-08-27,SPY,S&P 500 (SPY),S&P 500,766.6903
 2026-08-27,TSM,TSMC,AI semis,424.8337
 2026-08-27,VRT,Vertiv,AI power,269.0695
 2026-08-27,VST,Vistra,AI power,139.3649
@@ -4117,7 +3909,6 @@ Date,ticker,name,group,close
 2026-08-28,AMD,AMD,AI semis,465.58
 2026-08-28,AMZN,Amazon,Big Tech,266.43
 2026-08-28,APLD,Applied Digital,AI cloud & data-center,25.34
-2026-08-28,AVGO,Broadcom,AI semis,367.4419
 2026-08-28,CEG,Constellation,AI power,276.3282
 2026-08-28,CORZ,Core Scientific,AI cloud & data-center,16.51
 2026-08-28,CRWV,CoreWeave,AI cloud & data-center,84.23
@@ -4139,7 +3930,6 @@ Date,ticker,name,group,close
 2026-08-31,AMD,AMD,AI semis,470.72
 2026-08-31,AMZN,Amazon,Big Tech,259.77
 2026-08-31,APLD,Applied Digital,AI cloud & data-center,25.41
-2026-08-31,AVGO,Broadcom,AI semis,368.9862
 2026-08-31,CEG,Constellation,AI power,274.3513
 2026-08-31,CORZ,Core Scientific,AI cloud & data-center,16.3
 2026-08-31,CRWV,CoreWeave,AI cloud & data-center,84.89
@@ -4161,7 +3951,6 @@ Date,ticker,name,group,close
 2026-09-01,AMD,AMD,AI semis,459.61
 2026-09-01,AMZN,Amazon,Big Tech,254.92
 2026-09-01,APLD,Applied Digital,AI cloud & data-center,24.29
-2026-09-01,AVGO,Broadcom,AI semis,368.3286
 2026-09-01,CEG,Constellation,AI power,279.8828
 2026-09-01,CORZ,Core Scientific,AI cloud & data-center,16.07
 2026-09-01,CRWV,CoreWeave,AI cloud & data-center,81.85
@@ -4172,7 +3961,7 @@ Date,ticker,name,group,close
 2026-09-01,META,Meta,Big Tech,577.6422
 2026-09-01,MRVL,Marvell,AI semis,210.344
 2026-09-01,MSFT,Microsoft,Big Tech,500.054
-2026-09-01,MU,Micron,AI semis,933.109
+2026-09-01,MU,Micron,AI semis,933.1089
 2026-09-01,NBIS,Nebius,AI cloud & data-center,199.54
 2026-09-01,NVDA,Nvidia,AI semis,216.8504
 2026-09-01,SPY,S&P 500 (SPY),S&P 500,757.4236
@@ -4183,7 +3972,6 @@ Date,ticker,name,group,close
 2026-09-02,AMD,AMD,AI semis,457.06
 2026-09-02,AMZN,Amazon,Big Tech,254.98
 2026-09-02,APLD,Applied Digital,AI cloud & data-center,24.91
-2026-09-02,AVGO,Broadcom,AI semis,365.8976
 2026-09-02,CEG,Constellation,AI power,289.598
 2026-09-02,CORZ,Core Scientific,AI cloud & data-center,16.81
 2026-09-02,CRWV,CoreWeave,AI cloud & data-center,80.93
@@ -4205,7 +3993,6 @@ Date,ticker,name,group,close
 2026-09-03,AMD,AMD,AI semis,456.16
 2026-09-03,AMZN,Amazon,Big Tech,258.9
 2026-09-03,APLD,Applied Digital,AI cloud & data-center,25.91
-2026-09-03,AVGO,Broadcom,AI semis,355.8544
 2026-09-03,CEG,Constellation,AI power,284.6156
 2026-09-03,CORZ,Core Scientific,AI cloud & data-center,17.9
 2026-09-03,CRWV,CoreWeave,AI cloud & data-center,84.56
@@ -4227,7 +4014,6 @@ Date,ticker,name,group,close
 2026-09-04,AMD,AMD,AI semis,477.57
 2026-09-04,AMZN,Amazon,Big Tech,258.51
 2026-09-04,APLD,Applied Digital,AI cloud & data-center,26.37
-2026-09-04,AVGO,Broadcom,AI semis,356.5917
 2026-09-04,CEG,Constellation,AI power,298.5044
 2026-09-04,CORZ,Core Scientific,AI cloud & data-center,17.89
 2026-09-04,CRWV,CoreWeave,AI cloud & data-center,89.36
@@ -4238,7 +4024,7 @@ Date,ticker,name,group,close
 2026-09-04,META,Meta,Big Tech,615.8129
 2026-09-04,MRVL,Marvell,AI semis,223.5012
 2026-09-04,MSFT,Microsoft,Big Tech,498.7366
-2026-09-04,MU,Micron,AI semis,1016.2296
+2026-09-04,MU,Micron,AI semis,1016.2295
 2026-09-04,NBIS,Nebius,AI cloud & data-center,226.39
 2026-09-04,NVDA,Nvidia,AI semis,229.7353
 2026-09-04,SPY,S&P 500 (SPY),S&P 500,765.7855
@@ -4249,7 +4035,6 @@ Date,ticker,name,group,close
 2026-09-08,AMD,AMD,AI semis,505.74
 2026-09-08,AMZN,Amazon,Big Tech,256.97
 2026-09-08,APLD,Applied Digital,AI cloud & data-center,28.31
-2026-09-08,AVGO,Broadcom,AI semis,367.2127
 2026-09-08,CEG,Constellation,AI power,298.5943
 2026-09-08,CORZ,Core Scientific,AI cloud & data-center,18.73
 2026-09-08,CRWV,CoreWeave,AI cloud & data-center,99.83
@@ -4266,12 +4051,11 @@ Date,ticker,name,group,close
 2026-09-08,SPY,S&P 500 (SPY),S&P 500,761.5797
 2026-09-08,TSM,TSMC,AI semis,436.4662
 2026-09-08,VRT,Vertiv,AI power,290.6027
-2026-09-08,VST,Vistra,AI power,151.2369
+2026-09-08,VST,Vistra,AI power,151.237
 2026-09-09,AAPL,Apple,Big Tech,315.1006
 2026-09-09,AMD,AMD,AI semis,521.1
 2026-09-09,AMZN,Amazon,Big Tech,252.4
 2026-09-09,APLD,Applied Digital,AI cloud & data-center,27.14
-2026-09-09,AVGO,Broadcom,AI semis,363.048
 2026-09-09,CEG,Constellation,AI power,293.4571
 2026-09-09,CORZ,Core Scientific,AI cloud & data-center,18.09
 2026-09-09,CRWV,CoreWeave,AI cloud & data-center,94.94
@@ -4285,7 +4069,7 @@ Date,ticker,name,group,close
 2026-09-09,MU,Micron,AI semis,1027.4055
 2026-09-09,NBIS,Nebius,AI cloud & data-center,240.35
 2026-09-09,NVDA,Nvidia,AI semis,223.0635
-2026-09-09,SPY,S&P 500 (SPY),S&P 500,758.04
+2026-09-09,SPY,S&P 500 (SPY),S&P 500,758.0401
 2026-09-09,TSM,TSMC,AI semis,432.8472
 2026-09-09,VRT,Vertiv,AI power,262.6845
 2026-09-09,VST,Vistra,AI power,150.6189
@@ -4293,7 +4077,6 @@ Date,ticker,name,group,close
 2026-09-10,AMD,AMD,AI semis,503.6
 2026-09-10,AMZN,Amazon,Big Tech,251.89
 2026-09-10,APLD,Applied Digital,AI cloud & data-center,25.78
-2026-09-10,AVGO,Broadcom,AI semis,359.511
 2026-09-10,CEG,Constellation,AI power,285.5342
 2026-09-10,CORZ,Core Scientific,AI cloud & data-center,17.37
 2026-09-10,CRWV,CoreWeave,AI cloud & data-center,89.12
@@ -4315,7 +4098,6 @@ Date,ticker,name,group,close
 2026-09-11,AMD,AMD,AI semis,516.13
 2026-09-11,AMZN,Amazon,Big Tech,256.78
 2026-09-11,APLD,Applied Digital,AI cloud & data-center,26.42
-2026-09-11,AVGO,Broadcom,AI semis,360.6667
 2026-09-11,CEG,Constellation,AI power,284.3161
 2026-09-11,CORZ,Core Scientific,AI cloud & data-center,17.94
 2026-09-11,CRWV,CoreWeave,AI cloud & data-center,88.99
@@ -4323,7 +4105,7 @@ Date,ticker,name,group,close
 2026-09-11,GEV,GE Vernova,AI power,956.7103
 2026-09-11,GOOGL,Alphabet,Big Tech,338.2391
 2026-09-11,IREN,IREN,AI cloud & data-center,43.83
-2026-09-11,META,Meta,Big Tech,647.0245
+2026-09-11,META,Meta,Big Tech,647.0244
 2026-09-11,MRVL,Marvell,AI semis,236.0484
 2026-09-11,MSFT,Microsoft,Big Tech,494.6744
 2026-09-11,MU,Micron,AI semis,974.9142
@@ -4337,7 +4119,6 @@ Date,ticker,name,group,close
 2026-09-14,AMD,AMD,AI semis,493.41
 2026-09-14,AMZN,Amazon,Big Tech,253.54
 2026-09-14,APLD,Applied Digital,AI cloud & data-center,24.58
-2026-09-14,AVGO,Broadcom,AI semis,343.4599
 2026-09-14,CEG,Constellation,AI power,264.1668
 2026-09-14,CORZ,Core Scientific,AI cloud & data-center,16.96
 2026-09-14,CRWV,CoreWeave,AI cloud & data-center,82.98
@@ -4348,18 +4129,17 @@ Date,ticker,name,group,close
 2026-09-14,META,Meta,Big Tech,664.5671
 2026-09-14,MRVL,Marvell,AI semis,218.7722
 2026-09-14,MSFT,Microsoft,Big Tech,504.4355
-2026-09-14,MU,Micron,AI semis,923.7023
+2026-09-14,MU,Micron,AI semis,923.7024
 2026-09-14,NBIS,Nebius,AI cloud & data-center,212.19
 2026-09-14,NVDA,Nvidia,AI semis,210.6234
 2026-09-14,SPY,S&P 500 (SPY),S&P 500,756.5287
-2026-09-14,TSM,TSMC,AI semis,415.5973
+2026-09-14,TSM,TSMC,AI semis,415.5974
 2026-09-14,VRT,Vertiv,AI power,237.2626
 2026-09-14,VST,Vistra,AI power,140.2819
 2026-09-15,AAPL,Apple,Big Tech,331.0884
 2026-09-15,AMD,AMD,AI semis,504.2
 2026-09-15,AMZN,Amazon,Big Tech,248.42
 2026-09-15,APLD,Applied Digital,AI cloud & data-center,23.42
-2026-09-15,AVGO,Broadcom,AI semis,338.0298
 2026-09-15,CEG,Constellation,AI power,259.494
 2026-09-15,CORZ,Core Scientific,AI cloud & data-center,16.04
 2026-09-15,CRWV,CoreWeave,AI cloud & data-center,80.92
@@ -4367,7 +4147,7 @@ Date,ticker,name,group,close
 2026-09-15,GEV,GE Vernova,AI power,882.2938
 2026-09-15,GOOGL,Alphabet,Big Tech,344.7141
 2026-09-15,IREN,IREN,AI cloud & data-center,41.58
-2026-09-15,META,Meta,Big Tech,669.2
+2026-09-15,META,Meta,Big Tech,669.1999
 2026-09-15,MRVL,Marvell,AI semis,221.6516
 2026-09-15,MSFT,Microsoft,Big Tech,496.1615
 2026-09-15,MU,Micron,AI semis,927.2711
@@ -4381,7 +4161,6 @@ Date,ticker,name,group,close
 2026-09-16,AMD,AMD,AI semis,512.5
 2026-09-16,AMZN,Amazon,Big Tech,245.96
 2026-09-16,APLD,Applied Digital,AI cloud & data-center,24.39
-2026-09-16,AVGO,Broadcom,AI semis,338.269
 2026-09-16,CEG,Constellation,AI power,259.1345
 2026-09-16,CORZ,Core Scientific,AI cloud & data-center,16.88
 2026-09-16,CRWV,CoreWeave,AI cloud & data-center,83.35
@@ -4389,7 +4168,7 @@ Date,ticker,name,group,close
 2026-09-16,GEV,GE Vernova,AI power,924.5491
 2026-09-16,GOOGL,Alphabet,Big Tech,342.6057
 2026-09-16,IREN,IREN,AI cloud & data-center,42.62
-2026-09-16,META,Meta,Big Tech,672.2651
+2026-09-16,META,Meta,Big Tech,672.2652
 2026-09-16,MRVL,Marvell,AI semis,229.6598
 2026-09-16,MSFT,Microsoft,Big Tech,489.3547
 2026-09-16,MU,Micron,AI semis,926.2214
@@ -4403,7 +4182,6 @@ Date,ticker,name,group,close
 2026-09-17,AMD,AMD,AI semis,545.09
 2026-09-17,AMZN,Amazon,Big Tech,251.19
 2026-09-17,APLD,Applied Digital,AI cloud & data-center,26.38
-2026-09-17,AVGO,Broadcom,AI semis,346.0305
 2026-09-17,CEG,Constellation,AI power,262.3995
 2026-09-17,CORZ,Core Scientific,AI cloud & data-center,17.14
 2026-09-17,CRWV,CoreWeave,AI cloud & data-center,79.88
@@ -4414,7 +4192,7 @@ Date,ticker,name,group,close
 2026-09-17,META,Meta,Big Tech,681.2512
 2026-09-17,MRVL,Marvell,AI semis,240.7074
 2026-09-17,MSFT,Microsoft,Big Tech,496.7903
-2026-09-17,MU,Micron,AI semis,977.1533
+2026-09-17,MU,Micron,AI semis,977.1534
 2026-09-17,NBIS,Nebius,AI cloud & data-center,217.99
 2026-09-17,NVDA,Nvidia,AI semis,218.99
 2026-09-17,SPY,S&P 500 (SPY),S&P 500,758.2389
@@ -4425,7 +4203,6 @@ Date,ticker,name,group,close
 2026-09-18,AMD,AMD,AI semis,559.82
 2026-09-18,AMZN,Amazon,Big Tech,253.71
 2026-09-18,APLD,Applied Digital,AI cloud & data-center,28.12
-2026-09-18,AVGO,Broadcom,AI semis,356.3028
 2026-09-18,CEG,Constellation,AI power,254.3219
 2026-09-18,CORZ,Core Scientific,AI cloud & data-center,17.99
 2026-09-18,CRWV,CoreWeave,AI cloud & data-center,81.36
@@ -4447,7 +4224,6 @@ Date,ticker,name,group,close
 2026-09-21,AMD,AMD,AI semis,615.52
 2026-09-21,AMZN,Amazon,Big Tech,258.45
 2026-09-21,APLD,Applied Digital,AI cloud & data-center,28.19
-2026-09-21,AVGO,Broadcom,AI semis,361.9923
 2026-09-21,CEG,Constellation,AI power,261.7105
 2026-09-21,CORZ,Core Scientific,AI cloud & data-center,18.36
 2026-09-21,CRWV,CoreWeave,AI cloud & data-center,85.43
@@ -4458,7 +4234,7 @@ Date,ticker,name,group,close
 2026-09-21,META,Meta,Big Tech,740.6838
 2026-09-21,MRVL,Marvell,AI semis,257.3238
 2026-09-21,MSFT,Microsoft,Big Tech,500.6429
-2026-09-21,MU,Micron,AI semis,1043.5898
+2026-09-21,MU,Micron,AI semis,1043.5897
 2026-09-21,NBIS,Nebius,AI cloud & data-center,232.8
 2026-09-21,NVDA,Nvidia,AI semis,227.0172
 2026-09-21,SPY,S&P 500 (SPY),S&P 500,770.9863
@@ -4469,7 +4245,6 @@ Date,ticker,name,group,close
 2026-09-22,AMD,AMD,AI semis,623.77
 2026-09-22,AMZN,Amazon,Big Tech,254.98
 2026-09-22,APLD,Applied Digital,AI cloud & data-center,28.54
-2026-09-22,AVGO,Broadcom,AI semis,363.8688
 2026-09-22,CEG,Constellation,AI power,263.0585
 2026-09-22,CORZ,Core Scientific,AI cloud & data-center,18.79
 2026-09-22,CRWV,CoreWeave,AI cloud & data-center,86.76
@@ -4480,7 +4255,7 @@ Date,ticker,name,group,close
 2026-09-22,META,Meta,Big Tech,736.0374
 2026-09-22,MRVL,Marvell,AI semis,262.3027
 2026-09-22,MSFT,Microsoft,Big Tech,497.0398
-2026-09-22,MU,Micron,AI semis,1095.7712
+2026-09-22,MU,Micron,AI semis,1095.7714
 2026-09-22,NBIS,Nebius,AI cloud & data-center,236.12
 2026-09-22,NVDA,Nvidia,AI semis,228.5048
 2026-09-22,SPY,S&P 500 (SPY),S&P 500,770.8668
@@ -4491,7 +4266,6 @@ Date,ticker,name,group,close
 2026-09-23,AMD,AMD,AI semis,614.61
 2026-09-23,AMZN,Amazon,Big Tech,249.27
 2026-09-23,APLD,Applied Digital,AI cloud & data-center,27.23
-2026-09-23,AVGO,Broadcom,AI semis,354.3364
 2026-09-23,CEG,Constellation,AI power,263.4779
 2026-09-23,CORZ,Core Scientific,AI cloud & data-center,18.1
 2026-09-23,CRWV,CoreWeave,AI cloud & data-center,86.9
@@ -4502,7 +4276,7 @@ Date,ticker,name,group,close
 2026-09-23,META,Meta,Big Tech,743.5316
 2026-09-23,MRVL,Marvell,AI semis,260.843
 2026-09-23,MSFT,Microsoft,Big Tech,499.6248
-2026-09-23,MU,Micron,AI semis,1071.5
+2026-09-23,MU,Micron,AI semis,1071.4999
 2026-09-23,NBIS,Nebius,AI cloud & data-center,226.61
 2026-09-23,NVDA,Nvidia,AI semis,225.1501
 2026-09-23,SPY,S&P 500 (SPY),S&P 500,765.3148
@@ -4513,7 +4287,6 @@ Date,ticker,name,group,close
 2026-09-24,AMD,AMD,AI semis,629.26
 2026-09-24,AMZN,Amazon,Big Tech,249.38
 2026-09-24,APLD,Applied Digital,AI cloud & data-center,27.06
-2026-09-24,AVGO,Broadcom,AI semis,349.7149
 2026-09-24,CEG,Constellation,AI power,261.2213
 2026-09-24,CORZ,Core Scientific,AI cloud & data-center,18.12
 2026-09-24,CRWV,CoreWeave,AI cloud & data-center,90.13
@@ -4535,7 +4308,6 @@ Date,ticker,name,group,close
 2026-09-25,AMD,AMD,AI semis,630.63
 2026-09-25,AMZN,Amazon,Big Tech,249.67
 2026-09-25,APLD,Applied Digital,AI cloud & data-center,26.25
-2026-09-25,AVGO,Broadcom,AI semis,352.1604
 2026-09-25,CEG,Constellation,AI power,262.8688
 2026-09-25,CORZ,Core Scientific,AI cloud & data-center,17.34
 2026-09-25,CRWV,CoreWeave,AI cloud & data-center,87.59
@@ -4557,7 +4329,6 @@ Date,ticker,name,group,close
 2026-09-28,AMD,AMD,AI semis,607.87
 2026-09-28,AMZN,Amazon,Big Tech,246.15
 2026-09-28,APLD,Applied Digital,AI cloud & data-center,24.53
-2026-09-28,AVGO,Broadcom,AI semis,348.9264
 2026-09-28,CEG,Constellation,AI power,260.0331
 2026-09-28,CORZ,Core Scientific,AI cloud & data-center,16.52
 2026-09-28,CRWV,CoreWeave,AI cloud & data-center,85.07
@@ -4568,7 +4339,7 @@ Date,ticker,name,group,close
 2026-09-28,META,Meta,Big Tech,715.0734
 2026-09-28,MRVL,Marvell,AI semis,251.845
 2026-09-28,MSFT,Microsoft,Big Tech,508.2382
-2026-09-28,MU,Micron,AI semis,1053.6063
+2026-09-28,MU,Micron,AI semis,1053.6062
 2026-09-28,NBIS,Nebius,AI cloud & data-center,231.88
 2026-09-28,NVDA,Nvidia,AI semis,228.4948
 2026-09-28,SPY,S&P 500 (SPY),S&P 500,763.122
@@ -4579,7 +4350,6 @@ Date,ticker,name,group,close
 2026-09-29,AMD,AMD,AI semis,607.57
 2026-09-29,AMZN,Amazon,Big Tech,246.67
 2026-09-29,APLD,Applied Digital,AI cloud & data-center,25.41
-2026-09-29,AVGO,Broadcom,AI semis,354.4462
 2026-09-29,CEG,Constellation,AI power,264.1768
 2026-09-29,CORZ,Core Scientific,AI cloud & data-center,16.31
 2026-09-29,CRWV,CoreWeave,AI cloud & data-center,85.93
@@ -4601,7 +4371,6 @@ Date,ticker,name,group,close
 2026-09-30,AMD,AMD,AI semis,611.76
 2026-09-30,AMZN,Amazon,Big Tech,249.15
 2026-09-30,APLD,Applied Digital,AI cloud & data-center,24.37
-2026-09-30,AVGO,Broadcom,AI semis,350.5434
 2026-09-30,CEG,Constellation,AI power,253.6329
 2026-09-30,CORZ,Core Scientific,AI cloud & data-center,15.98
 2026-09-30,CRWV,CoreWeave,AI cloud & data-center,87.12
@@ -4623,7 +4392,6 @@ Date,ticker,name,group,close
 2026-10-01,AMD,AMD,AI semis,615.73
 2026-10-01,AMZN,Amazon,Big Tech,248.23
 2026-10-01,APLD,Applied Digital,AI cloud & data-center,24.16
-2026-10-01,AVGO,Broadcom,AI semis,343.0073
 2026-10-01,CEG,Constellation,AI power,258.5255
 2026-10-01,CORZ,Core Scientific,AI cloud & data-center,16.35
 2026-10-01,CRWV,CoreWeave,AI cloud & data-center,88.57
@@ -4645,7 +4413,6 @@ Date,ticker,name,group,close
 2026-10-02,AMD,AMD,AI semis,633.91
 2026-10-02,AMZN,Amazon,Big Tech,251.52
 2026-10-02,APLD,Applied Digital,AI cloud & data-center,25.38
-2026-10-02,AVGO,Broadcom,AI semis,354.4861
 2026-10-02,CEG,Constellation,AI power,257.0976
 2026-10-02,CORZ,Core Scientific,AI cloud & data-center,16.45
 2026-10-02,CRWV,CoreWeave,AI cloud & data-center,89.62
@@ -4656,7 +4423,7 @@ Date,ticker,name,group,close
 2026-10-02,META,Meta,Big Tech,727.5239
 2026-10-02,MRVL,Marvell,AI semis,272.2305
 2026-10-02,MSFT,Microsoft,Big Tech,516.5322
-2026-10-02,MU,Micron,AI semis,1074.5089
+2026-10-02,MU,Micron,AI semis,1074.5088
 2026-10-02,NBIS,Nebius,AI cloud & data-center,242.81
 2026-10-02,NVDA,Nvidia,AI semis,233.5767
 2026-10-02,SPY,S&P 500 (SPY),S&P 500,767.1389
@@ -4667,7 +4434,6 @@ Date,ticker,name,group,close
 2026-10-05,AMD,AMD,AI semis,631.75
 2026-10-05,AMZN,Amazon,Big Tech,251.4
 2026-10-05,APLD,Applied Digital,AI cloud & data-center,24.7
-2026-10-05,AVGO,Broadcom,AI semis,361.8426
 2026-10-05,CEG,Constellation,AI power,267.2122
 2026-10-05,CORZ,Core Scientific,AI cloud & data-center,16.6
 2026-10-05,CRWV,CoreWeave,AI cloud & data-center,87.39
@@ -4689,7 +4455,6 @@ Date,ticker,name,group,close
 2026-10-06,AMD,AMD,AI semis,649.42
 2026-10-06,AMZN,Amazon,Big Tech,256.29
 2026-10-06,APLD,Applied Digital,AI cloud & data-center,25.34
-2026-10-06,AVGO,Broadcom,AI semis,375.1181
 2026-10-06,CEG,Constellation,AI power,299.9422
 2026-10-06,CORZ,Core Scientific,AI cloud & data-center,16.68
 2026-10-06,CRWV,CoreWeave,AI cloud & data-center,91.72
@@ -4711,7 +4476,6 @@ Date,ticker,name,group,close
 2026-10-07,AMD,AMD,AI semis,645.86
 2026-10-07,AMZN,Amazon,Big Tech,259.92
 2026-10-07,APLD,Applied Digital,AI cloud & data-center,23.81
-2026-10-07,AVGO,Broadcom,AI semis,375.8168
 2026-10-07,CEG,Constellation,AI power,299.1335
 2026-10-07,CORZ,Core Scientific,AI cloud & data-center,15.94
 2026-10-07,CRWV,CoreWeave,AI cloud & data-center,88.45
@@ -4733,7 +4497,6 @@ Date,ticker,name,group,close
 2026-10-08,AMD,AMD,AI semis,620.68
 2026-10-08,AMZN,Amazon,Big Tech,254.06
 2026-10-08,APLD,Applied Digital,AI cloud & data-center,23.85
-2026-10-08,AVGO,Broadcom,AI semis,359.4769
 2026-10-08,CEG,Constellation,AI power,284.6356
 2026-10-08,CORZ,Core Scientific,AI cloud & data-center,15.36
 2026-10-08,CRWV,CoreWeave,AI cloud & data-center,81.58
@@ -4755,7 +4518,6 @@ Date,ticker,name,group,close
 2026-10-09,AMD,AMD,AI semis,608.1
 2026-10-09,AMZN,Amazon,Big Tech,262.43
 2026-10-09,APLD,Applied Digital,AI cloud & data-center,23.68
-2026-10-09,AVGO,Broadcom,AI semis,360.8744
 2026-10-09,CEG,Constellation,AI power,297.6158
 2026-10-09,CORZ,Core Scientific,AI cloud & data-center,15.41
 2026-10-09,CRWV,CoreWeave,AI cloud & data-center,82.08
@@ -4777,7 +4539,6 @@ Date,ticker,name,group,close
 2026-10-12,AMD,AMD,AI semis,594.24
 2026-10-12,AMZN,Amazon,Big Tech,259.53
 2026-10-12,APLD,Applied Digital,AI cloud & data-center,23.25
-2026-10-12,AVGO,Broadcom,AI semis,354.0769
 2026-10-12,CEG,Constellation,AI power,293.4421
 2026-10-12,CORZ,Core Scientific,AI cloud & data-center,15.02
 2026-10-12,CRWV,CoreWeave,AI cloud & data-center,80.26
@@ -4799,7 +4560,6 @@ Date,ticker,name,group,close
 2026-10-13,AMD,AMD,AI semis,605.53
 2026-10-13,AMZN,Amazon,Big Tech,258.58
 2026-10-13,APLD,Applied Digital,AI cloud & data-center,22.44
-2026-10-13,AVGO,Broadcom,AI semis,356.6521
 2026-10-13,CEG,Constellation,AI power,295.3393
 2026-10-13,CORZ,Core Scientific,AI cloud & data-center,15.43
 2026-10-13,CRWV,CoreWeave,AI cloud & data-center,77.81
@@ -4821,7 +4581,6 @@ Date,ticker,name,group,close
 2026-10-14,AMD,AMD,AI semis,570.82
 2026-10-14,AMZN,Amazon,Big Tech,254.08
 2026-10-14,APLD,Applied Digital,AI cloud & data-center,20.325
-2026-10-14,AVGO,Broadcom,AI semis,345.6125
 2026-10-14,CEG,Constellation,AI power,279.114
 2026-10-14,CORZ,Core Scientific,AI cloud & data-center,13.51
 2026-10-14,CRWV,CoreWeave,AI cloud & data-center,65.78
@@ -4843,7 +4602,6 @@ Date,ticker,name,group,close
 2026-10-15,AMD,AMD,AI semis,562.23
 2026-10-15,AMZN,Amazon,Big Tech,254.76
 2026-10-15,APLD,Applied Digital,AI cloud & data-center,20.39
-2026-10-15,AVGO,Broadcom,AI semis,343.696
 2026-10-15,CEG,Constellation,AI power,274.5809
 2026-10-15,CORZ,Core Scientific,AI cloud & data-center,14.455
 2026-10-15,CRWV,CoreWeave,AI cloud & data-center,69.69
@@ -4865,7 +4623,6 @@ Date,ticker,name,group,close
 2026-10-16,AMD,AMD,AI semis,528.75
 2026-10-16,AMZN,Amazon,Big Tech,250.0
 2026-10-16,APLD,Applied Digital,AI cloud & data-center,18.05
-2026-10-16,AVGO,Broadcom,AI semis,328.1447
 2026-10-16,CEG,Constellation,AI power,270.9565
 2026-10-16,CORZ,Core Scientific,AI cloud & data-center,13.48
 2026-10-16,CRWV,CoreWeave,AI cloud & data-center,61.39
@@ -4887,7 +4644,6 @@ Date,ticker,name,group,close
 2026-10-19,AMD,AMD,AI semis,538.05
 2026-10-19,AMZN,Amazon,Big Tech,262.45
 2026-10-19,APLD,Applied Digital,AI cloud & data-center,19.25
-2026-10-19,AVGO,Broadcom,AI semis,333.974
 2026-10-19,CEG,Constellation,AI power,262.7889
 2026-10-19,CORZ,Core Scientific,AI cloud & data-center,13.73
 2026-10-19,CRWV,CoreWeave,AI cloud & data-center,61.12
@@ -4909,7 +4665,6 @@ Date,ticker,name,group,close
 2026-10-20,AMD,AMD,AI semis,534.74
 2026-10-20,AMZN,Amazon,Big Tech,262.63
 2026-10-20,APLD,Applied Digital,AI cloud & data-center,19.33
-2026-10-20,AVGO,Broadcom,AI semis,333.7544
 2026-10-20,CEG,Constellation,AI power,258.4456
 2026-10-20,CORZ,Core Scientific,AI cloud & data-center,13.79
 2026-10-20,CRWV,CoreWeave,AI cloud & data-center,62.13
@@ -4931,7 +4686,6 @@ Date,ticker,name,group,close
 2026-10-21,AMD,AMD,AI semis,552.72
 2026-10-21,AMZN,Amazon,Big Tech,262.37
 2026-10-21,APLD,Applied Digital,AI cloud & data-center,20.98
-2026-10-21,AVGO,Broadcom,AI semis,337.178
 2026-10-21,CEG,Constellation,AI power,270.3274
 2026-10-21,CORZ,Core Scientific,AI cloud & data-center,14.25
 2026-10-21,CRWV,CoreWeave,AI cloud & data-center,61.82
@@ -4953,7 +4707,6 @@ Date,ticker,name,group,close
 2026-10-22,AMD,AMD,AI semis,507.93
 2026-10-22,AMZN,Amazon,Big Tech,250.38
 2026-10-22,APLD,Applied Digital,AI cloud & data-center,19.09
-2026-10-22,AVGO,Broadcom,AI semis,322.6448
 2026-10-22,CEG,Constellation,AI power,254.8211
 2026-10-22,CORZ,Core Scientific,AI cloud & data-center,13.2
 2026-10-22,CRWV,CoreWeave,AI cloud & data-center,55.6
@@ -4975,7 +4728,6 @@ Date,ticker,name,group,close
 2026-10-23,AMD,AMD,AI semis,516.79
 2026-10-23,AMZN,Amazon,Big Tech,248.0
 2026-10-23,APLD,Applied Digital,AI cloud & data-center,18.25
-2026-10-23,AVGO,Broadcom,AI semis,321.0877
 2026-10-23,CEG,Constellation,AI power,253.0638
 2026-10-23,CORZ,Core Scientific,AI cloud & data-center,13.1
 2026-10-23,CRWV,CoreWeave,AI cloud & data-center,54.235
@@ -4997,7 +4749,6 @@ Date,ticker,name,group,close
 2026-10-26,AMD,AMD,AI semis,531.28
 2026-10-26,AMZN,Amazon,Big Tech,249.09
 2026-10-26,APLD,Applied Digital,AI cloud & data-center,17.83
-2026-10-26,AVGO,Broadcom,AI semis,328.564
 2026-10-26,CEG,Constellation,AI power,252.0952
 2026-10-26,CORZ,Core Scientific,AI cloud & data-center,13.51
 2026-10-26,CRWV,CoreWeave,AI cloud & data-center,55.19
@@ -5019,7 +4770,6 @@ Date,ticker,name,group,close
 2026-10-27,AMD,AMD,AI semis,560.26
 2026-10-27,AMZN,Amazon,Big Tech,253.1
 2026-10-27,APLD,Applied Digital,AI cloud & data-center,19.51
-2026-10-27,AVGO,Broadcom,AI semis,341.6997
 2026-10-27,CEG,Constellation,AI power,258.5854
 2026-10-27,CORZ,Core Scientific,AI cloud & data-center,14.265
 2026-10-27,CRWV,CoreWeave,AI cloud & data-center,59.57
@@ -5041,7 +4791,6 @@ Date,ticker,name,group,close
 2026-10-28,AMD,AMD,AI semis,578.44
 2026-10-28,AMZN,Amazon,Big Tech,254.6
 2026-10-28,APLD,Applied Digital,AI cloud & data-center,20.39
-2026-10-28,AVGO,Broadcom,AI semis,351.1623
 2026-10-28,CEG,Constellation,AI power,257.6867
 2026-10-28,CORZ,Core Scientific,AI cloud & data-center,15.0
 2026-10-28,CRWV,CoreWeave,AI cloud & data-center,63.93
@@ -5063,7 +4812,6 @@ Date,ticker,name,group,close
 2026-10-29,AMD,AMD,AI semis,566.42
 2026-10-29,AMZN,Amazon,Big Tech,243.79
 2026-10-29,APLD,Applied Digital,AI cloud & data-center,19.41
-2026-10-29,AVGO,Broadcom,AI semis,344.3648
 2026-10-29,CEG,Constellation,AI power,264.1768
 2026-10-29,CORZ,Core Scientific,AI cloud & data-center,14.43
 2026-10-29,CRWV,CoreWeave,AI cloud & data-center,60.74
@@ -5085,7 +4833,6 @@ Date,ticker,name,group,close
 2026-10-30,AMD,AMD,AI semis,504.8
 2026-10-30,AMZN,Amazon,Big Tech,240.35
 2026-10-30,APLD,Applied Digital,AI cloud & data-center,17.815
-2026-10-30,AVGO,Broadcom,AI semis,325.4796
 2026-10-30,CEG,Constellation,AI power,261.9802
 2026-10-30,CORZ,Core Scientific,AI cloud & data-center,13.25
 2026-10-30,CRWV,CoreWeave,AI cloud & data-center,54.87
@@ -5107,7 +4854,6 @@ Date,ticker,name,group,close
 2026-11-02,AMD,AMD,AI semis,466.84
 2026-11-02,AMZN,Amazon,Big Tech,245.63
 2026-11-02,APLD,Applied Digital,AI cloud & data-center,16.22
-2026-11-02,AVGO,Broadcom,AI semis,321.6367
 2026-11-02,CEG,Constellation,AI power,256.858
 2026-11-02,CORZ,Core Scientific,AI cloud & data-center,12.505
 2026-11-02,CRWV,CoreWeave,AI cloud & data-center,50.15
@@ -5129,7 +4875,6 @@ Date,ticker,name,group,close
 2026-11-03,AMD,AMD,AI semis,483.9
 2026-11-03,AMZN,Amazon,Big Tech,250.69
 2026-11-03,APLD,Applied Digital,AI cloud & data-center,17.81
-2026-11-03,AVGO,Broadcom,AI semis,331.5185
 2026-11-03,CEG,Constellation,AI power,262.9986
 2026-11-03,CORZ,Core Scientific,AI cloud & data-center,14.24
 2026-11-03,CRWV,CoreWeave,AI cloud & data-center,53.74
@@ -5151,7 +4896,6 @@ Date,ticker,name,group,close
 2026-11-04,AMD,AMD,AI semis,488.78
 2026-11-04,AMZN,Amazon,Big Tech,266.03
 2026-11-04,APLD,Applied Digital,AI cloud & data-center,16.61
-2026-11-04,AVGO,Broadcom,AI semis,324.8807
 2026-11-04,CEG,Constellation,AI power,245.3456
 2026-11-04,CORZ,Core Scientific,AI cloud & data-center,12.76
 2026-11-04,CRWV,CoreWeave,AI cloud & data-center,48.42
@@ -5173,7 +4917,6 @@ Date,ticker,name,group,close
 2026-11-05,AMD,AMD,AI semis,404.4
 2026-11-05,AMZN,Amazon,Big Tech,260.21
 2026-11-05,APLD,Applied Digital,AI cloud & data-center,14.17
-2026-11-05,AVGO,Broadcom,AI semis,290.9932
 2026-11-05,CEG,Constellation,AI power,239.2848
 2026-11-05,CORZ,Core Scientific,AI cloud & data-center,11.38
 2026-11-05,CRWV,CoreWeave,AI cloud & data-center,43.66
@@ -5195,7 +4938,6 @@ Date,ticker,name,group,close
 2026-11-06,AMD,AMD,AI semis,449.04
 2026-11-06,AMZN,Amazon,Big Tech,259.3
 2026-11-06,APLD,Applied Digital,AI cloud & data-center,15.55
-2026-11-06,AVGO,Broadcom,AI semis,293.1493
 2026-11-06,CEG,Constellation,AI power,249.5691
 2026-11-06,CORZ,Core Scientific,AI cloud & data-center,11.76
 2026-11-06,CRWV,CoreWeave,AI cloud & data-center,46.4
@@ -5217,7 +4959,6 @@ Date,ticker,name,group,close
 2026-11-09,AMD,AMD,AI semis,508.58
 2026-11-09,AMZN,Amazon,Big Tech,266.93
 2026-11-09,APLD,Applied Digital,AI cloud & data-center,16.72
-2026-11-09,AVGO,Broadcom,AI semis,318.8918
 2026-11-09,CEG,Constellation,AI power,275.6693
 2026-11-09,CORZ,Core Scientific,AI cloud & data-center,12.72
 2026-11-09,CRWV,CoreWeave,AI cloud & data-center,48.98
@@ -5239,7 +4980,6 @@ Date,ticker,name,group,close
 2026-11-10,AMD,AMD,AI semis,515.21
 2026-11-10,AMZN,Amazon,Big Tech,270.87
 2026-11-10,APLD,Applied Digital,AI cloud & data-center,16.68
-2026-11-10,AVGO,Broadcom,AI semis,331.3688
 2026-11-10,CEG,Constellation,AI power,267.352
 2026-11-10,CORZ,Core Scientific,AI cloud & data-center,13.13
 2026-11-10,CRWV,CoreWeave,AI cloud & data-center,48.73
@@ -5261,7 +5001,6 @@ Date,ticker,name,group,close
 2026-11-11,AMD,AMD,AI semis,552.9
 2026-11-11,AMZN,Amazon,Big Tech,266.17
 2026-11-11,APLD,Applied Digital,AI cloud & data-center,17.91
-2026-11-11,AVGO,Broadcom,AI semis,344.5844
 2026-11-11,CEG,Constellation,AI power,274.3113
 2026-11-11,CORZ,Core Scientific,AI cloud & data-center,14.57
 2026-11-11,CRWV,CoreWeave,AI cloud & data-center,60.77
@@ -5283,7 +5022,6 @@ Date,ticker,name,group,close
 2026-11-12,AMD,AMD,AI semis,585.3
 2026-11-12,AMZN,Amazon,Big Tech,267.44
 2026-11-12,APLD,Applied Digital,AI cloud & data-center,16.95
-2026-11-12,AVGO,Broadcom,AI semis,363.6891
 2026-11-12,CEG,Constellation,AI power,281.9696
 2026-11-12,CORZ,Core Scientific,AI cloud & data-center,14.38
 2026-11-12,CRWV,CoreWeave,AI cloud & data-center,56.6
@@ -5305,7 +5043,6 @@ Date,ticker,name,group,close
 2026-11-13,AMD,AMD,AI semis,534.06
 2026-11-13,AMZN,Amazon,Big Tech,266.66
 2026-11-13,APLD,Applied Digital,AI cloud & data-center,15.97
-2026-11-13,AVGO,Broadcom,AI semis,346.3711
 2026-11-13,CEG,Constellation,AI power,279.773
 2026-11-13,CORZ,Core Scientific,AI cloud & data-center,14.52
 2026-11-13,CRWV,CoreWeave,AI cloud & data-center,53.13
@@ -5327,7 +5064,6 @@ Date,ticker,name,group,close
 2026-11-16,AMD,AMD,AI semis,504.28
 2026-11-16,AMZN,Amazon,Big Tech,257.75
 2026-11-16,APLD,Applied Digital,AI cloud & data-center,14.58
-2026-11-16,AVGO,Broadcom,AI semis,332.7861
 2026-11-16,CEG,Constellation,AI power,277.82
 2026-11-16,CORZ,Core Scientific,AI cloud & data-center,13.58
 2026-11-16,CRWV,CoreWeave,AI cloud & data-center,49.88
@@ -5349,7 +5085,6 @@ Date,ticker,name,group,close
 2026-11-17,AMD,AMD,AI semis,503.41
 2026-11-17,AMZN,Amazon,Big Tech,257.89
 2026-11-17,APLD,Applied Digital,AI cloud & data-center,14.22
-2026-11-17,AVGO,Broadcom,AI semis,340.9711
 2026-11-17,CEG,Constellation,AI power,268.07
 2026-11-17,CORZ,Core Scientific,AI cloud & data-center,13.51
 2026-11-17,CRWV,CoreWeave,AI cloud & data-center,49.89
@@ -5371,7 +5106,6 @@ Date,ticker,name,group,close
 2026-11-18,AMD,AMD,AI semis,530.14
 2026-11-18,AMZN,Amazon,Big Tech,267.74
 2026-11-18,APLD,Applied Digital,AI cloud & data-center,14.45
-2026-11-18,AVGO,Broadcom,AI semis,353.3981
 2026-11-18,CEG,Constellation,AI power,262.74
 2026-11-18,CORZ,Core Scientific,AI cloud & data-center,14.05
 2026-11-18,CRWV,CoreWeave,AI cloud & data-center,47.83
@@ -5393,7 +5127,6 @@ Date,ticker,name,group,close
 2026-11-19,AMD,AMD,AI semis,489.19
 2026-11-19,AMZN,Amazon,Big Tech,257.37
 2026-11-19,APLD,Applied Digital,AI cloud & data-center,13.98
-2026-11-19,AVGO,Broadcom,AI semis,346.0117
 2026-11-19,CEG,Constellation,AI power,252.03
 2026-11-19,CORZ,Core Scientific,AI cloud & data-center,13.36
 2026-11-19,CRWV,CoreWeave,AI cloud & data-center,44.91
@@ -5415,7 +5148,6 @@ Date,ticker,name,group,close
 2026-11-20,AMD,AMD,AI semis,424.39
 2026-11-20,AMZN,Amazon,Big Tech,246.82
 2026-11-20,APLD,Applied Digital,AI cloud & data-center,11.49
-2026-11-20,AVGO,Broadcom,AI semis,303.8495
 2026-11-20,CEG,Constellation,AI power,237.41
 2026-11-20,CORZ,Core Scientific,AI cloud & data-center,11.33
 2026-11-20,CRWV,CoreWeave,AI cloud & data-center,39.51
@@ -5437,7 +5169,6 @@ Date,ticker,name,group,close
 2026-11-23,AMD,AMD,AI semis,453.46
 2026-11-23,AMZN,Amazon,Big Tech,255.39
 2026-11-23,APLD,Applied Digital,AI cloud & data-center,13.82
-2026-11-23,AVGO,Broadcom,AI semis,312.9727
 2026-11-23,CEG,Constellation,AI power,251.72
 2026-11-23,CORZ,Core Scientific,AI cloud & data-center,12.36
 2026-11-23,CRWV,CoreWeave,AI cloud & data-center,48.33
@@ -5459,7 +5190,6 @@ Date,ticker,name,group,close
 2026-11-24,AMD,AMD,AI semis,413.27
 2026-11-24,AMZN,Amazon,Big Tech,252.29
 2026-11-24,APLD,Applied Digital,AI cloud & data-center,12.22
-2026-11-24,AVGO,Broadcom,AI semis,300.5256
 2026-11-24,CEG,Constellation,AI power,244.84
 2026-11-24,CORZ,Core Scientific,AI cloud & data-center,10.99
 2026-11-24,CRWV,CoreWeave,AI cloud & data-center,42.605
@@ -5481,7 +5211,6 @@ Date,ticker,name,group,close
 2026-11-25,AMD,AMD,AI semis,406.03
 2026-11-25,AMZN,Amazon,Big Tech,244.43
 2026-11-25,APLD,Applied Digital,AI cloud & data-center,12.29
-2026-11-25,AVGO,Broadcom,AI semis,300.3061
 2026-11-25,CEG,Constellation,AI power,235.28
 2026-11-25,CORZ,Core Scientific,AI cloud & data-center,10.82
 2026-11-25,CRWV,CoreWeave,AI cloud & data-center,42.57
@@ -5503,7 +5232,6 @@ Date,ticker,name,group,close
 2026-11-27,AMD,AMD,AI semis,424.54
 2026-11-27,AMZN,Amazon,Big Tech,254.12
 2026-11-27,APLD,Applied Digital,AI cloud & data-center,12.99
-2026-11-27,AVGO,Broadcom,AI semis,311.7649
 2026-11-27,CEG,Constellation,AI power,238.1
 2026-11-27,CORZ,Core Scientific,AI cloud & data-center,11.36
 2026-11-27,CRWV,CoreWeave,AI cloud & data-center,44.15
@@ -5525,7 +5253,6 @@ Date,ticker,name,group,close
 2026-11-30,AMD,AMD,AI semis,427.78
 2026-11-30,AMZN,Amazon,Big Tech,258.74
 2026-11-30,APLD,Applied Digital,AI cloud & data-center,13.88
-2026-11-30,AVGO,Broadcom,AI semis,323.7029
 2026-11-30,CEG,Constellation,AI power,239.7
 2026-11-30,CORZ,Core Scientific,AI cloud & data-center,12.31
 2026-11-30,CRWV,CoreWeave,AI cloud & data-center,47.96
@@ -5547,7 +5274,6 @@ Date,ticker,name,group,close
 2026-12-01,AMD,AMD,AI semis,463.7
 2026-12-01,AMZN,Amazon,Big Tech,262.48
 2026-12-01,APLD,Applied Digital,AI cloud & data-center,15.29
-2026-12-01,AVGO,Broadcom,AI semis,341.2306
 2026-12-01,CEG,Constellation,AI power,253.43
 2026-12-01,CORZ,Core Scientific,AI cloud & data-center,12.63
 2026-12-01,CRWV,CoreWeave,AI cloud & data-center,51.03
@@ -5569,7 +5295,6 @@ Date,ticker,name,group,close
 2026-12-02,AMD,AMD,AI semis,457.75
 2026-12-02,AMZN,Amazon,Big Tech,262.47
 2026-12-02,APLD,Applied Digital,AI cloud & data-center,15.69
-2026-12-02,AVGO,Broadcom,AI semis,339.7333
 2026-12-02,CEG,Constellation,AI power,261.14
 2026-12-02,CORZ,Core Scientific,AI cloud & data-center,12.91
 2026-12-02,CRWV,CoreWeave,AI cloud & data-center,52.11
@@ -5591,7 +5316,6 @@ Date,ticker,name,group,close
 2026-12-03,AMD,AMD,AI semis,490.43
 2026-12-03,AMZN,Amazon,Big Tech,258.78
 2026-12-03,APLD,Applied Digital,AI cloud & data-center,16.17
-2026-12-03,AVGO,Broadcom,AI semis,343.4465
 2026-12-03,CEG,Constellation,AI power,263.5
 2026-12-03,CORZ,Core Scientific,AI cloud & data-center,12.64
 2026-12-03,CRWV,CoreWeave,AI cloud & data-center,54.62
@@ -5613,7 +5337,6 @@ Date,ticker,name,group,close
 2026-12-04,AMD,AMD,AI semis,451.14
 2026-12-04,AMZN,Amazon,Big Tech,254.52
 2026-12-04,APLD,Applied Digital,AI cloud & data-center,14.49
-2026-12-04,AVGO,Broadcom,AI semis,316.596
 2026-12-04,CEG,Constellation,AI power,248.05
 2026-12-04,CORZ,Core Scientific,AI cloud & data-center,11.71
 2026-12-04,CRWV,CoreWeave,AI cloud & data-center,47.94
@@ -5635,7 +5358,6 @@ Date,ticker,name,group,close
 2026-12-07,AMD,AMD,AI semis,428.69
 2026-12-07,AMZN,Amazon,Big Tech,255.26
 2026-12-07,APLD,Applied Digital,AI cloud & data-center,13.18
-2026-12-07,AVGO,Broadcom,AI semis,309.6488
 2026-12-07,CEG,Constellation,AI power,243.23
 2026-12-07,CORZ,Core Scientific,AI cloud & data-center,11.22
 2026-12-07,CRWV,CoreWeave,AI cloud & data-center,45.23
@@ -5657,7 +5379,6 @@ Date,ticker,name,group,close
 2026-12-08,AMD,AMD,AI semis,418.96
 2026-12-08,AMZN,Amazon,Big Tech,259.43
 2026-12-08,APLD,Applied Digital,AI cloud & data-center,12.92
-2026-12-08,AVGO,Broadcom,AI semis,311.4655
 2026-12-08,CEG,Constellation,AI power,240.12
 2026-12-08,CORZ,Core Scientific,AI cloud & data-center,11.13
 2026-12-08,CRWV,CoreWeave,AI cloud & data-center,44.87
@@ -5679,7 +5400,6 @@ Date,ticker,name,group,close
 2026-12-09,AMD,AMD,AI semis,437.85
 2026-12-09,AMZN,Amazon,Big Tech,257.55
 2026-12-09,APLD,Applied Digital,AI cloud & data-center,13.05
-2026-12-09,AVGO,Broadcom,AI semis,315.7875
 2026-12-09,CEG,Constellation,AI power,242.32
 2026-12-09,CORZ,Core Scientific,AI cloud & data-center,11.84
 2026-12-09,CRWV,CoreWeave,AI cloud & data-center,46.94
@@ -5701,7 +5421,6 @@ Date,ticker,name,group,close
 2026-12-10,AMD,AMD,AI semis,407.45
 2026-12-10,AMZN,Amazon,Big Tech,249.89
 2026-12-10,APLD,Applied Digital,AI cloud & data-center,11.64
-2026-12-10,AVGO,Broadcom,AI semis,322.0659
 2026-12-10,CEG,Constellation,AI power,233.16
 2026-12-10,CORZ,Core Scientific,AI cloud & data-center,11.09
 2026-12-10,CRWV,CoreWeave,AI cloud & data-center,43.93
@@ -5723,7 +5442,6 @@ Date,ticker,name,group,close
 2026-12-11,AMD,AMD,AI semis,420.28
 2026-12-11,AMZN,Amazon,Big Tech,252.39
 2026-12-11,APLD,Applied Digital,AI cloud & data-center,10.665
-2026-12-11,AVGO,Broadcom,AI semis,350.1541
 2026-12-11,CEG,Constellation,AI power,225.93
 2026-12-11,CORZ,Core Scientific,AI cloud & data-center,10.79
 2026-12-11,CRWV,CoreWeave,AI cloud & data-center,40.75
@@ -5745,7 +5463,6 @@ Date,ticker,name,group,close
 2026-12-14,AMD,AMD,AI semis,408.5
 2026-12-14,AMZN,Amazon,Big Tech,253.28
 2026-12-14,APLD,Applied Digital,AI cloud & data-center,10.34
-2026-12-14,AVGO,Broadcom,AI semis,347.479
 2026-12-14,CEG,Constellation,AI power,235.7
 2026-12-14,CORZ,Core Scientific,AI cloud & data-center,10.26
 2026-12-14,CRWV,CoreWeave,AI cloud & data-center,39.55
@@ -5767,7 +5484,6 @@ Date,ticker,name,group,close
 2026-12-15,AMD,AMD,AI semis,415.79
 2026-12-15,AMZN,Amazon,Big Tech,250.87
 2026-12-15,APLD,Applied Digital,AI cloud & data-center,10.37
-2026-12-15,AVGO,Broadcom,AI semis,349.3057
 2026-12-15,CEG,Constellation,AI power,242.28
 2026-12-15,CORZ,Core Scientific,AI cloud & data-center,10.41
 2026-12-15,CRWV,CoreWeave,AI cloud & data-center,41.24
@@ -5789,7 +5505,6 @@ Date,ticker,name,group,close
 2026-12-16,AMD,AMD,AI semis,454.45
 2026-12-16,AMZN,Amazon,Big Tech,250.29
 2026-12-16,APLD,Applied Digital,AI cloud & data-center,11.0
-2026-12-16,AVGO,Broadcom,AI semis,360.0159
 2026-12-16,CEG,Constellation,AI power,252.0
 2026-12-16,CORZ,Core Scientific,AI cloud & data-center,10.71
 2026-12-16,CRWV,CoreWeave,AI cloud & data-center,47.16
@@ -5811,7 +5526,6 @@ Date,ticker,name,group,close
 2026-12-17,AMD,AMD,AI semis,507.18
 2026-12-17,AMZN,Amazon,Big Tech,259.43
 2026-12-17,APLD,Applied Digital,AI cloud & data-center,11.58
-2026-12-17,AVGO,Broadcom,AI semis,388.3337
 2026-12-17,CEG,Constellation,AI power,268.03
 2026-12-17,CORZ,Core Scientific,AI cloud & data-center,11.05
 2026-12-17,CRWV,CoreWeave,AI cloud & data-center,51.61
@@ -5833,7 +5547,6 @@ Date,ticker,name,group,close
 2026-12-18,AMD,AMD,AI semis,512.84
 2026-12-18,AMZN,Amazon,Big Tech,264.38
 2026-12-18,APLD,Applied Digital,AI cloud & data-center,12.27
-2026-12-18,AVGO,Broadcom,AI semis,390.33
 2026-12-18,CEG,Constellation,AI power,273.67
 2026-12-18,CORZ,Core Scientific,AI cloud & data-center,11.96
 2026-12-18,CRWV,CoreWeave,AI cloud & data-center,55.51
@@ -5855,7 +5568,6 @@ Date,ticker,name,group,close
 2026-12-21,AMD,AMD,AI semis,504.94
 2026-12-21,AMZN,Amazon,Big Tech,269.62
 2026-12-21,APLD,Applied Digital,AI cloud & data-center,11.38
-2026-12-21,AVGO,Broadcom,AI semis,399.79
 2026-12-21,CEG,Constellation,AI power,280.73
 2026-12-21,CORZ,Core Scientific,AI cloud & data-center,11.32
 2026-12-21,CRWV,CoreWeave,AI cloud & data-center,54.86
@@ -5877,7 +5589,6 @@ Date,ticker,name,group,close
 2026-12-22,AMD,AMD,AI semis,475.64
 2026-12-22,AMZN,Amazon,Big Tech,272.83
 2026-12-22,APLD,Applied Digital,AI cloud & data-center,10.68
-2026-12-22,AVGO,Broadcom,AI semis,388.94
 2026-12-22,CEG,Constellation,AI power,279.81
 2026-12-22,CORZ,Core Scientific,AI cloud & data-center,10.92
 2026-12-22,CRWV,CoreWeave,AI cloud & data-center,52.27
@@ -5899,7 +5610,6 @@ Date,ticker,name,group,close
 2026-12-23,AMD,AMD,AI semis,487.62
 2026-12-23,AMZN,Amazon,Big Tech,273.24
 2026-12-23,APLD,Applied Digital,AI cloud & data-center,11.58
-2026-12-23,AVGO,Broadcom,AI semis,399.65
 2026-12-23,CEG,Constellation,AI power,281.66
 2026-12-23,CORZ,Core Scientific,AI cloud & data-center,11.37
 2026-12-23,CRWV,CoreWeave,AI cloud & data-center,55.74
@@ -5921,7 +5631,6 @@ Date,ticker,name,group,close
 2026-12-24,AMD,AMD,AI semis,481.1
 2026-12-24,AMZN,Amazon,Big Tech,274.21
 2026-12-24,APLD,Applied Digital,AI cloud & data-center,11.76
-2026-12-24,AVGO,Broadcom,AI semis,398.38
 2026-12-24,CEG,Constellation,AI power,280.655
 2026-12-24,CORZ,Core Scientific,AI cloud & data-center,11.51
 2026-12-24,CRWV,CoreWeave,AI cloud & data-center,57.05
@@ -5943,7 +5652,6 @@ Date,ticker,name,group,close
 2026-12-28,AMD,AMD,AI semis,484.13
 2026-12-28,AMZN,Amazon,Big Tech,274.04
 2026-12-28,APLD,Applied Digital,AI cloud & data-center,11.91
-2026-12-28,AVGO,Broadcom,AI semis,404.12
 2026-12-28,CEG,Constellation,AI power,275.06
 2026-12-28,CORZ,Core Scientific,AI cloud & data-center,11.72
 2026-12-28,CRWV,CoreWeave,AI cloud & data-center,57.79
@@ -5965,7 +5673,6 @@ Date,ticker,name,group,close
 2026-12-29,AMD,AMD,AI semis,476.95
 2026-12-29,AMZN,Amazon,Big Tech,273.99
 2026-12-29,APLD,Applied Digital,AI cloud & data-center,11.69
-2026-12-29,AVGO,Broadcom,AI semis,397.98
 2026-12-29,CEG,Constellation,AI power,278.82
 2026-12-29,CORZ,Core Scientific,AI cloud & data-center,11.38
 2026-12-29,CRWV,CoreWeave,AI cloud & data-center,56.46
@@ -5987,7 +5694,6 @@ Date,ticker,name,group,close
 2026-12-30,AMD,AMD,AI semis,473.05
 2026-12-30,AMZN,Amazon,Big Tech,271.84
 2026-12-30,APLD,Applied Digital,AI cloud & data-center,10.94
-2026-12-30,AVGO,Broadcom,AI semis,393.69
 2026-12-30,CEG,Constellation,AI power,270.99
 2026-12-30,CORZ,Core Scientific,AI cloud & data-center,10.835
 2026-12-30,CRWV,CoreWeave,AI cloud & data-center,53.82
@@ -6009,7 +5715,6 @@ Date,ticker,name,group,close
 2026-12-31,AMD,AMD,AI semis,466.37
 2026-12-31,AMZN,Amazon,Big Tech,270.02
 2026-12-31,APLD,Applied Digital,AI cloud & data-center,10.71
-2026-12-31,AVGO,Broadcom,AI semis,386.85
 2026-12-31,CEG,Constellation,AI power,267.2
 2026-12-31,CORZ,Core Scientific,AI cloud & data-center,10.64
 2026-12-31,CRWV,CoreWeave,AI cloud & data-center,51.57
